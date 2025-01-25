@@ -1,5 +1,8 @@
 # `fruitfly`
-Fruit fly body models for MuJoCo physics
+
+<img src="fly-views.png" width="100%">
+
+Fruit fly body models for MuJoCo physics.
 
 ## Installation
 No installation is required to use the fly models.
