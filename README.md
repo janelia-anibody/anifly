@@ -1,2 +1,2 @@
 # flybody
-Fruit fly body model for MuJoCo physics
+Fruit fly body models for MuJoCo physics
