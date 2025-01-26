@@ -4,7 +4,7 @@ Fruit fly body models for [MuJoCo](https://github.com/google-deepmind/mujoco) ph
 
 <img src="fly-views.png" width="100%">
 
-The repository contains stand-alone fly body models structured as follows:
+This repository contains stand-alone fly body models structured as follows:
 * MJCF XML files, can be directly opened with MuJoCo's `simulate` viewer.
 * Fly body meshes.
 * Raw XML files as exported from Blender.
