@@ -9,6 +9,7 @@ This repository contains stand-alone fly body models structured as follows:
 * Fly body meshes.
 * Raw XML files as exported from Blender.
 * Scripts to generate MJCF XML files from raw Blender XML files.
+* Fly Blender models.
 
 ## Installation
 No installation is required to use the fly models.
