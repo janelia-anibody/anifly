@@ -43,7 +43,7 @@
       </default>
 
       <default class="head">
-        <geom density="0.713432"/>
+        <geom density="0.645584"/>
         <joint stiffness="0.03" damping="0.001"/>
         <general forcerange="-0.1 0.1" gainprm="0.1" biasprm="0 -0.1" biastype="affine"/>
         <default class="labrum">
@@ -78,7 +78,7 @@
           <general gainprm="2"/>
         </default>
         <default class="pitch">
-          <joint axis="0 1 0" range="-1 2.5" springref="-1"/>
+          <joint axis="0 1 0" range="-1 2.5" springref="-0.85"/>
           <general gainprm="1"/>
         </default>
         <default class="wing-inertial">
@@ -90,7 +90,7 @@
       </default>
 
       <default class="abdomen">
-        <geom density="0.55455"/>
+        <geom density="0.573959"/>
         <general gainprm="0.1" biasprm="0 -0.1" biastype="affine"/>
         <joint damping="0.01" stiffness="0.05" group="3"/>
         <default class="abduct_abdomen">
@@ -107,7 +107,7 @@
 
       <default class="leg">
         <joint stiffness="0.01" damping="0.01"/>
-        <geom density="1.18409"/>
+        <geom density="1.25987"/>
         <default class="coxa">
           <general gainprm="0.8" biasprm="0 -0.8" biastype="affine"/>
           <default class="twist_coxa_T1">
