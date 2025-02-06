@@ -1,4 +1,4 @@
-"""Step 1 after exporing model from Blender: Fuse fruitfly model."""
+"""Step 1: Fuse fruitfly model after exporting it from Blender."""
 
 import os
 from typing import Sequence
