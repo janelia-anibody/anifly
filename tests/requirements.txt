@@ -1,0 +1,4 @@
+mujoco
+dm_control
+numpy
+pytest
