@@ -73,7 +73,7 @@
           <geom type="box" rgba="0 0 0 0" mass="8e-06"/>
         </default>
         <default class="wing-fluid">
-          <geom type="ellipsoid" group="3" material="fluid" mass="0" fluidshape="ellipsoid"/>
+          <geom type="ellipsoid" group="3" material="fluid" mass="0" fluidshape="ellipsoid" fluidcoef="1 0.5 1.5 1.7 1"/>
         </default>
       </default>
       <default class="abdomen">
