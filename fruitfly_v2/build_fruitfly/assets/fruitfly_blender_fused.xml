@@ -1,5 +1,5 @@
 <mujoco model="MuJoCo Model">
-  <compiler angle="radian" meshdir="assets9_add-coxa-joints/"/>
+  <compiler angle="radian"/>
 
   <asset>
     <material name="body" shininess="0.6" rgba="0.673848 0.35007 0.142536 1"/>
