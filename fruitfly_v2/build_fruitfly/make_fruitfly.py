@@ -759,34 +759,40 @@ def main(argv: Sequence[str]):
                 quat=(np.cos(-0.03/2), np.sin(-0.03/2), 0, 0))
 
     # Eye cameras.
-    mat = np.zeros((3, 3))
-    mat[:, 0] = [.45, -1, -.3]
-    mat[:, 0] /= np.linalg.norm(mat[:, 0])
-    mat[:, 1] = [-.2, 0, 1]
-    mat[:, 1] /= np.linalg.norm(mat[:, 1])
-    mat[:, 1] -= mat[:, 0] * np.dot(mat[:, 0], mat[:, 1])
-    mat[:, 1] /= np.linalg.norm(mat[:, 1])
-    mat[:, 2] = np.cross(mat[:, 0], mat[:, 1])
+    # Specify camera orientation vectors in world coordinates.
+    xmat = np.zeros((3, 3))
+    xmat[:, 0] = [1, -0.7, 0]
+    xmat[:, 0] /= np.linalg.norm(xmat[:, 0])
+    xmat[:, 1] = [0, 0, 1]
+    xmat[:, 1] /= np.linalg.norm(xmat[:, 1])
+    xmat[:, 1] -= xmat[:, 0] * np.dot(xmat[:, 0], xmat[:, 1])
+    xmat[:, 1] /= np.linalg.norm(xmat[:, 1])
+    xmat[:, 2] = np.cross(xmat[:, 0], xmat[:, 1])
+    head_xmat = physics.bind(head).xmat.reshape(3, 3)
+    mat = head_xmat.T @ xmat
     head.insert('camera',
                 8,
-                name='eye_right',
-                fovy=140,
-                pos=(0.021875, 0.013125, 0),
-                quat=mat_to_quat(mat))
-    mat[:, 0] = [.45, 1, .3]
-    mat[:, 0] /= np.linalg.norm(mat[:, 0])
-    mat[:, 1] = [.2, 0, 1]
-    mat[:, 1] /= np.linalg.norm(mat[:, 1])
-    mat[:, 1] -= mat[:, 0] * np.dot(mat[:, 0], mat[:, 1])
-    mat[:, 1] /= np.linalg.norm(mat[:, 1])
-    mat[:, 2] = np.cross(mat[:, 0], mat[:, 1])
-    head.insert('camera',
-                9,
                 name='eye_left',
                 fovy=140,
-                pos=(-0.021875, 0.013125, 0),
+                pos=(-0.023, 0.015, 0),
                 quat=mat_to_quat(mat))
-    
+
+    xmat = np.zeros((3, 3))
+    xmat[:, 0] = [-1, -0.7, 0]
+    xmat[:, 0] /= np.linalg.norm(xmat[:, 0])
+    xmat[:, 1] = [0, 0, 1]
+    xmat[:, 1] /= np.linalg.norm(xmat[:, 1])
+    xmat[:, 1] -= xmat[:, 0] * np.dot(xmat[:, 0], xmat[:, 1])
+    xmat[:, 1] /= np.linalg.norm(xmat[:, 1])
+    xmat[:, 2] = np.cross(xmat[:, 0], xmat[:, 1])
+    mat = head_xmat.T @ xmat
+    head.insert('camera',
+                9,
+                name='eye_right',
+                fovy=140,
+                pos=(0.023, 0.015, 0),
+                quat=mat_to_quat(mat))
+
     # Rostrum.
     rostrum = thorax.find('body', 'rostrum')
     rostrum.insert('geom',
