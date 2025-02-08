@@ -387,7 +387,8 @@ def main(argv: Sequence[str]):
                         children[0].pos)
                     quat = quat_z2vec(axis)
                     if 'T3' in geom.name:
-                        size = np.array((0.007, 0.007, 0.016625))
+                        size = np.array((0.006, 0.007, 0.016625))
+                        pos *= 0.5
                     elif 'T2' in geom.name:
                         angle = 0.85 * np.pi/2
                         dquat = (np.cos(angle/2), 0, 0, np.sin(angle/2))
@@ -977,9 +978,7 @@ def main(argv: Sequence[str]):
                 if not model.find('default', def_name):
                     def_name = def_name[:-3]  # remove _TX
                     if not model.find('default', def_name):
-                        if 'claw' in def_name:
-                            def_name = def_name.replace('tarsal_claw', 'tarsal_segment')
-                        else:
+                        if 'claw' not in def_name:
                             def_name = def_name[:-1]  # remove tarsus index
                             def_name = def_name.replace('tarsus', 'tarsal_segment')
                         if not model.find('default', def_name):
@@ -1156,6 +1155,19 @@ def main(argv: Sequence[str]):
             for labrum in head.find_all('body'):
                 if 'labrum' in labrum.name:
                     exclude_pairs.append((rostrum, labrum))
+    print('  Trochanter-coxa, femur-coxa.')
+    exclude_pairs.append((
+        model.find('body', 'trochanter_T2_left'),
+        model.find('body', 'coxa_T3_left')))
+    exclude_pairs.append((
+        model.find('body', 'trochanter_T2_right'),
+        model.find('body', 'coxa_T3_right')))
+    exclude_pairs.append((
+        model.find('body', 'femur_T2_left'),
+        model.find('body', 'coxa_T3_left')))
+    exclude_pairs.append((
+        model.find('body', 'femur_T2_right'),
+        model.find('body', 'coxa_T3_right')))
 
     for pair in exclude_pairs:
         model.contact.add('exclude',
