@@ -96,15 +96,15 @@
         <default class="coxa">
           <general biastype="affine" gainprm="0.8" biasprm="0 -0.8"/>
           <default class="twist_coxa_T1">
-            <joint axis="0 1 0" range="-0.8 0.8"/>
+            <joint axis="0 1 0" range="-0.8 0.8" springref="-0.024"/>
             <general ctrlrange="-0.8 0.8"/>
           </default>
           <default class="abduct_coxa_T1">
-            <joint axis="0 0 1" range="-1 0.7"/>
+            <joint axis="0 0 1" range="-1 0.7" springref="-0.226"/>
             <general ctrlrange="-1 0.7"/>
           </default>
           <default class="extend_coxa_T1">
-            <joint axis="1 0 0" range="-0.2 1.7" springref="0.0584"/>
+            <joint axis="1 0 0" range="-1 0.9" springref="-0.43"/>
             <general ctrlrange="-0.2 1.7"/>
           </default>
           <default class="twist_coxa_T2">
@@ -116,7 +116,7 @@
             <general ctrlrange="-0.5 0.3"/>
           </default>
           <default class="extend_coxa_T2">
-            <joint axis="1 0 0" range="-0.2 0.9" springref="0.408"/>
+            <joint axis="1 0 0" range="-0.2 1.45" springref="1.31"/>
             <general ctrlrange="-0.2 0.9"/>
           </default>
           <default class="twist_coxa_T3">
@@ -128,7 +128,7 @@
             <general ctrlrange="-0.9 0.25"/>
           </default>
           <default class="extend_coxa_T3">
-            <joint axis="1 0 0" range="-0.3 1.3" springref="0.158"/>
+            <joint axis="1 0 0" range="-0.3 1.3" springref="0.212"/>
             <general ctrlrange="-0.3 1.3"/>
           </default>
         </default>
@@ -136,15 +136,15 @@
           <joint axis="1 0 0"/>
           <general biastype="affine" gainprm="0.8" biasprm="0 -0.8"/>
           <default class="extend_trochanter_T1">
-            <joint range="-1.94 0.84" springref="0.84"/>
+            <joint range="-1.94 0.84" springref="0.173"/>
             <general ctrlrange="-1.94 0.84"/>
           </default>
           <default class="extend_trochanter_T2">
-            <joint range="-2.02 0.262" springref="0.84"/>
+            <joint range="-2.02 0.262" springref="-0.297"/>
             <general ctrlrange="-2.02 0.262"/>
           </default>
           <default class="extend_trochanter_T3">
-            <joint range="-2.75 0.524" springref="0.84"/>
+            <joint range="-2.75 0.524" springref="-0.278"/>
             <general ctrlrange="-2.75 0.524"/>
           </default>
         </default>
@@ -154,25 +154,25 @@
             <joint axis="0 1 0" range="-1 1"/>
             <general ctrlrange="-1 1"/>
             <default class="twist_femur_T2">
-              <joint springref="0.608"/>
+              <joint springref="0.314"/>
             </default>
             <default class="twist_femur_T3">
               <joint springref="0.558"/>
             </default>
           </default>
           <default class="extend_femur">
-            <joint axis="1 0 0" range="-0.15 2"/>
-            <general ctrlrange="-0.15 2"/>
+            <joint axis="1 0 0" range="-0.523 0.523"/>
+            <general ctrlrange="-0.523 0.523"/>
             <default class="extend_femur_T1">
-              <joint springref="-0.142"/>
+              <joint springref="0.248"/>
             </default>
             <default class="extend_femur_T2">
-              <joint springref="0.208"/>
+              <joint springref="-0.314"/>
             </default>
           </default>
           <default class="extend_femur_T3">
-            <joint axis="1 0 0" range="-0.7 1.5" springref="0.258"/>
-            <general ctrlrange="-0.7 1.5"/>
+            <joint axis="1 0 0" range="-0.61 0.261" springref="-0.315"/>
+            <general ctrlrange="-0.61 0.261"/>
           </default>
         </default>
         <default class="tibia">
@@ -183,13 +183,15 @@
             <general ctrlrange="-0.2 0.2"/>
           </default>
           <default class="extend_tibia">
-            <joint axis="1 0 0" range="-1.35 1.3" springref="-1.29"/>
-            <general ctrlrange="-1.35 1.3"/>
+            <joint axis="1 0 0" range="-0.9 2.18" springref="-0.886"/>
+            <general ctrlrange="-0.9 2.18"/>
             <default class="extend_tibia_T2">
-              <joint springref="-1.34"/>
+              <joint range="-0.64 1.15" springref="-0.55"/>
+              <general ctrlrange="-0.64 1.15"/>
             </default>
             <default class="extend_tibia_T3">
-              <joint springref="-0.292"/>
+              <joint range="-1.2 1.29" springref="-0.0913"/>
+              <general ctrlrange="-1.2 1.29"/>
             </default>
           </default>
         </default>
@@ -201,20 +203,24 @@
             <general ctrlrange="-0.2 0.2"/>
           </default>
           <default class="extend_tarsus1_T1">
-            <joint range="-0.7 1.2" springref="-0.242"/>
-            <general ctrlrange="-0.7 1.2"/>
+            <joint range="-1.57 1.04" springref="-0.662"/>
+            <general ctrlrange="-1.57 1.04"/>
           </default>
           <default class="extend_tarsus1_T2">
-            <joint range="-1 1.8" springref="0.608"/>
-            <general ctrlrange="-1 1.8"/>
+            <joint range="-0.667 1.57" springref="0.138"/>
+            <general ctrlrange="-0.667 1.57"/>
           </default>
           <default class="extend_tarsus1_T3">
-            <joint range="-0.8 1.2" springref="0.258"/>
-            <general ctrlrange="-0.8 1.2"/>
+            <joint range="-1.57 0.349" springref="0.258"/>
+            <general ctrlrange="-1.57 0.349"/>
           </default>
           <default class="extend_tarsal_segment">
-            <joint group="3" stiffness="0.1" range="-0.36 0.36" damping="0.002"/>
-            <general ctrlrange="-0.36 0.36"/>
+            <joint group="3" stiffness="0.1" range="-0.174 0.349" damping="0.002"/>
+            <general ctrlrange="-0.174 0.349"/>
+            <default class="extend_tarsal_claw">
+              <joint range="-0.261 0.261"/>
+              <general ctrlrange="-0.261 0.261"/>
+            </default>
           </default>
         </default>
       </default>
@@ -528,7 +534,7 @@
                       <geom name="tarsus4_T1_left" pos="-0.0114 -0.0484 -0.128" quat="0.873 0.428 0.206 -0.108" mesh="tarsus_T1_4_left"/>
                       <geom name="tarsus4_T1_left_collision" class="collision" size="0.00138" fromto="0 0 0 0 0.00817 0"/>
                       <body name="tarsal_claw_T1_left" pos="0 0.00817 0" quat="0.995 0.024 -0.0933 -0.00215">
-                        <joint name="tarsal_claw_T1_left" class="extend_tarsal_segment"/>
+                        <joint name="tarsal_claw_T1_left" class="extend_tarsal_claw"/>
                         <geom name="tarsal_claw_T1_left" pos="-0.0345 -0.0627 -0.121" quat="0.86 0.395 0.285 -0.151" mesh="tarsal_claw_T1_5_left"/>
                         <geom name="tarsal_claw_T1_left_collision" class="adhesion-collision" type="capsule" size="0.00171" fromto="0 0 0.0004 0 0.0103 0.0006"/>
                         <geom name="tarsal_claw_T1_left_black" material="black" pos="-0.0345 -0.0627 -0.121" quat="0.86 0.395 0.285 -0.151" mesh="tarsal_claw_T1_5_left_black"/>
@@ -578,7 +584,7 @@
                       <geom name="tarsus4_T1_right" pos="0.0114 0.0484 0.128" quat="-0.428 0.873 -0.108 -0.206" mesh="tarsus_T1_4_right"/>
                       <geom name="tarsus4_T1_right_collision" class="collision" size="0.00138" fromto="0 0 0 0 -0.00817 0"/>
                       <body name="tarsal_claw_T1_right" pos="0 -0.00817 0" quat="-0.995 -0.024 0.0933 0.00215">
-                        <joint name="tarsal_claw_T1_right" class="extend_tarsal_segment"/>
+                        <joint name="tarsal_claw_T1_right" class="extend_tarsal_claw"/>
                         <geom name="tarsal_claw_T1_right" pos="0.0345 0.0627 0.121" quat="-0.395 0.86 -0.151 -0.285" mesh="tarsal_claw_T1_5_right"/>
                         <geom name="tarsal_claw_T1_right_collision" class="adhesion-collision" type="capsule" size="0.00171" fromto="0 0 0.0004 0 -0.0103 -0.0006"/>
                         <geom name="tarsal_claw_T1_right_black" material="black" pos="0.0345 0.0627 0.121" quat="-0.395 0.86 -0.151 -0.285" mesh="tarsal_claw_T1_5_right_black"/>
@@ -626,7 +632,7 @@
                       <geom name="tarsus4_T2_left" pos="-0.0636 -0.0829 -0.0679" quat="0.634 -0.0138 0.441 -0.635" mesh="tarsus_T2_4_left"/>
                       <geom name="tarsus4_T2_left_collision" class="collision" size="0.0013" fromto="0 0 0 0 0.00975 0"/>
                       <body name="tarsal_claw_T2_left" pos="0 0.00975 0" quat="0.997 0.0633 -0.017 0.0511">
-                        <joint name="tarsal_claw_T2_left" class="extend_tarsal_segment"/>
+                        <joint name="tarsal_claw_T2_left" class="extend_tarsal_claw"/>
                         <geom name="tarsal_claw_T2_left" pos="-0.0752 -0.0932 -0.0537" quat="0.591 -0.0421 0.411 -0.693" mesh="tarsal_claw_T2_5_left"/>
                         <geom name="tarsal_claw_T2_left_collision" class="adhesion-collision" type="capsule" size="0.00151" fromto="0 0 0.0004 0 0.012 0.0006"/>
                         <geom name="tarsal_claw_T2_left_black" material="black" pos="-0.0752 -0.0932 -0.0537" quat="0.591 -0.0421 0.411 -0.693" mesh="tarsal_claw_T2_5_left_black"/>
@@ -674,7 +680,7 @@
                       <geom name="tarsus4_T2_right" pos="0.0636 0.0829 0.0679" quat="0.0138 0.634 -0.635 -0.441" mesh="tarsus_T2_4_right"/>
                       <geom name="tarsus4_T2_right_collision" class="collision" size="0.0013" fromto="0 0 0 0 -0.00975 0"/>
                       <body name="tarsal_claw_T2_right" pos="0 -0.00975 0" quat="-0.997 -0.0633 0.017 -0.0511">
-                        <joint name="tarsal_claw_T2_right" class="extend_tarsal_segment"/>
+                        <joint name="tarsal_claw_T2_right" class="extend_tarsal_claw"/>
                         <geom name="tarsal_claw_T2_right" pos="0.0752 0.0932 0.0537" quat="0.0421 0.591 -0.693 -0.411" mesh="tarsal_claw_T2_5_right"/>
                         <geom name="tarsal_claw_T2_right_collision" class="adhesion-collision" type="capsule" size="0.00151" fromto="0 0 0.0004 0 -0.012 -0.0006"/>
                         <geom name="tarsal_claw_T2_right_black" material="black" pos="0.0752 0.0932 0.0537" quat="0.0421 0.591 -0.693 -0.411" mesh="tarsal_claw_T2_5_right_black"/>
@@ -691,7 +697,7 @@
       <body name="coxa_T3_left" childclass="leg" pos="-0.0396 0.0098 -0.0469" quat="-0.474 0.616 0.611 0.148">
         <joint name="coxa_T3_left" class="extend_coxa_T3"/>
         <geom name="coxa_T3_left" pos="-0.0674 0.0559 0.0267" quat="0.44 0.00376 0.868 -0.231" mesh="coxa_T3_left"/>
-        <geom name="coxa_T3_left_collision" class="collision" type="ellipsoid" size="0.007 0.007 0.0166" pos="-0.00358 0.000451 0.00393" quat="0.904 0.136 -0.406 0"/>
+        <geom name="coxa_T3_left_collision" class="collision" type="ellipsoid" size="0.006 0.007 0.0166" pos="-0.00179 0.000225 0.00196" quat="0.904 0.136 -0.406 0"/>
         <body name="trochanter_T3_left" pos="-0.00999 -0.00333 0.00861" quat="0.346 0.7 0.208 0.589">
           <joint name="trochanter_T3_left" class="extend_trochanter_T3"/>
           <geom name="trochanter_T3_left" pos="0.0412 -0.0199 -0.071" quat="0.2 0.253 0.0453 -0.946" mesh="trochanter_T3_left"/>
@@ -722,7 +728,7 @@
                       <geom name="tarsus4_T3_left" pos="-0.0413 -0.136 -0.119" quat="0.216 -0.124 0.322 -0.913" mesh="tarsus_T3_4_left"/>
                       <geom name="tarsus4_T3_left_collision" class="collision" size="0.00126" fromto="0 0 0 0 0.00983 0"/>
                       <body name="tarsal_claw_T3_left" pos="0 0.00983 0" quat="0.999 -0.00497 0.0407 0.00117">
-                        <joint name="tarsal_claw_T3_left" class="extend_tarsal_segment"/>
+                        <joint name="tarsal_claw_T3_left" class="extend_tarsal_claw"/>
                         <geom name="tarsal_claw_T3_left" pos="-0.0317 -0.145 -0.123" quat="0.229 -0.0858 0.318 -0.916" mesh="tarsal_claw_T3_5_left"/>
                         <geom name="tarsal_claw_T3_left_collision" class="adhesion-collision" type="capsule" size="0.00147" fromto="0 0 0.0004 0 0.011 0.0008"/>
                         <geom name="tarsal_claw_T3_left_black" material="black" pos="-0.0317 -0.145 -0.123" quat="0.229 -0.0858 0.318 -0.916" mesh="tarsal_claw_T3_5_left_black"/>
@@ -739,7 +745,7 @@
       <body name="coxa_T3_right" childclass="leg" pos="-0.0396 -0.0098 -0.0469" quat="-0.611 0.148 -0.474 -0.616">
         <joint name="coxa_T3_right" class="extend_coxa_T3"/>
         <geom name="coxa_T3_right" pos="0.0674 -0.0559 -0.0267" quat="-0.00376 0.44 -0.231 -0.868" mesh="coxa_T3_right"/>
-        <geom name="coxa_T3_right_collision" class="collision" type="ellipsoid" size="0.007 0.007 0.0166" pos="0.00358 -0.000451 -0.00393" quat="0.429 -0.286 0.857 0"/>
+        <geom name="coxa_T3_right_collision" class="collision" type="ellipsoid" size="0.006 0.007 0.0166" pos="0.00179 -0.000225 -0.00196" quat="0.429 -0.286 0.857 0"/>
         <body name="trochanter_T3_right" pos="0.00999 0.00333 -0.00861" quat="-0.346 -0.7 -0.208 -0.589">
           <joint name="trochanter_T3_right" class="extend_trochanter_T3"/>
           <geom name="trochanter_T3_right" pos="-0.0412 0.0199 0.071" quat="-0.253 0.2 -0.946 -0.0453" mesh="trochanter_T3_right"/>
@@ -770,7 +776,7 @@
                       <geom name="tarsus4_T3_right" pos="0.0413 0.136 0.119" quat="0.124 0.216 -0.913 -0.322" mesh="tarsus_T3_4_right"/>
                       <geom name="tarsus4_T3_right_collision" class="collision" size="0.00126" fromto="0 0 0 0 -0.00983 0"/>
                       <body name="tarsal_claw_T3_right" pos="0 -0.00983 0" quat="-0.999 0.00497 -0.0407 -0.00117">
-                        <joint name="tarsal_claw_T3_right" class="extend_tarsal_segment"/>
+                        <joint name="tarsal_claw_T3_right" class="extend_tarsal_claw"/>
                         <geom name="tarsal_claw_T3_right" pos="0.0317 0.145 0.123" quat="0.0858 0.229 -0.916 -0.318" mesh="tarsal_claw_T3_5_right"/>
                         <geom name="tarsal_claw_T3_right_collision" class="adhesion-collision" type="capsule" size="0.00147" fromto="0 0 0.0004 0 -0.011 -0.0008"/>
                         <geom name="tarsal_claw_T3_right_black" material="black" pos="0.0317 0.145 0.123" quat="0.0858 0.229 -0.916 -0.318" mesh="tarsal_claw_T3_5_right_black"/>
@@ -808,6 +814,10 @@
     <exclude name="trochanter_T3_left_trochanter_T3_right" body1="trochanter_T3_left" body2="trochanter_T3_right"/>
     <exclude name="rostrum_labrum_left" body1="rostrum" body2="labrum_left"/>
     <exclude name="rostrum_labrum_right" body1="rostrum" body2="labrum_right"/>
+    <exclude name="trochanter_T2_left_coxa_T3_left" body1="trochanter_T2_left" body2="coxa_T3_left"/>
+    <exclude name="trochanter_T2_right_coxa_T3_right" body1="trochanter_T2_right" body2="coxa_T3_right"/>
+    <exclude name="femur_T2_left_coxa_T3_left" body1="femur_T2_left" body2="coxa_T3_left"/>
+    <exclude name="femur_T2_right_coxa_T3_right" body1="femur_T2_right" body2="coxa_T3_right"/>
   </contact>
 
   <tendon>
@@ -897,7 +907,7 @@
     <general name="femur_T1_left" class="extend_femur_T1" joint="femur_T1_left"/>
     <general name="tibia_T1_left" class="extend_tibia" joint="tibia_T1_left"/>
     <general name="tarsus1_T1_left" class="extend_tarsus1_T1" joint="tarsus1_T1_left"/>
-    <general name="tarsus2_T1_left" class="extend_tarsal_segment" ctrlrange="-0.9 0.9" tendon="tarsus2_T1_left"/>
+    <general name="tarsus2_T1_left" class="extend_tarsal_segment" ctrlrange="-0.478 0.829" tendon="tarsus2_T1_left"/>
     <general name="coxa_abduct_T1_right" class="abduct_coxa_T1" joint="coxa_abduct_T1_right"/>
     <general name="coxa_twist_T1_right" class="twist_coxa_T1" joint="coxa_twist_T1_right"/>
     <general name="coxa_T1_right" class="extend_coxa_T1" joint="coxa_T1_right"/>
@@ -905,31 +915,31 @@
     <general name="femur_T1_right" class="extend_femur_T1" joint="femur_T1_right"/>
     <general name="tibia_T1_right" class="extend_tibia" joint="tibia_T1_right"/>
     <general name="tarsus1_T1_right" class="extend_tarsus1_T1" joint="tarsus1_T1_right"/>
-    <general name="tarsus2_T1_right" class="extend_tarsal_segment" ctrlrange="-0.9 0.9" tendon="tarsus2_T1_right"/>
+    <general name="tarsus2_T1_right" class="extend_tarsal_segment" ctrlrange="-0.478 0.829" tendon="tarsus2_T1_right"/>
     <general name="coxa_T2_left" class="extend_coxa_T2" joint="coxa_T2_left"/>
     <general name="trochanter_T2_left" class="extend_trochanter_T2" joint="trochanter_T2_left"/>
     <general name="femur_T2_left" class="extend_femur_T2" joint="femur_T2_left"/>
     <general name="tibia_T2_left" class="extend_tibia_T2" joint="tibia_T2_left"/>
     <general name="tarsus1_T2_left" class="extend_tarsus1_T2" joint="tarsus1_T2_left"/>
-    <general name="tarsus2_T2_left" class="extend_tarsal_segment" ctrlrange="-0.9 0.9" tendon="tarsus2_T2_left"/>
+    <general name="tarsus2_T2_left" class="extend_tarsal_segment" ctrlrange="-0.478 0.829" tendon="tarsus2_T2_left"/>
     <general name="coxa_T2_right" class="extend_coxa_T2" joint="coxa_T2_right"/>
     <general name="trochanter_T2_right" class="extend_trochanter_T2" joint="trochanter_T2_right"/>
     <general name="femur_T2_right" class="extend_femur_T2" joint="femur_T2_right"/>
     <general name="tibia_T2_right" class="extend_tibia_T2" joint="tibia_T2_right"/>
     <general name="tarsus1_T2_right" class="extend_tarsus1_T2" joint="tarsus1_T2_right"/>
-    <general name="tarsus2_T2_right" class="extend_tarsal_segment" ctrlrange="-0.9 0.9" tendon="tarsus2_T2_right"/>
+    <general name="tarsus2_T2_right" class="extend_tarsal_segment" ctrlrange="-0.478 0.829" tendon="tarsus2_T2_right"/>
     <general name="coxa_T3_left" class="extend_coxa_T3" joint="coxa_T3_left"/>
     <general name="trochanter_T3_left" class="extend_trochanter_T3" joint="trochanter_T3_left"/>
     <general name="femur_T3_left" class="extend_femur_T3" joint="femur_T3_left"/>
     <general name="tibia_T3_left" class="extend_tibia_T3" joint="tibia_T3_left"/>
     <general name="tarsus1_T3_left" class="extend_tarsus1_T3" joint="tarsus1_T3_left"/>
-    <general name="tarsus2_T3_left" class="extend_tarsal_segment" ctrlrange="-0.9 0.9" tendon="tarsus2_T3_left"/>
+    <general name="tarsus2_T3_left" class="extend_tarsal_segment" ctrlrange="-0.478 0.829" tendon="tarsus2_T3_left"/>
     <general name="coxa_T3_right" class="extend_coxa_T3" joint="coxa_T3_right"/>
     <general name="trochanter_T3_right" class="extend_trochanter_T3" joint="trochanter_T3_right"/>
     <general name="femur_T3_right" class="extend_femur_T3" joint="femur_T3_right"/>
     <general name="tibia_T3_right" class="extend_tibia_T3" joint="tibia_T3_right"/>
     <general name="tarsus1_T3_right" class="extend_tarsus1_T3" joint="tarsus1_T3_right"/>
-    <general name="tarsus2_T3_right" class="extend_tarsal_segment" ctrlrange="-0.9 0.9" tendon="tarsus2_T3_right"/>
+    <general name="tarsus2_T3_right" class="extend_tarsal_segment" ctrlrange="-0.478 0.829" tendon="tarsus2_T3_right"/>
     <adhesion name="adhere_labrum_left" class="adhesion_labrum" body="labrum_left"/>
     <adhesion name="adhere_labrum_right" class="adhesion_labrum" body="labrum_right"/>
     <adhesion name="adhere_tarsal_claw_T1_left" class="adhesion_claw" body="tarsal_claw_T1_left"/>
