@@ -1,0 +1,140 @@
+<?xml version="1.0" ?>
+<mujoco>
+  <worldbody>
+    <geom name="trochanter_flexor_S^org^coxa_T1_right_org_ins_pulleys" mesh="trochanter_flexor_S^org^coxa_T1_right_org_ins_pulleys" pos="0.23880219459533691 0.3707287311553955 0.9214868545532227" quat="1.0 0.0 0.0 0.0" type="mesh" material="org_ins_pulleys"/>
+    <geom name="trochanter_flexor_S^ins^trochanter_T1_right_org_ins_pulleys" mesh="trochanter_flexor_S^ins^trochanter_T1_right_org_ins_pulleys" pos="0.20246154069900513 0.38150978088378906 0.675108790397644" quat="1.0 0.0 0.0 0.0" type="mesh" material="org_ins_pulleys"/>
+    <geom name="trochanter_flexor_L^org^coxa_T1_right_org_ins_pulleys" mesh="trochanter_flexor_L^org^coxa_T1_right_org_ins_pulleys" pos="0.21656593680381775 0.4524199962615967 1.033152461051941" quat="1.0 0.0 0.0 0.0" type="mesh" material="org_ins_pulleys"/>
+    <geom name="trochanter_flexor_L^ins^trochanter_T1_right_org_ins_pulleys" mesh="trochanter_flexor_L^ins^trochanter_T1_right_org_ins_pulleys" pos="0.181437149643898 0.3726518154144287 0.6632295250892639" quat="1.0 0.0 0.0 0.0" type="mesh" material="org_ins_pulleys"/>
+    <geom name="tibia_flexion^org^femur_T1_right_org_ins_pulleys" mesh="tibia_flexion^org^femur_T1_right_org_ins_pulleys" pos="0.3346675634384155 0.41627541184425354 0.7297539710998535" quat="1.0 0.0 0.0 0.0" type="mesh" material="org_ins_pulleys"/>
+    <geom name="tibia_flexion^ins^tibia_T1_right_org_ins_pulleys" mesh="tibia_flexion^ins^tibia_T1_right_org_ins_pulleys" pos="0.6019541621208191 0.6920855045318604 1.0580477714538574" quat="1.0 0.0 0.0 0.0" type="mesh" material="org_ins_pulleys"/>
+    <geom name="tibia_extension^org^femur_T1_right_org_ins_pulleys" mesh="tibia_extension^org^femur_T1_right_org_ins_pulleys" pos="0.2882300615310669 0.43308183550834656 0.7214374542236328" quat="1.0 0.0 0.0 0.0" type="mesh" material="org_ins_pulleys"/>
+    <geom name="tibia_extension^ins^tibia_T1_right_org_ins_pulleys" mesh="tibia_extension^ins^tibia_T1_right_org_ins_pulleys" pos="0.595306932926178 0.681843101978302 1.0915628671646118" quat="1.0 0.0 0.0 0.0" type="mesh" material="org_ins_pulleys"/>
+    <geom name="tarsal_flexor^p6^tarsus_T1_4_right_org_ins_pulleys" mesh="tarsal_flexor^p6^tarsus_T1_4_right_org_ins_pulleys" pos="0.4835541844367981 1.2808564901351929 0.28701329231262207" quat="1.0 0.0 0.0 0.0" type="mesh" material="org_ins_pulleys"/>
+    <geom name="tarsal_flexor^p5^tarsus_T1_3_right_org_ins_pulleys" mesh="tarsal_flexor^p5^tarsus_T1_3_right_org_ins_pulleys" pos="0.48135054111480713 1.2304391860961914 0.3458969295024872" quat="1.0 0.0 0.0 0.0" type="mesh" material="org_ins_pulleys"/>
+    <geom name="tarsal_flexor^p4^tarsus_T1_2_right_org_ins_pulleys" mesh="tarsal_flexor^p4^tarsus_T1_2_right_org_ins_pulleys" pos="0.4798150062561035 1.1720101833343506 0.4089546799659729" quat="1.0 0.0 0.0 0.0" type="mesh" material="org_ins_pulleys"/>
+    <geom name="tarsal_flexor^p3^tarsus_T1_1_right_org_ins_pulleys" mesh="tarsal_flexor^p3^tarsus_T1_1_right_org_ins_pulleys" pos="0.4654994308948517 1.0688471794128418 0.5070865750312805" quat="1.0 0.0 0.0 0.0" type="mesh" material="org_ins_pulleys"/>
+    <geom name="tarsal_flexor^p2^tarsus_T1_1_right_org_ins_pulleys" mesh="tarsal_flexor^p2^tarsus_T1_1_right_org_ins_pulleys" pos="0.46757224202156067 0.9117599725723267 0.6777017116546631" quat="1.0 0.0 0.0 0.0" type="mesh" material="org_ins_pulleys"/>
+    <geom name="tarsal_flexor^p0^tibia_T1_right_org_ins_pulleys" mesh="tarsal_flexor^p0^tibia_T1_right_org_ins_pulleys" pos="0.5968504548072815 0.6927298307418823 1.0796735286712646" quat="1.0 0.0 0.0 0.0" type="mesh" material="org_ins_pulleys"/>
+    <geom name="tarsal_flexor^org^femur_T1_right_org_ins_pulleys" mesh="tarsal_flexor^org^femur_T1_right_org_ins_pulleys" pos="0.3406837284564972 0.40886032581329346 0.7317782640457153" quat="1.0 0.0 0.0 0.0" type="mesh" material="org_ins_pulleys"/>
+    <geom name="tarsal_flexor^ins^tarsal_claw_T1_5_right_org_ins_pulleys" mesh="tarsal_flexor^ins^tarsal_claw_T1_5_right_org_ins_pulleys" pos="0.4876182973384857 1.3293616771697998 0.23259693384170532" quat="1.0 0.0 0.0 0.0" type="mesh" material="org_ins_pulleys"/>
+    <geom name="tarsal_flexion^org^tibia_T1_right_org_ins_pulleys" mesh="tarsal_flexion^org^tibia_T1_right_org_ins_pulleys" pos="0.5525214076042175 0.848300039768219 0.8805204033851624" quat="1.0 0.0 0.0 0.0" type="mesh" material="org_ins_pulleys"/>
+    <geom name="tarsal_flexion^ins^tarsus_T1_1_right_org_ins_pulleys" mesh="tarsal_flexion^ins^tarsus_T1_1_right_org_ins_pulleys" pos="0.47510290145874023 0.9364440441131592 0.6666073203086853" quat="1.0 0.0 0.0 0.0" type="mesh" material="org_ins_pulleys"/>
+    <geom name="tarsal_extension^org^tibia_T1_right_org_ins_pulleys" mesh="tarsal_extension^org^tibia_T1_right_org_ins_pulleys" pos="0.5543256402015686 0.7830584049224854 0.9576651453971863" quat="1.0 0.0 0.0 0.0" type="mesh" material="org_ins_pulleys"/>
+    <geom name="tarsal_extension^ins^tarsus_T1_1_right_org_ins_pulleys" mesh="tarsal_extension^ins^tarsus_T1_1_right_org_ins_pulleys" pos="0.4650131165981293 0.9168139100074768 0.6610187292098999" quat="1.0 0.0 0.0 0.0" type="mesh" material="org_ins_pulleys"/>
+    <geom name="femur_flexor^org^trochanter_T1_right_org_ins_pulleys" mesh="femur_flexor^org^trochanter_T1_right_org_ins_pulleys" pos="0.18246780335903168 0.35665348172187805 0.6267787218093872" quat="1.0 0.0 0.0 0.0" type="mesh" material="org_ins_pulleys"/>
+    <geom name="femur_flexor^ins^femur_T1_right_org_ins_pulleys" mesh="femur_flexor^ins^femur_T1_right_org_ins_pulleys" pos="0.2721973657608032 0.39087626338005066 0.6632888913154602" quat="1.0 0.0 0.0 0.0" type="mesh" material="org_ins_pulleys"/>
+    <geom name="alignment_marker^tarsus_T3_1_right_alignment_markers" mesh="alignment_marker^tarsus_T3_1_right_alignment_markers" pos="0.6282777786254883 -1.088291049003601 0.5955199003219604" quat="1.0 0.0 0.0 0.0" type="mesh" material="alignment_markers"/>
+    <geom name="alignment_marker^tarsus_T3_1_left_alignment_markers" mesh="alignment_marker^tarsus_T3_1_left_alignment_markers" pos="-0.6282771229743958 -1.088291049003601 0.5955191850662231" quat="1.0 0.0 0.0 0.0" type="mesh" material="alignment_markers"/>
+    <geom name="alignment_marker^tarsus_T2_1_right_alignment_markers" mesh="alignment_marker^tarsus_T2_1_right_alignment_markers" pos="0.6869873404502869 0.10690121352672577 0.6683171391487122" quat="1.0 0.0 0.0 0.0" type="mesh" material="alignment_markers"/>
+    <geom name="alignment_marker^tarsus_T2_1_left_alignment_markers" mesh="alignment_marker^tarsus_T2_1_left_alignment_markers" pos="-0.6869869828224182 0.10690055787563324 0.6683170199394226" quat="1.0 0.0 0.0 0.0" type="mesh" material="alignment_markers"/>
+    <geom name="alignment_marker^tarsus_T1_1_right_alignment_markers" mesh="alignment_marker^tarsus_T1_1_right_alignment_markers" pos="0.4743579030036926 0.929161787033081 0.6675885319709778" quat="1.0 0.0 0.0 0.0" type="mesh" material="alignment_markers"/>
+    <geom name="alignment_marker^tarsus_T1_1_left_alignment_markers" mesh="alignment_marker^tarsus_T1_1_left_alignment_markers" pos="-0.47435668110847473 0.929161787033081 0.6675885319709778" quat="1.0 0.0 0.0 0.0" type="mesh" material="alignment_markers"/>
+    <geom name="alignment_marker^tarsal_claw_T3_5_right_alignment_markers" mesh="alignment_marker^tarsal_claw_T3_5_right_alignment_markers" pos="1.0143615007400513 -1.7550603151321411 0.19887763261795044" quat="1.0 0.0 0.0 0.0" type="mesh" material="alignment_markers"/>
+    <geom name="alignment_marker^tarsal_claw_T3_5_left_alignment_markers" mesh="alignment_marker^tarsal_claw_T3_5_left_alignment_markers" pos="-1.014569640159607 -1.755165457725525 0.19856956601142883" quat="1.0 0.0 0.0 0.0" type="mesh" material="alignment_markers"/>
+    <geom name="alignment_marker^tarsal_claw_T2_5_right_alignment_markers" mesh="alignment_marker^tarsal_claw_T2_5_right_alignment_markers" pos="1.3573505878448486 0.3038587272167206 0.19600185751914978" quat="1.0 0.0 0.0 0.0" type="mesh" material="alignment_markers"/>
+    <geom name="alignment_marker^tarsal_claw_T2_5_left_alignment_markers" mesh="alignment_marker^tarsal_claw_T2_5_left_alignment_markers" pos="-1.3578957319259644 0.303884893655777 0.19603963196277618" quat="1.0 0.0 0.0 0.0" type="mesh" material="alignment_markers"/>
+    <geom name="alignment_marker^tarsal_claw_T1_5_right_alignment_markers" mesh="alignment_marker^tarsal_claw_T1_5_right_alignment_markers" pos="0.4888452887535095 1.371839165687561 0.18667426705360413" quat="1.0 0.0 0.0 0.0" type="mesh" material="alignment_markers"/>
+    <geom name="alignment_marker^tarsal_claw_T1_5_left_alignment_markers" mesh="alignment_marker^tarsal_claw_T1_5_left_alignment_markers" pos="-0.4890281558036804 1.3717809915542603 0.18661551177501678" quat="1.0 0.0 0.0 0.0" type="mesh" material="alignment_markers"/>
+    <geom name="34a^org^thorax_org_ins_pulleys" mesh="34a^org^thorax_org_ins_pulleys" pos="0.19903676211833954 0.3838160037994385 1.0999540090560913" quat="1.0 0.0 0.0 0.0" type="mesh" material="org_ins_pulleys"/>
+    <geom name="34^p0^thorax_org_ins_pulleys" mesh="34^p0^thorax_org_ins_pulleys" pos="0.1776413768529892 0.39564645290374756 1.0903598070144653" quat="1.0 0.0 0.0 0.0" type="mesh" material="org_ins_pulleys"/>
+    <geom name="34^org^thorax_org_ins_pulleys" mesh="34^org^thorax_org_ins_pulleys" pos="0.3286665678024292 0.5540594458580017 1.399112343788147" quat="1.0 0.0 0.0 0.0" type="mesh" material="org_ins_pulleys"/>
+    <geom name="34,34a^ins^trochanter_T1_right_org_ins_pulleys" mesh="34,34a^ins^trochanter_T1_right_org_ins_pulleys" pos="0.16297291219234467 0.3343801498413086 0.6423216462135315" quat="1.0 0.0 0.0 0.0" type="mesh" material="org_ins_pulleys"/>
+    <geom name="33^org^thorax_org_ins_pulleys" mesh="33^org^thorax_org_ins_pulleys" pos="0.04869735240936279 0.30334270000457764 1.0404664278030396" quat="1.0 0.0 0.0 0.0" type="mesh" material="org_ins_pulleys"/>
+    <geom name="33^ins^coxa_T1_right_org_ins_pulleys" mesh="33^ins^coxa_T1_right_org_ins_pulleys" pos="0.16365796327590942 0.4260004758834839 0.967174232006073" quat="1.0 0.0 0.0 0.0" type="mesh" material="org_ins_pulleys"/>
+    <geom name="32d^org^thorax_org_ins_pulleys" mesh="32d^org^thorax_org_ins_pulleys" pos="0.26827654242515564 0.3974834680557251 1.1861598491668701" quat="1.0 0.0 0.0 0.0" type="mesh" material="org_ins_pulleys"/>
+    <geom name="32d^ins^coxa_T1_right_org_ins_pulleys" mesh="32d^ins^coxa_T1_right_org_ins_pulleys" pos="0.2607755661010742 0.42640745639801025 1.04301118850708" quat="1.0 0.0 0.0 0.0" type="mesh" material="org_ins_pulleys"/>
+    <geom name="32c^org^thorax_org_ins_pulleys" mesh="32c^org^thorax_org_ins_pulleys" pos="0.21527037024497986 0.37080681324005127 1.1403149366378784" quat="1.0 0.0 0.0 0.0" type="mesh" material="org_ins_pulleys"/>
+    <geom name="32c^ins^coxa_T1_right_org_ins_pulleys" mesh="32c^ins^coxa_T1_right_org_ins_pulleys" pos="0.2607204020023346 0.4231070280075073 1.0310922861099243" quat="1.0 0.0 0.0 0.0" type="mesh" material="org_ins_pulleys"/>
+    <geom name="32b^org^thorax_org_ins_pulleys" mesh="32b^org^thorax_org_ins_pulleys" pos="0.17387665808200836 0.3384816646575928 1.1070797443389893" quat="1.0 0.0 0.0 0.0" type="mesh" material="org_ins_pulleys"/>
+    <geom name="32b^ins^coxa_T1_right_org_ins_pulleys" mesh="32b^ins^coxa_T1_right_org_ins_pulleys" pos="0.2586134374141693 0.414348840713501 1.0169445276260376" quat="1.0 0.0 0.0 0.0" type="mesh" material="org_ins_pulleys"/>
+    <geom name="32a^org^thorax_org_ins_pulleys" mesh="32a^org^thorax_org_ins_pulleys" pos="0.13886065781116486 0.3051105737686157 1.0488009452819824" quat="1.0 0.0 0.0 0.0" type="mesh" material="org_ins_pulleys"/>
+    <geom name="32a^ins^coxa_T1_right_org_ins_pulleys" mesh="32a^ins^coxa_T1_right_org_ins_pulleys" pos="0.25865569710731506 0.4118306636810303 1.012357234954834" quat="1.0 0.0 0.0 0.0" type="mesh" material="org_ins_pulleys"/>
+    <geom name="31c^org^thorax_org_ins_pulleys" mesh="31c^org^thorax_org_ins_pulleys" pos="0.00906631350517273 0.35653603076934814 1.0107309818267822" quat="1.0 0.0 0.0 0.0" type="mesh" material="org_ins_pulleys"/>
+    <geom name="31c^ins^coxa_T1_right_org_ins_pulleys" mesh="31c^ins^coxa_T1_right_org_ins_pulleys" pos="0.16773265600204468 0.4342259168624878 0.9896302223205566" quat="1.0 0.0 0.0 0.0" type="mesh" material="org_ins_pulleys"/>
+    <geom name="31b^org^thorax_org_ins_pulleys" mesh="31b^org^thorax_org_ins_pulleys" pos="0.006576061248779297 0.4209078550338745 1.0388504266738892" quat="1.0 0.0 0.0 0.0" type="mesh" material="org_ins_pulleys"/>
+    <geom name="31a^org^thorax_org_ins_pulleys" mesh="31a^org^thorax_org_ins_pulleys" pos="0.006576061248779297 0.37142670154571533 1.0388504266738892" quat="1.0 0.0 0.0 0.0" type="mesh" material="org_ins_pulleys"/>
+    <geom name="31a,31b^ins^coxa_T1_right_org_ins_pulleys" mesh="31a,31b^ins^coxa_T1_right_org_ins_pulleys" pos="0.21390458941459656 0.4539954662322998 1.0413662195205688" quat="1.0 0.0 0.0 0.0" type="mesh" material="org_ins_pulleys"/>
+    <geom name="29^org^thorax_org_ins_pulleys" mesh="29^org^thorax_org_ins_pulleys" pos="0.41453036665916443 0.33811283111572266 1.271963357925415" quat="1.0 0.0 0.0 0.0" type="mesh" material="org_ins_pulleys"/>
+    <geom name="29^ins^coxa_T1_right_org_ins_pulleys" mesh="29^ins^coxa_T1_right_org_ins_pulleys" pos="0.2661632299423218 0.42576634883880615 1.0377644300460815" quat="1.0 0.0 0.0 0.0" type="mesh" material="org_ins_pulleys"/>
+    <geom name="28e^org^thorax_org_ins_pulleys" mesh="28e^org^thorax_org_ins_pulleys" pos="0.25220218300819397 0.40523219108581543 1.1680411100387573" quat="1.0 0.0 0.0 0.0" type="mesh" material="org_ins_pulleys"/>
+    <geom name="28d^org^thorax_org_ins_pulleys" mesh="28d^org^thorax_org_ins_pulleys" pos="0.2912723422050476 0.4195849895477295 1.191219449043274" quat="1.0 0.0 0.0 0.0" type="mesh" material="org_ins_pulleys"/>
+    <geom name="28c^org^thorax_org_ins_pulleys" mesh="28c^org^thorax_org_ins_pulleys" pos="0.29887697100639343 0.46428096294403076 1.2164745330810547" quat="1.0 0.0 0.0 0.0" type="mesh" material="org_ins_pulleys"/>
+    <geom name="28b^org^thorax_org_ins_pulleys" mesh="28b^org^thorax_org_ins_pulleys" pos="0.2146538496017456 0.5974957942962646 1.3356928825378418" quat="1.0 0.0 0.0 0.0" type="mesh" material="org_ins_pulleys"/>
+    <geom name="28b,28c,28d,28e^p0^thorax_org_ins_pulleys" mesh="28b,28c,28d,28e^p0^thorax_org_ins_pulleys" pos="0.2394670695066452 0.48176494240760803 1.1407177448272705" quat="1.0 0.0 0.0 0.0" type="mesh" material="org_ins_pulleys"/>
+    <geom name="28b,28c,28d,28e^ins^coxa_T1_right_org_ins_pulleys" mesh="28b,28c,28d,28e^ins^coxa_T1_right_org_ins_pulleys" pos="0.21967101097106934 0.4470059871673584 1.0873197317123413" quat="1.0 0.0 0.0 0.0" type="mesh" material="org_ins_pulleys"/>
+    <geom name="28a^org^thorax_org_ins_pulleys" mesh="28a^org^thorax_org_ins_pulleys" pos="0.1852702796459198 0.5511733293533325 1.2201188802719116" quat="1.0 0.0 0.0 0.0" type="mesh" material="org_ins_pulleys"/>
+    <geom name="28a^ins^coxa_T1_right_org_ins_pulleys" mesh="28a^ins^coxa_T1_right_org_ins_pulleys" pos="0.21624554693698883 0.45837974548339844 1.0617448091506958" quat="1.0 0.0 0.0 0.0" type="mesh" material="org_ins_pulleys"/>
+    <geom name="0_0_0_alignment_markers" mesh="0_0_0_alignment_markers" pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" type="mesh" material="alignment_markers"/>
+    <geom name="tarsal_flexor^p1^tibia_T1_right_org_ins_pulleys" mesh="tarsal_flexor^p1^tibia_T1_right_org_ins_pulleys" pos="0.5681043267250061 0.7657387256622314 0.9526141881942749" quat="1.0 0.0 0.0 0.0" type="mesh" material="org_ins_pulleys"/>
+  </worldbody>
+  <asset>
+    <mesh name="trochanter_flexor_S^org^coxa_T1_right_org_ins_pulleys" file="trochanter_flexor_S^org^coxa_T1_right_org_ins_pulleys.msh"/>
+    <material name="org_ins_pulleys" specular="0.5" shininess="0.5999999940395355" reflectance="0.0" rgba="0.03905364125967026 1.0 0.0 1.0"/>
+    <mesh name="trochanter_flexor_S^ins^trochanter_T1_right_org_ins_pulleys" file="trochanter_flexor_S^ins^trochanter_T1_right_org_ins_pulleys.msh"/>
+    <mesh name="trochanter_flexor_L^org^coxa_T1_right_org_ins_pulleys" file="trochanter_flexor_L^org^coxa_T1_right_org_ins_pulleys.msh"/>
+    <mesh name="trochanter_flexor_L^ins^trochanter_T1_right_org_ins_pulleys" file="trochanter_flexor_L^ins^trochanter_T1_right_org_ins_pulleys.msh"/>
+    <mesh name="tibia_flexion^org^femur_T1_right_org_ins_pulleys" file="tibia_flexion^org^femur_T1_right_org_ins_pulleys.msh"/>
+    <mesh name="tibia_flexion^ins^tibia_T1_right_org_ins_pulleys" file="tibia_flexion^ins^tibia_T1_right_org_ins_pulleys.msh"/>
+    <mesh name="tibia_extension^org^femur_T1_right_org_ins_pulleys" file="tibia_extension^org^femur_T1_right_org_ins_pulleys.msh"/>
+    <mesh name="tibia_extension^ins^tibia_T1_right_org_ins_pulleys" file="tibia_extension^ins^tibia_T1_right_org_ins_pulleys.msh"/>
+    <mesh name="tarsal_flexor^p6^tarsus_T1_4_right_org_ins_pulleys" file="tarsal_flexor^p6^tarsus_T1_4_right_org_ins_pulleys.msh"/>
+    <mesh name="tarsal_flexor^p5^tarsus_T1_3_right_org_ins_pulleys" file="tarsal_flexor^p5^tarsus_T1_3_right_org_ins_pulleys.msh"/>
+    <mesh name="tarsal_flexor^p4^tarsus_T1_2_right_org_ins_pulleys" file="tarsal_flexor^p4^tarsus_T1_2_right_org_ins_pulleys.msh"/>
+    <mesh name="tarsal_flexor^p3^tarsus_T1_1_right_org_ins_pulleys" file="tarsal_flexor^p3^tarsus_T1_1_right_org_ins_pulleys.msh"/>
+    <mesh name="tarsal_flexor^p2^tarsus_T1_1_right_org_ins_pulleys" file="tarsal_flexor^p2^tarsus_T1_1_right_org_ins_pulleys.msh"/>
+    <mesh name="tarsal_flexor^p0^tibia_T1_right_org_ins_pulleys" file="tarsal_flexor^p0^tibia_T1_right_org_ins_pulleys.msh"/>
+    <mesh name="tarsal_flexor^org^femur_T1_right_org_ins_pulleys" file="tarsal_flexor^org^femur_T1_right_org_ins_pulleys.msh"/>
+    <mesh name="tarsal_flexor^ins^tarsal_claw_T1_5_right_org_ins_pulleys" file="tarsal_flexor^ins^tarsal_claw_T1_5_right_org_ins_pulleys.msh"/>
+    <mesh name="tarsal_flexion^org^tibia_T1_right_org_ins_pulleys" file="tarsal_flexion^org^tibia_T1_right_org_ins_pulleys.msh"/>
+    <mesh name="tarsal_flexion^ins^tarsus_T1_1_right_org_ins_pulleys" file="tarsal_flexion^ins^tarsus_T1_1_right_org_ins_pulleys.msh"/>
+    <mesh name="tarsal_extension^org^tibia_T1_right_org_ins_pulleys" file="tarsal_extension^org^tibia_T1_right_org_ins_pulleys.msh"/>
+    <mesh name="tarsal_extension^ins^tarsus_T1_1_right_org_ins_pulleys" file="tarsal_extension^ins^tarsus_T1_1_right_org_ins_pulleys.msh"/>
+    <mesh name="femur_flexor^org^trochanter_T1_right_org_ins_pulleys" file="femur_flexor^org^trochanter_T1_right_org_ins_pulleys.msh"/>
+    <mesh name="femur_flexor^ins^femur_T1_right_org_ins_pulleys" file="femur_flexor^ins^femur_T1_right_org_ins_pulleys.msh"/>
+    <mesh name="alignment_marker^tarsus_T3_1_right_alignment_markers" file="alignment_marker^tarsus_T3_1_right_alignment_markers.msh"/>
+    <material name="alignment_markers" specular="0.5" shininess="0.5999999940395355" reflectance="0.0" rgba="0.021590501070022583 0.9275004863739014 1.0 1.0"/>
+    <mesh name="alignment_marker^tarsus_T3_1_left_alignment_markers" file="alignment_marker^tarsus_T3_1_left_alignment_markers.msh"/>
+    <mesh name="alignment_marker^tarsus_T2_1_right_alignment_markers" file="alignment_marker^tarsus_T2_1_right_alignment_markers.msh"/>
+    <mesh name="alignment_marker^tarsus_T2_1_left_alignment_markers" file="alignment_marker^tarsus_T2_1_left_alignment_markers.msh"/>
+    <mesh name="alignment_marker^tarsus_T1_1_right_alignment_markers" file="alignment_marker^tarsus_T1_1_right_alignment_markers.msh"/>
+    <mesh name="alignment_marker^tarsus_T1_1_left_alignment_markers" file="alignment_marker^tarsus_T1_1_left_alignment_markers.msh"/>
+    <mesh name="alignment_marker^tarsal_claw_T3_5_right_alignment_markers" file="alignment_marker^tarsal_claw_T3_5_right_alignment_markers.msh"/>
+    <mesh name="alignment_marker^tarsal_claw_T3_5_left_alignment_markers" file="alignment_marker^tarsal_claw_T3_5_left_alignment_markers.msh"/>
+    <mesh name="alignment_marker^tarsal_claw_T2_5_right_alignment_markers" file="alignment_marker^tarsal_claw_T2_5_right_alignment_markers.msh"/>
+    <mesh name="alignment_marker^tarsal_claw_T2_5_left_alignment_markers" file="alignment_marker^tarsal_claw_T2_5_left_alignment_markers.msh"/>
+    <mesh name="alignment_marker^tarsal_claw_T1_5_right_alignment_markers" file="alignment_marker^tarsal_claw_T1_5_right_alignment_markers.msh"/>
+    <mesh name="alignment_marker^tarsal_claw_T1_5_left_alignment_markers" file="alignment_marker^tarsal_claw_T1_5_left_alignment_markers.msh"/>
+    <mesh name="34a^org^thorax_org_ins_pulleys" file="34a^org^thorax_org_ins_pulleys.msh"/>
+    <mesh name="34^p0^thorax_org_ins_pulleys" file="34^p0^thorax_org_ins_pulleys.msh"/>
+    <mesh name="34^org^thorax_org_ins_pulleys" file="34^org^thorax_org_ins_pulleys.msh"/>
+    <mesh name="34,34a^ins^trochanter_T1_right_org_ins_pulleys" file="34,34a^ins^trochanter_T1_right_org_ins_pulleys.msh"/>
+    <mesh name="33^org^thorax_org_ins_pulleys" file="33^org^thorax_org_ins_pulleys.msh"/>
+    <mesh name="33^ins^coxa_T1_right_org_ins_pulleys" file="33^ins^coxa_T1_right_org_ins_pulleys.msh"/>
+    <mesh name="32d^org^thorax_org_ins_pulleys" file="32d^org^thorax_org_ins_pulleys.msh"/>
+    <mesh name="32d^ins^coxa_T1_right_org_ins_pulleys" file="32d^ins^coxa_T1_right_org_ins_pulleys.msh"/>
+    <mesh name="32c^org^thorax_org_ins_pulleys" file="32c^org^thorax_org_ins_pulleys.msh"/>
+    <mesh name="32c^ins^coxa_T1_right_org_ins_pulleys" file="32c^ins^coxa_T1_right_org_ins_pulleys.msh"/>
+    <mesh name="32b^org^thorax_org_ins_pulleys" file="32b^org^thorax_org_ins_pulleys.msh"/>
+    <mesh name="32b^ins^coxa_T1_right_org_ins_pulleys" file="32b^ins^coxa_T1_right_org_ins_pulleys.msh"/>
+    <mesh name="32a^org^thorax_org_ins_pulleys" file="32a^org^thorax_org_ins_pulleys.msh"/>
+    <mesh name="32a^ins^coxa_T1_right_org_ins_pulleys" file="32a^ins^coxa_T1_right_org_ins_pulleys.msh"/>
+    <mesh name="31c^org^thorax_org_ins_pulleys" file="31c^org^thorax_org_ins_pulleys.msh"/>
+    <mesh name="31c^ins^coxa_T1_right_org_ins_pulleys" file="31c^ins^coxa_T1_right_org_ins_pulleys.msh"/>
+    <mesh name="31b^org^thorax_org_ins_pulleys" file="31b^org^thorax_org_ins_pulleys.msh"/>
+    <mesh name="31a^org^thorax_org_ins_pulleys" file="31a^org^thorax_org_ins_pulleys.msh"/>
+    <mesh name="31a,31b^ins^coxa_T1_right_org_ins_pulleys" file="31a,31b^ins^coxa_T1_right_org_ins_pulleys.msh"/>
+    <mesh name="29^org^thorax_org_ins_pulleys" file="29^org^thorax_org_ins_pulleys.msh"/>
+    <mesh name="29^ins^coxa_T1_right_org_ins_pulleys" file="29^ins^coxa_T1_right_org_ins_pulleys.msh"/>
+    <mesh name="28e^org^thorax_org_ins_pulleys" file="28e^org^thorax_org_ins_pulleys.msh"/>
+    <mesh name="28d^org^thorax_org_ins_pulleys" file="28d^org^thorax_org_ins_pulleys.msh"/>
+    <mesh name="28c^org^thorax_org_ins_pulleys" file="28c^org^thorax_org_ins_pulleys.msh"/>
+    <mesh name="28b^org^thorax_org_ins_pulleys" file="28b^org^thorax_org_ins_pulleys.msh"/>
+    <mesh name="28b,28c,28d,28e^p0^thorax_org_ins_pulleys" file="28b,28c,28d,28e^p0^thorax_org_ins_pulleys.msh"/>
+    <mesh name="28b,28c,28d,28e^ins^coxa_T1_right_org_ins_pulleys" file="28b,28c,28d,28e^ins^coxa_T1_right_org_ins_pulleys.msh"/>
+    <mesh name="28a^org^thorax_org_ins_pulleys" file="28a^org^thorax_org_ins_pulleys.msh"/>
+    <mesh name="28a^ins^coxa_T1_right_org_ins_pulleys" file="28a^ins^coxa_T1_right_org_ins_pulleys.msh"/>
+    <mesh name="0_0_0_alignment_markers" file="0_0_0_alignment_markers.msh"/>
+    <mesh name="tarsal_flexor^p1^tibia_T1_right_org_ins_pulleys" file="tarsal_flexor^p1^tibia_T1_right_org_ins_pulleys.msh"/>
+  </asset>
+  <compiler boundmass="1e-3" boundinertia="1e-9"/>
+</mujoco>
