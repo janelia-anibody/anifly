@@ -1,4 +1,5 @@
 mujoco
+mujoco-mjx
 dm_control
 numpy
 jax
