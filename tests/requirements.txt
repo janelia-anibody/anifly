@@ -1,5 +1,5 @@
-mujoco
-mujoco-mjx
+mujoco==3.3.3
+mujoco-mjx==3.3.3
 dm_control
 numpy
 jax
