@@ -7,10 +7,8 @@
            width="100" height="100"/>
   </asset>
 
-  <include file="fruitfly.xml"/>
-
   <worldbody>
-    <geom name="floor" type="plane" size="5 5 .1" material="grid" pos="0 0 -.116" solref="0.0002 1"/>
+    <geom name="floor" type="plane" size="5 5 .1" material="grid" pos="0 0 0" solref="0.0002 1"/>
   </worldbody>
 
 </mujoco>
