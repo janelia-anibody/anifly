@@ -1,4 +1,13 @@
-"""Check if .obj meshes have duplicate vertices or faces."""
+"""Check if .obj meshes have duplicate vertices or faces.
+
+Example usage:
+
+Check all .obj files in this directory:
+python validate_mesh.py path/to/fruitfly/assets
+
+Check one mesh:
+python validate_mesh.py path/to/abdomen_1_body.obj
+"""
 
 import argparse
 import os
@@ -166,6 +175,15 @@ def load_obj_pos_idx(path: str) -> tuple[np.ndarray[float], np.ndarray[int]]:
 
 
 if __name__ == "__main__":
+    """
+    Example usage:
+
+    Check all .obj files in this directory:
+    python validate_mesh.py path/to/fruitfly/assets
+
+    Check one mesh:
+    python validate_mesh.py path/to/abdomen_1_body.obj
+    """
 
     parser = argparse.ArgumentParser()
     parser.add_argument('path', type=str,
