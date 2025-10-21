@@ -9,7 +9,7 @@ from mujoco_utils import quaternions
 
 
 # Assume fixed directory structure for now.
-fly_model_path = '../../fruitfly_v2/assets/fruitfly.xml'
+fly_model_path = '../assets/fruitfly.xml'
 blender_export_path = 'blender-exports/markers-T1/FLy2forelimbrig2_decimated2.xml'
 
 output_filename = 'fruitfly-muscles-T1.xml'
