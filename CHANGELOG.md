@@ -1,7 +1,7 @@
 # Changelog
 All notable changes to this project will be documented here.
 
-
+<a id="v2.0"></a>
 ## v2.0 (2025-10-27)
 - Meshes extracted from higher-magnification confocal scans (v1.0 - 25x objective resolution; v2.0 - 40x).
 Two versions of the model exoskeleton exist, one with hi-def meshes, one with simplified meshes.
