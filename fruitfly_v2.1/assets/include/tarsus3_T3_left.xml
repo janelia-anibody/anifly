@@ -1,0 +1,33 @@
+<mujoco>
+  <site name="mu_T3_tarsal_flexor^p5^tarsus_T3_3_left" class="muscle" pos="-4.36e-05 0.0119 -0.000647"/>
+  <site name="cs_T3_tarsus_3_left_3862^tarsus_T3_3_left" class="camp_sens" pos="0.000814 0.0128 0.000476"/>
+  <site name="br_T3_tarsus_3_left_3864^tarsus_T3_3_left" class="bristle" pos="-0.00134 0.00853 -7.15e-05"/>
+  <site name="br_T3_tarsus_3_left_3866^tarsus_T3_3_left" class="bristle" pos="-0.00142 0.00643 -0.000797"/>
+  <site name="br_T3_tarsus_3_left_3868^tarsus_T3_3_left" class="bristle" pos="0.00152 0.012 -0.00113"/>
+  <site name="br_T3_tarsus_3_left_3870^tarsus_T3_3_left" class="bristle" pos="0.000348 0.00405 0.00114"/>
+  <site name="br_T3_tarsus_3_left_3872^tarsus_T3_3_left" class="bristle" pos="0.000102 0.00762 0.00144"/>
+  <site name="br_T3_tarsus_3_left_3874^tarsus_T3_3_left" class="bristle" pos="0.00156 0.00444 -0.00075"/>
+  <site name="br_T3_tarsus_3_left_3876^tarsus_T3_3_left" class="bristle" pos="0.00119 0.00327 -0.00175"/>
+  <site name="br_T3_tarsus_3_left_3878^tarsus_T3_3_left" class="bristle" pos="0.00113 0.00499 -0.00176"/>
+  <site name="br_T3_tarsus_3_left_3880^tarsus_T3_3_left" class="bristle" pos="0.00121 0.00703 -0.00178"/>
+  <site name="br_T3_tarsus_3_left_3882^tarsus_T3_3_left" class="bristle" pos="0.00103 0.00907 -0.00197"/>
+  <site name="br_T3_tarsus_3_left_3884^tarsus_T3_3_left" class="bristle" pos="0.00124 0.0108 -0.00195"/>
+  <site name="br_T3_tarsus_3_left_3886^tarsus_T3_3_left" class="bristle" pos="-0.000879 0.00322 -0.00155"/>
+  <site name="br_T3_tarsus_3_left_3888^tarsus_T3_3_left" class="bristle" pos="-0.000886 0.00525 -0.00161"/>
+  <site name="br_T3_tarsus_3_left_3890^tarsus_T3_3_left" class="bristle" pos="-0.000864 0.0074 -0.00164"/>
+  <site name="br_T3_tarsus_3_left_3892^tarsus_T3_3_left" class="bristle" pos="-0.000859 0.00975 -0.0017"/>
+  <site name="br_T3_tarsus_3_left_3894^tarsus_T3_3_left" class="bristle" pos="0.00166 0.00884 -0.000726"/>
+  <site name="br_T3_tarsus_3_left_3896^tarsus_T3_3_left" class="bristle" pos="-0.00121 0.00333 -0.000699"/>
+  <site name="br_T3_tarsus_3_left_3898^tarsus_T3_3_left" class="bristle" pos="-0.00114 0.00475 0.000286"/>
+  <site name="br_T3_tarsus_3_left_3900^tarsus_T3_3_left" class="bristle" pos="0.000974 0.00798 0.000912"/>
+  <site name="br_T3_tarsus_3_left_3902^tarsus_T3_3_left" class="bristle" pos="-0.000701 0.00567 0.00109"/>
+  <site name="br_T3_tarsus_3_left_3904^tarsus_T3_3_left" class="bristle" pos="0.0012 0.00466 0.000441"/>
+  <site name="br_T3_tarsus_3_left_3906^tarsus_T3_3_left" class="bristle" pos="-0.00116 0.0109 0.00037"/>
+  <site name="br_T3_tarsus_3_left_3908^tarsus_T3_3_left" class="bristle" pos="-0.00133 0.00924 -0.000879"/>
+  <site name="br_T3_tarsus_3_left_3910^tarsus_T3_3_left" class="bristle" pos="0.00106 0.0126 -0.00193"/>
+  <site name="br_T3_tarsus_3_left_3912^tarsus_T3_3_left" class="bristle" pos="-0.000847 0.012 -0.00172"/>
+  <site name="br_T3_tarsus_3_left_3914^tarsus_T3_3_left" class="bristle" pos="-0.00133 0.0121 -0.000862"/>
+  <site name="br_T3_tarsus_3_left_3916^tarsus_T3_3_left" class="bristle" pos="-0.000564 0.0104 0.00118"/>
+  <site name="br_T3_tarsus_3_left_3918^tarsus_T3_3_left" class="bristle" pos="0.000412 0.0103 0.00121"/>
+  <site name="br_T3_tarsus_3_left_3920^tarsus_T3_3_left" class="bristle" pos="0.00131 0.0106 0.000441"/>
+</mujoco>
