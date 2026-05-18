@@ -1,0 +1,26 @@
+<mujoco>
+  <site name="mu_proboscis_muscle_7_right^org^haustellum" class="muscle" pos="0.00102 0.00244 -0.00421"/>
+  <site name="mu_proboscis_muscle_7_left^org^haustellum" class="muscle" pos="-0.00103 0.00244 -0.0042"/>
+  <site name="mu_proboscis_muscle_6_right^org^haustellum" class="muscle" pos="0.00642 0.000738 -0.000954"/>
+  <site name="mu_proboscis_muscle_6_left^org^haustellum" class="muscle" pos="-0.00642 0.000733 -0.000948"/>
+  <site name="mu_proboscis_muscle_4_right^p3^haustellum" class="muscle" pos="0.0112 -0.00363 0.0034"/>
+  <site name="mu_proboscis_muscle_4_left^p3^haustellum" class="muscle" pos="-0.0112 -0.00364 0.00341"/>
+  <site name="mu_proboscis_muscle_4_right^p2^haustellum" class="muscle" pos="0.00962 -0.0041 0.0045"/>
+  <site name="mu_proboscis_muscle_4_left^p2^haustellum" class="muscle" pos="-0.00961 -0.00411 0.00451"/>
+  <site name="mu_proboscis_muscle_4_right^p1^haustellum" class="muscle" pos="0.00879 -0.00318 0.00521"/>
+  <site name="mu_proboscis_muscle_4_left^p1^haustellum" class="muscle" pos="-0.00878 -0.00319 0.00521"/>
+  <site name="mu_proboscis_muscle_4_right^ins^haustellum" class="muscle" pos="0.0112 -0.00207 0.00361"/>
+  <site name="mu_proboscis_muscle_4_left^ins^haustellum" class="muscle" pos="-0.0111 -0.00208 0.00362"/>
+  <site name="mu_proboscis_muscle_3M_right^ins^haustellum" class="muscle" pos="0.00515 0.00521 0.00573"/>
+  <site name="mu_proboscis_muscle_3M_left^ins^haustellum" class="muscle" pos="-0.00515 0.0052 0.00574"/>
+  <site name="mu_proboscis_muscle_3L_right^ins^haustellum" class="muscle" pos="0.00662 0.00416 0.00787"/>
+  <site name="mu_proboscis_muscle_3L_left^ins^haustellum" class="muscle" pos="-0.00661 0.00416 0.00787"/>
+  <site name="mu_proboscis_muscle_2V_right^p0^haustellum" class="muscle" pos="0.0088 -0.00103 0.00255"/>
+  <site name="mu_proboscis_muscle_2V_left^p0^haustellum" class="muscle" pos="-0.0088 -0.00103 0.00256"/>
+  <site name="mu_proboscis_muscle_2V_right^ins^haustellum" class="muscle" pos="0.00621 0.00499 0.0046"/>
+  <site name="mu_proboscis_muscle_2V_left^ins^haustellum" class="muscle" pos="-0.00621 0.00499 0.00461"/>
+  <site name="mu_proboscis_muscle_2D_right^ins^haustellum" class="muscle" pos="0.0126 -0.00362 0.00354"/>
+  <site name="mu_proboscis_muscle_2D_left^ins^haustellum" class="muscle" pos="-0.0126 -0.00363 0.00356"/>
+  <site name="mu_proboscis_muscle_1_right^ins^haustellum" class="muscle" pos="0.00534 0.000123 -0.00154"/>
+  <site name="mu_proboscis_muscle_1_left^ins^haustellum" class="muscle" pos="-0.00534 0.000118 -0.00153"/>
+</mujoco>
