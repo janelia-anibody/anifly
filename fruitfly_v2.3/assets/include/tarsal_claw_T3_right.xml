@@ -1,0 +1,32 @@
+<mujoco>
+  <site name="cs_T3_Ta5G^tarsal_claw_T3_right%.001" class="camp_sens" size="8.47e-05 8.39e-05 8.39e-05" pos="0.00107 -0.00876 6.41e-05"/>
+  <site name="cs_T3_Ta5G^tarsal_claw_T3_right%.002" class="camp_sens" size="0.000123 0.000121 0.000121" pos="0.000966 -0.00873 0.000246"/>
+  <site name="cs_T3_Ta5G^tarsal_claw_T3_right%.003" class="camp_sens" size="0.000123 0.000121 0.000121" pos="-0.000537 -0.00888 0.000584"/>
+  <site name="cs_T3_Ta5G^tarsal_claw_T3_right%.004" class="camp_sens" size="0.0001 9.95e-05 9.95e-05" pos="-0.00073 -0.00891 0.000443"/>
+  <site name="mu_T3_tarsal_flexor,mu_T3_LTF_tibia^ins^tarsal_claw_T3_right" class="muscle" pos="9.03e-05 -0.00911 0.000169"/>
+  <site name="br_T3_tarsal_claw_right_3612^tarsal_claw_T3_right" class="bristle" pos="-0.00112 -0.00712 0.000471"/>
+  <site name="br_T3_tarsal_claw_right_3614^tarsal_claw_T3_right" class="bristle" pos="-0.000379 -0.00968 -0.00236"/>
+  <site name="br_T3_tarsal_claw_right_3616^tarsal_claw_T3_right" class="bristle" pos="-0.00101 -0.00327 0.000279"/>
+  <site name="br_T3_tarsal_claw_right_3618^tarsal_claw_T3_right" class="bristle" pos="0.0015 -0.00554 0.000123"/>
+  <site name="br_T3_tarsal_claw_right_3620^tarsal_claw_T3_right" class="bristle" pos="0.000998 -0.0096 -0.00178"/>
+  <site name="br_T3_tarsal_claw_right_3622^tarsal_claw_T3_right" class="bristle" pos="-0.000983 -0.00611 -0.0021"/>
+  <site name="br_T3_tarsal_claw_right_3624^tarsal_claw_T3_right" class="bristle" pos="0.00114 -0.00618 -0.00148"/>
+  <site name="br_T3_tarsal_claw_right_3626^tarsal_claw_T3_right" class="bristle" pos="0.000671 -0.00871 0.00061"/>
+  <site name="br_T3_tarsal_claw_right_3628^tarsal_claw_T3_right" class="bristle" pos="-6.58e-05 -0.00871 0.000814"/>
+  <site name="br_T3_tarsal_claw_right_3630^tarsal_claw_T3_right" class="bristle" pos="-0.000569 -0.0071 0.000907"/>
+  <site name="br_T3_tarsal_claw_right_3632^tarsal_claw_T3_right" class="bristle" pos="0.000899 -0.00249 0.000622"/>
+  <site name="br_T3_tarsal_claw_right_3634^tarsal_claw_T3_right" class="bristle" pos="0.000105 -0.00619 -0.00257"/>
+  <site name="br_T3_tarsal_claw_right_3636^tarsal_claw_T3_right" class="bristle" pos="-0.0006 -0.00323 0.000913"/>
+  <site name="br_T3_tarsal_claw_right_3638^tarsal_claw_T3_right" class="bristle" pos="-0.000385 -0.00512 0.000983"/>
+  <site name="br_T3_tarsal_claw_right_3640^tarsal_claw_T3_right" class="bristle" pos="0.00101 -0.00516 0.000629"/>
+  <site name="br_T3_tarsal_claw_right_3642^tarsal_claw_T3_right" class="bristle" pos="-0.00104 -0.00254 -0.000844"/>
+  <site name="br_T3_tarsal_claw_right_3644^tarsal_claw_T3_right" class="bristle" pos="-0.00137 -0.0061 -0.000705"/>
+  <site name="br_T3_tarsal_claw_right_3646^tarsal_claw_T3_right" class="bristle" pos="-0.00139 -0.00959 -0.00099"/>
+  <site name="br_T3_tarsal_claw_right_3648^tarsal_claw_T3_right" class="bristle" pos="-0.00101 -0.00893 -0.00189"/>
+  <site name="br_T3_tarsal_claw_right_3650^tarsal_claw_T3_right" class="bristle" pos="0.000341 -0.00274 -0.00187"/>
+  <site name="br_T3_tarsal_claw_right_3652^tarsal_claw_T3_right" class="bristle" pos="0.00145 -0.00777 -3.73e-05"/>
+  <site name="br_T3_tarsal_claw_right_3654^tarsal_claw_T3_right" class="bristle" pos="0.00108 -0.00729 0.000707"/>
+  <site name="br_T3_tarsal_claw_right_3656^tarsal_claw_T3_right" class="bristle" pos="0.000887 -0.00255 -0.00116"/>
+  <site name="br_T3_tarsal_claw_right_3658^tarsal_claw_T3_right" class="bristle" pos="0.00122 -0.00248 -0.000223"/>
+  <site name="br_T3_tarsal_claw_right_3660^tarsal_claw_T3_right" class="bristle" pos="0.000419 -0.00885 -0.00219"/>
+</mujoco>

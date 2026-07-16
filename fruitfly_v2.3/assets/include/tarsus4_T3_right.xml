@@ -1,0 +1,22 @@
+<mujoco>
+  <site name="mu_T3_tarsal_flexor,mu_T3_LTF_tibia^p6^tarsus_T3_4_right" class="muscle" pos="1e-05 -0.00902 0.000426"/>
+  <site name="br_T3_tarsus_4_right_3574^tarsus_T3_4_right" class="bristle" pos="-0.000526 -0.0106 0.00153"/>
+  <site name="br_T3_tarsus_4_right_3576^tarsus_T3_4_right" class="bristle" pos="0.00118 -0.0103 0.00122"/>
+  <site name="br_T3_tarsus_4_right_3578^tarsus_T3_4_right" class="bristle" pos="0.00146 -0.00864 -0.000408"/>
+  <site name="br_T3_tarsus_4_right_3580^tarsus_T3_4_right" class="bristle" pos="0.00144 -0.00604 8.81e-05"/>
+  <site name="br_T3_tarsus_4_right_3582^tarsus_T3_4_right" class="bristle" pos="0.00109 -0.00525 0.00101"/>
+  <site name="br_T3_tarsus_4_right_3584^tarsus_T3_4_right" class="bristle" pos="0.000365 -0.00369 -0.00129"/>
+  <site name="br_T3_tarsus_4_right_3586^tarsus_T3_4_right" class="bristle" pos="-0.000388 -0.0039 -0.00126"/>
+  <site name="br_T3_tarsus_4_right_3588^tarsus_T3_4_right" class="bristle" pos="-0.001 -0.0034 -0.000605"/>
+  <site name="br_T3_tarsus_4_right_3590^tarsus_T3_4_right" class="bristle" pos="-0.00122 -0.00421 0.000507"/>
+  <site name="br_T3_tarsus_4_right_3592^tarsus_T3_4_right" class="bristle" pos="-6.3e-07 -0.00759 -0.00174"/>
+  <site name="br_T3_tarsus_4_right_3594^tarsus_T3_4_right" class="bristle" pos="-0.00134 -0.00798 -0.000308"/>
+  <site name="br_T3_tarsus_4_right_3596^tarsus_T3_4_right" class="bristle" pos="0.000888 -0.00773 -0.00141"/>
+  <site name="br_T3_tarsus_4_right_3598^tarsus_T3_4_right" class="bristle" pos="0.00104 -0.00366 -0.000678"/>
+  <site name="br_T3_tarsus_4_right_3600^tarsus_T3_4_right" class="bristle" pos="-0.00119 -0.00852 0.00107"/>
+  <site name="br_T3_tarsus_4_right_3602^tarsus_T3_4_right" class="bristle" pos="-0.00067 -0.00833 0.00162"/>
+  <site name="br_T3_tarsus_4_right_3604^tarsus_T3_4_right" class="bristle" pos="-0.000775 -0.00575 0.00146"/>
+  <site name="br_T3_tarsus_4_right_3606^tarsus_T3_4_right" class="bristle" pos="0.000909 -0.00276 0.00101"/>
+  <site name="br_T3_tarsus_4_right_3608^tarsus_T3_4_right" class="bristle" pos="-0.000808 -0.00328 0.00132"/>
+  <site name="br_T3_tarsus_4_right_3610^tarsus_T3_4_right" class="bristle" pos="0.00107 -0.00792 0.00118"/>
+</mujoco>
