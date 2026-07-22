@@ -1,6 +1,6 @@
 <mujoco>
-  <site name="cs_T2_Ta3G^tarsus_T2_3_left%.003" class="camp_sens" size="0.000231 0.00019 0.00019" pos="0.000878 0.0123 0.000116"/>
-  <site name="cs_T2_Ta3G^tarsus_T2_3_left%.004" class="camp_sens" size="0.000228 0.000178 0.000178" pos="-0.000958 0.0121 0.000128"/>
+  <site name="cs_T2_Ta3G^tarsus_T2_3_left%.003" class="camp_sens" size="0.000231 0.00019 0.00019" pos="0.000878 0.0123 0.000116" quat="0.34 0.226 0.457 0.79"/>
+  <site name="cs_T2_Ta3G^tarsus_T2_3_left%.004" class="camp_sens" size="0.000228 0.000178 0.000178" pos="-0.000958 0.0121 0.000128" quat="0.17 0.852 0.482 0.112"/>
   <site name="mu_T2_tarsal_flexor,mu_T2_LTF_tibia^p4^tarsus_T2_3_left" class="muscle" pos="4.74e-05 0.0112 -0.000877"/>
   <site name="br_T2_tarsus_T2_3_left_2262^tarsus_T2_3_left" class="bristle" pos="-0.00108 0.00789 0.000796"/>
   <site name="br_T2_tarsus_T2_3_left_2264^tarsus_T2_3_left" class="bristle" pos="-0.00168 0.0095 -0.000956"/>

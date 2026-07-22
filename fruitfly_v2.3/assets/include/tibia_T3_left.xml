@@ -1,9 +1,9 @@
 <mujoco>
-  <site name="cs_T3_TiGV^tibia_T3_left%.002" class="camp_sens" size="0.000239 0.000191 0.000191" pos="-0.000896 0.0142 0.00288"/>
-  <site name="cs_T3_TiGD^tibia_T3_left%.001" class="camp_sens" size="0.000225 0.00019 0.00019" pos="-0.00201 0.00699 0.00659"/>
-  <site name="cs_T3_TiGD^tibia_T3_left%.004" class="camp_sens" size="0.000239 0.000193 0.000193" pos="-0.00283 0.00779 0.00679"/>
-  <site name="cs_T3_TiGV^tibia_T3_left%.003" class="camp_sens" size="0.000237 0.000193 0.000193" pos="-0.00312 0.0152 0.00303"/>
-  <site name="cs_T3_TiGV^tibia_T3_left%.006" class="camp_sens" size="0.000232 0.000192 0.000192" pos="-0.00253 0.0139 0.0028"/>
+  <site name="cs_T3_TiGV^tibia_T3_left%.002" class="camp_sens" size="0.000239 0.000191 0.000191" pos="-0.000896 0.0142 0.00288" quat="-0.802 0.57 0.138 0.116"/>
+  <site name="cs_T3_TiGD^tibia_T3_left%.001" class="camp_sens" size="0.000225 0.00019 0.00019" pos="-0.00201 0.00699 0.00659" quat="-0.0854 0.992 0.0205 -0.0939"/>
+  <site name="cs_T3_TiGD^tibia_T3_left%.004" class="camp_sens" size="0.000239 0.000193 0.000193" pos="-0.00283 0.00779 0.00679" quat="-0.805 0.577 0.116 0.0766"/>
+  <site name="cs_T3_TiGV^tibia_T3_left%.003" class="camp_sens" size="0.000237 0.000193 0.000193" pos="-0.00312 0.0152 0.00303" quat="-0.911 0.365 -0.15 -0.117"/>
+  <site name="cs_T3_TiGV^tibia_T3_left%.006" class="camp_sens" size="0.000232 0.000192 0.000192" pos="-0.00253 0.0139 0.0028" quat="-0.731 0.674 -0.0529 -0.0933"/>
   <site name="mu_T3_tibia_flexion_L^ins^tibia_T3_left" class="muscle" pos="-0.00258 0.00389 0.000901"/>
   <site name="mu_T3_tibia_extension^ins^tibia_T3_left" class="muscle" pos="-0.00131 -0.00195 -0.00126"/>
   <site name="mu_T3_tibia_acc_flexion_2^ins^tibia_T3_left" class="muscle" pos="-0.00292 0.00387 0.000991"/>

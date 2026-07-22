@@ -1,7 +1,7 @@
 <mujoco>
-  <site name="cs_T1_Ta1G^tarsus_T1_1_left%.003" class="camp_sens" size="0.00021 0.000208 0.000208" pos="0.00213 0.0215 0.0028"/>
-  <site name="cs_T1_Ta1G^tarsus_T1_1_left%.004" class="camp_sens" size="0.00021 0.000209 0.000209" pos="0.000368 0.0215 0.0019"/>
-  <site name="cs_T1_Ta1S^tarsus_T1_1_left%.001" class="camp_sens" size="0.000287 0.00021 0.00021" pos="0.00086 0.00655 -0.00201"/>
+  <site name="cs_T1_Ta1G^tarsus_T1_1_left%.003" class="camp_sens" size="0.00021 0.000208 0.000208" pos="0.00213 0.0215 0.0028" quat="-0.122 0.595 0.173 0.776"/>
+  <site name="cs_T1_Ta1G^tarsus_T1_1_left%.004" class="camp_sens" size="0.00021 0.000209 0.000209" pos="0.000368 0.0215 0.0019" quat="-0.527 0.301 0.697 0.382"/>
+  <site name="cs_T1_Ta1S^tarsus_T1_1_left%.001" class="camp_sens" size="0.000287 0.00021 0.00021" pos="0.00086 0.00655 -0.00201" quat="0.654 0.183 -0.119 -0.725"/>
   <site name="mu_T1_tarsal_extension^ins^tarsus_T1_1_left" class="muscle" pos="0.000383 -0.000296 -0.00161"/>
   <site name="mu_T1_tarsal_flexion^ins^tarsus_T1_1_left" class="muscle" pos="0.000121 0.000538 0.000491"/>
   <site name="mu_T1_tarsal_flexor,mu_T1_LTF_tibia^p2^tarsus_T1_1_left" class="muscle" pos="0.000336 -0.0019 -0.000887"/>

@@ -1,8 +1,8 @@
 <mujoco>
-  <site name="cs_T1_Ta5G^tarsus_T1_1_right%.001" class="camp_sens" size="8.47e-05 8.33e-05 8.33e-05" pos="0.00124 -0.00763 0.000341"/>
-  <site name="cs_T1_Ta5G^tarsus_T1_1_right%.002" class="camp_sens" size="0.000123 0.000121 0.000121" pos="0.00114 -0.00761 0.000533"/>
-  <site name="cs_T1_Ta5G^tarsus_T1_1_right%.003" class="camp_sens" size="0.000123 0.000123 0.000123" pos="-0.000417 -0.00773 0.000912"/>
-  <site name="cs_T1_Ta5G^tarsus_T1_1_right%.004" class="camp_sens" size="0.0001 9.87e-05 9.87e-05" pos="-0.000611 -0.00775 0.000778"/>
+  <site name="cs_T1_Ta5G^tarsus_T1_1_right%.001" class="camp_sens" size="8.47e-05 8.33e-05 8.33e-05" pos="0.00124 -0.00763 0.000341" quat="0.373 0.603 -0.3 0.638"/>
+  <site name="cs_T1_Ta5G^tarsus_T1_1_right%.002" class="camp_sens" size="0.000123 0.000121 0.000121" pos="0.00114 -0.00761 0.000533" quat="0.699 -0.121 -0.704 -0.041"/>
+  <site name="cs_T1_Ta5G^tarsus_T1_1_right%.003" class="camp_sens" size="0.000123 0.000123 0.000123" pos="-0.000417 -0.00773 0.000912" quat="0.692 -0.154 -0.701 -0.0742"/>
+  <site name="cs_T1_Ta5G^tarsus_T1_1_right%.004" class="camp_sens" size="0.0001 9.87e-05 9.87e-05" pos="-0.000611 -0.00775 0.000778" quat="0.698 -0.128 -0.703 -0.048"/>
   <site name="mu_T1_tarsal_flexor,mu_T1_LTF_tibia^ins^tarsal_claw_T1_right" class="muscle" pos="5.36e-05 -0.00661 0.000259"/>
   <site name="br_T1_tarsal_claw_right_1322^tarsal_claw_T1_right" class="bristle" pos="-0.000357 -0.00855 -0.0024"/>
   <site name="br_T1_tarsal_claw_right_1324^tarsal_claw_T1_right" class="bristle" pos="0.00151 -0.00567 -0.00148"/>

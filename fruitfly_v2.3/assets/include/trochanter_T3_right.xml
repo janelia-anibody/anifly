@@ -1,20 +1,20 @@
 <mujoco>
-  <site name="cs_T3_TrG^trochanter_T3_right%.001" class="camp_sens" size="0.000266 0.000221 0.000221" pos="0.00183 -0.00863 0.000884"/>
-  <site name="cs_T3_TrG^trochanter_T3_right%.002" class="camp_sens" size="0.000294 0.00023 0.00023" pos="0.0016 -0.00903 0.00051"/>
-  <site name="cs_T3_TrG^trochanter_T3_right%.003" class="camp_sens" size="0.000282 0.000231 0.000231" pos="0.00139 -0.00942 0.000142"/>
-  <site name="cs_T3_TrFP^trochanter_T3_right%.004" class="camp_sens" size="0.000201 0.000115 0.000115" pos="-0.00158 -0.00606 -0.00344"/>
-  <site name="cs_T3_TrFP^trochanter_T3_right%.005" class="camp_sens" size="0.000262 0.000158 0.000158" pos="-0.00191 -0.00622 -0.00353"/>
-  <site name="cs_T3_TrFP^trochanter_T3_right%.006" class="camp_sens" size="0.000298 0.000214 0.000214" pos="-0.00222 -0.00648 -0.00366"/>
-  <site name="cs_T3_TrFP^trochanter_T3_right%.007" class="camp_sens" size="0.000262 0.000188 0.000188" pos="-0.00271 -0.00669 -0.00368"/>
-  <site name="cs_T3_TrFP^trochanter_T3_right%.008" class="camp_sens" size="0.000263 0.000182 0.000182" pos="-0.00246 -0.00601 -0.00342"/>
-  <site name="cs_T3_TrFP^trochanter_T3_right%.009" class="camp_sens" size="0.000228 0.000159 0.000159" pos="-0.0028 -0.00628 -0.00345"/>
-  <site name="cs_T3_TrFP^trochanter_T3_right%.010" class="camp_sens" size="0.00022 0.000149 0.000149" pos="-0.00316 -0.00651 -0.00346"/>
-  <site name="cs_T3_TrFP^trochanter_T3_right%.011" class="camp_sens" size="0.000234 0.000164 0.000164" pos="-0.00318 -0.00682 -0.00362"/>
-  <site name="cs_T3_TrFA^trochanter_T3_right%.013" class="camp_sens" size="0.000194 0.000165 0.000165" pos="-0.00345 -0.00723 -0.00382"/>
-  <site name="cs_T3_TrFA^trochanter_T3_right%.014" class="camp_sens" size="0.000265 0.000193 0.000193" pos="-0.00383 -0.00724 -0.00368"/>
-  <site name="cs_T3_TrFA^trochanter_T3_right%.015" class="camp_sens" size="0.000256 0.000188 0.000188" pos="-0.00426 -0.00723 -0.00357"/>
-  <site name="cs_T3_TrFA^trochanter_T3_right%.016" class="camp_sens" size="0.000253 0.00019 0.000189" pos="-0.0047 -0.00732 -0.00353"/>
-  <site name="cs_T3_TrFA^trochanter_T3_right%.001" class="camp_sens" size="0.000197 0.000168 0.000168" pos="-0.00365 -0.00756 -0.00394"/>
+  <site name="cs_T3_TrG^trochanter_T3_right%.001" class="camp_sens" size="0.000266 0.000221 0.000221" pos="0.00183 -0.00863 0.000884" quat="0.7 0.527 0.369 0.311"/>
+  <site name="cs_T3_TrG^trochanter_T3_right%.002" class="camp_sens" size="0.000294 0.00023 0.00023" pos="0.0016 -0.00903 0.00051" quat="0.0166 -0.869 -0.479 0.125"/>
+  <site name="cs_T3_TrG^trochanter_T3_right%.003" class="camp_sens" size="0.000282 0.000231 0.000231" pos="0.00139 -0.00942 0.000142" quat="0.733 0.475 0.355 0.334"/>
+  <site name="cs_T3_TrFP^trochanter_T3_right%.004" class="camp_sens" size="0.000201 0.000115 0.000115" pos="-0.00158 -0.00606 -0.00344" quat="0.737 -0.667 0.0891 -0.0644"/>
+  <site name="cs_T3_TrFP^trochanter_T3_right%.005" class="camp_sens" size="0.000262 0.000158 0.000158" pos="-0.00191 -0.00622 -0.00353" quat="0.744 -0.659 0.0981 -0.0555"/>
+  <site name="cs_T3_TrFP^trochanter_T3_right%.006" class="camp_sens" size="0.000298 0.000214 0.000214" pos="-0.00222 -0.00648 -0.00366" quat="0.799 0.591 0.00345 -0.115"/>
+  <site name="cs_T3_TrFP^trochanter_T3_right%.007" class="camp_sens" size="0.000262 0.000188 0.000188" pos="-0.00271 -0.00669 -0.00368" quat="0.83 -0.529 0.167 0.0506"/>
+  <site name="cs_T3_TrFP^trochanter_T3_right%.008" class="camp_sens" size="0.000263 0.000182 0.000182" pos="-0.00246 -0.00601 -0.00342" quat="0.791 -0.591 0.156 0.0433"/>
+  <site name="cs_T3_TrFP^trochanter_T3_right%.009" class="camp_sens" size="0.000228 0.000159 0.000159" pos="-0.0028 -0.00628 -0.00345" quat="-0.818 0.533 -0.213 -0.0427"/>
+  <site name="cs_T3_TrFP^trochanter_T3_right%.010" class="camp_sens" size="0.00022 0.000149 0.000149" pos="-0.00316 -0.00651 -0.00346" quat="0.768 -0.617 0.148 0.0903"/>
+  <site name="cs_T3_TrFP^trochanter_T3_right%.011" class="camp_sens" size="0.000234 0.000164 0.000164" pos="-0.00318 -0.00682 -0.00362" quat="-0.828 0.521 -0.199 -0.0604"/>
+  <site name="cs_T3_TrFA^trochanter_T3_right%.013" class="camp_sens" size="0.000194 0.000165 0.000165" pos="-0.00345 -0.00723 -0.00382" quat="0.5 -0.615 -0.589 0.158"/>
+  <site name="cs_T3_TrFA^trochanter_T3_right%.014" class="camp_sens" size="0.000265 0.000193 0.000193" pos="-0.00383 -0.00724 -0.00368" quat="0.741 0.343 -0.00578 0.577"/>
+  <site name="cs_T3_TrFA^trochanter_T3_right%.015" class="camp_sens" size="0.000256 0.000188 0.000188" pos="-0.00426 -0.00723 -0.00357" quat="0.481 -0.602 -0.628 0.114"/>
+  <site name="cs_T3_TrFA^trochanter_T3_right%.016" class="camp_sens" size="0.000253 0.00019 0.000189" pos="-0.0047 -0.00732 -0.00353" quat="0.511 -0.556 -0.634 0.17"/>
+  <site name="cs_T3_TrFA^trochanter_T3_right%.001" class="camp_sens" size="0.000197 0.000168 0.000168" pos="-0.00365 -0.00756 -0.00394" quat="0.566 -0.579 -0.577 0.106"/>
   <site name="mu_T3_tro_ext_A,mu_T3_tro_ext_B,mu_T3_tro_ext_C^ins^trochanter_T3_right" class="muscle" pos="-0.00046 0.00299 0.00544"/>
   <site name="mu_T3_tr_prom_5^ins^trochanter_T3_right" class="muscle" pos="-0.00195 0.00221 0.00124"/>
   <site name="mu_T3_tr_prom_4^ins^trochanter_T3_right" class="muscle" pos="-0.00407 0.00105 0.00142"/>

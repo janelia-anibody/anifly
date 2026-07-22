@@ -488,6 +488,10 @@
       <geom name="thorax_collision3" class="collision" type="ellipsoid" size="0.044 0.0274 0.00876" pos="-0.00853 0 0.0223" quat="-0.98 0 -0.199 0"/>
       <geom name="thorax_collision4" class="collision" type="ellipsoid" size="0.0377 0.0235 0.00669" pos="-0.00853 0 0.0178" quat="-0.992 0 -0.125 0"/>
       <geom name="thorax_black" class="weightless" material="black" pos="-0.0138 -5.1e-07 -0.134" quat="-0.707 3.12e-06 2.04e-06 0.707" mesh="thorax_black"/>
+      <geom name="cervical_sclerite_right_body" pos="-0.0138 2.79e-07 -0.134" quat="0.707 2.32e-06 -1.41e-06 -0.707" mesh="cervical_sclerite_right_body"/>
+      <geom name="cervical_sclerite_left_body" pos="-0.0138 -2.96e-07 -0.134" quat="-0.707 -1.25e-06 1.7e-06 0.707" mesh="cervical_sclerite_left_body"/>
+      <geom name="cervical_sclerite_arm_right_body" pos="-0.0138 0 -0.134" quat="0.707 -2.11e-07 0 -0.707" mesh="cervical_sclerite_arm_right_body"/>
+      <geom name="cervical_sclerite_arm_left_body" pos="-0.0138 1.43e-07 -0.134" quat="-0.707 -2.11e-07 5.27e-07 0.707" mesh="cervical_sclerite_arm_left_body"/>
       <body name="head" childclass="head" pos="0.0524 0 -0.0128" quat="0.703 -0.0772 0.078 -0.703">
         <include file="include/head.xml"/>
         <site name="head" pos="0 0.0146 0.00327" quat="0 0 0.11 -0.994"/>
@@ -1072,10 +1076,6 @@
           </body>
         </body>
       </body>
-      <geom name="cervical_sclerite_right_body" pos="-0.0138 2.79e-07 -0.134" quat="0.707 2.32e-06 -1.41e-06 -0.707" mesh="cervical_sclerite_right_body"/>
-      <geom name="cervical_sclerite_left_body" pos="-0.0138 -2.96e-07 -0.134" quat="-0.707 -1.25e-06 1.7e-06 0.707" mesh="cervical_sclerite_left_body"/>
-      <geom name="cervical_sclerite_arm_right_body" pos="-0.0138 0 -0.134" quat="0.707 -2.11e-07 0 -0.707" mesh="cervical_sclerite_arm_right_body"/>
-      <geom name="cervical_sclerite_arm_left_body" pos="-0.0138 1.43e-07 -0.134" quat="-0.707 -2.11e-07 5.27e-07 0.707" mesh="cervical_sclerite_arm_left_body"/>
     </body>
   </worldbody>
 

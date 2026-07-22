@@ -1,16 +1,16 @@
 <mujoco>
-  <site name="cs_T3_FeS^femur_T3_right%" class="camp_sens" size="0.000254 0.000194 0.000194" pos="0.00158 -0.00521 -0.00359"/>
-  <site name="cs_T3_FeF^femur_T3_right%.002" class="camp_sens" size="0.000277 0.000187 0.000187" pos="0.00361 -0.00101 0.00329"/>
-  <site name="cs_T3_FeF^femur_T3_right%.003" class="camp_sens" size="0.00025 0.000199 0.000199" pos="0.00399 -0.000255 0.00299"/>
-  <site name="cs_T3_FeF^femur_T3_right%.004" class="camp_sens" size="0.000291 0.000226 0.000226" pos="0.00453 7.85e-05 0.00282"/>
-  <site name="cs_T3_FeF^femur_T3_right%.005" class="camp_sens" size="0.00029 0.000207 0.000207" pos="0.00396 -0.00132 0.00337"/>
-  <site name="cs_T3_FeF^femur_T3_right%.006" class="camp_sens" size="0.000249 0.000229 0.000229" pos="0.00433 -0.000631 0.00316"/>
-  <site name="cs_T3_FeF^femur_T3_right%.007" class="camp_sens" size="0.000305 0.000237 0.000237" pos="0.00494 -0.000292 0.00287"/>
-  <site name="cs_T3_FeF^femur_T3_right%.008" class="camp_sens" size="0.0003 0.000201 0.000201" pos="0.0044 -0.00176 0.00334"/>
-  <site name="cs_T3_FeF^femur_T3_right%.009" class="camp_sens" size="0.000268 0.000249 0.000249" pos="0.00489 -0.00101 0.00309"/>
-  <site name="cs_T3_FeF^femur_T3_right%.010" class="camp_sens" size="0.000237 0.000146 0.000146" pos="0.00331 -0.000761 0.00308"/>
-  <site name="cs_T3_FeF^femur_T3_right%.011" class="camp_sens" size="0.000263 0.000179 0.000179" pos="0.00368 1.07e-05 0.00276"/>
-  <site name="cs_T3_FeF^femur_T3_right%.012" class="camp_sens" size="0.000276 0.000235 0.000235" pos="0.00571 -0.000715 0.00271"/>
+  <site name="cs_T3_FeS^femur_T3_right%" class="camp_sens" size="0.000254 0.000194 0.000194" pos="0.00158 -0.00521 -0.00359" quat="-0.1 -0.495 -0.725 -0.468"/>
+  <site name="cs_T3_FeF^femur_T3_right%.002" class="camp_sens" size="0.000277 0.000187 0.000187" pos="0.00361 -0.00101 0.00329" quat="-0.0382 -0.109 -0.539 0.834"/>
+  <site name="cs_T3_FeF^femur_T3_right%.003" class="camp_sens" size="0.00025 0.000199 0.000199" pos="0.00399 -0.000255 0.00299" quat="-0.563 -0.232 -0.69 -0.39"/>
+  <site name="cs_T3_FeF^femur_T3_right%.004" class="camp_sens" size="0.000291 0.000226 0.000226" pos="0.00453 7.85e-05 0.00282" quat="0.356 -0.545 -0.304 0.696"/>
+  <site name="cs_T3_FeF^femur_T3_right%.005" class="camp_sens" size="0.00029 0.000207 0.000207" pos="0.00396 -0.00132 0.00337" quat="0.144 0.00293 -0.499 0.854"/>
+  <site name="cs_T3_FeF^femur_T3_right%.006" class="camp_sens" size="0.000249 0.000229 0.000229" pos="0.00433 -0.000631 0.00316" quat="-0.199 -0.319 -0.809 -0.453"/>
+  <site name="cs_T3_FeF^femur_T3_right%.007" class="camp_sens" size="0.000305 0.000237 0.000237" pos="0.00494 -0.000292 0.00287" quat="0.49 -0.464 -0.283 0.682"/>
+  <site name="cs_T3_FeF^femur_T3_right%.008" class="camp_sens" size="0.0003 0.000201 0.000201" pos="0.0044 -0.00176 0.00334" quat="0.0699 0.0942 -0.496 0.86"/>
+  <site name="cs_T3_FeF^femur_T3_right%.009" class="camp_sens" size="0.000268 0.000249 0.000249" pos="0.00489 -0.00101 0.00309" quat="-0.243 -0.313 -0.661 -0.637"/>
+  <site name="cs_T3_FeF^femur_T3_right%.010" class="camp_sens" size="0.000237 0.000146 0.000146" pos="0.00331 -0.000761 0.00308" quat="-0.0492 -0.176 -0.508 0.842"/>
+  <site name="cs_T3_FeF^femur_T3_right%.011" class="camp_sens" size="0.000263 0.000179 0.000179" pos="0.00368 1.07e-05 0.00276" quat="0.35 -0.46 -0.266 0.771"/>
+  <site name="cs_T3_FeF^femur_T3_right%.012" class="camp_sens" size="0.000276 0.000235 0.000235" pos="0.00571 -0.000715 0.00271" quat="0.0468 -0.119 -0.823 -0.553"/>
   <site name="mu_T3_tibia_flexion_L^org^femur_T3_right" class="muscle" pos="0.00241 -0.00536 0.000586"/>
   <site name="mu_T3_tibia_extension^org^femur_T3_right" class="muscle" pos="0.0062 -0.00729 -0.00479"/>
   <site name="mu_T3_tibia_acc_flexion_2^org^femur_T3_right" class="muscle" pos="0.0427 -0.0218 -0.00124"/>
