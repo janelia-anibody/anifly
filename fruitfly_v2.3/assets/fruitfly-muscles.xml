@@ -1131,613 +1131,553 @@
       <joint joint="tarsus4_T3_right" coef="0.5"/>
       <joint joint="tarsal_claw_T3_right" coef="0.5"/>
     </fixed>
-    <spatial name="mu_T1_34a_right" class="muscle" group="1" rgba="0.121 0.718 0.164 1">
+    <spatial name="mu_T1_34a_right" class="muscle" group="1" rgba="0.591 0.204 0.934 1">
       <site site="mu_T1_34a^org^thorax_right"/>
       <site site="mu_T1_34,mu_T1_34a,mu_T1_tr_ex_g^ins^trochanter_T1_right"/>
     </spatial>
-    <spatial name="mu_T1_34a_left" class="muscle" group="2" rgba="0.859 0.249 0.439 1">
+    <spatial name="mu_T1_34a_left" class="muscle" group="2" rgba="0.18 0.533 0.537 1">
       <site site="mu_T1_34a^org^thorax_left"/>
       <site site="mu_T1_34,mu_T1_34a,mu_T1_tr_ex_g^ins^trochanter_T1_left"/>
     </spatial>
-    <spatial name="mu_T1_34_right" class="muscle" group="1" rgba="0.121 0.718 0.164 1">
+    <spatial name="mu_T1_34_right" class="muscle" group="1" rgba="0.591 0.204 0.934 1">
       <site site="mu_T1_34^org^thorax_right"/>
       <site site="mu_T1_34^p0^thorax_right"/>
       <site site="mu_T1_34,mu_T1_34a,mu_T1_tr_ex_g^ins^trochanter_T1_right"/>
     </spatial>
-    <spatial name="mu_T1_34_left" class="muscle" group="2" rgba="0.859 0.249 0.439 1">
+    <spatial name="mu_T1_34_left" class="muscle" group="2" rgba="0.18 0.533 0.537 1">
       <site site="mu_T1_34^org^thorax_left"/>
       <site site="mu_T1_34^p0^thorax_left"/>
       <site site="mu_T1_34,mu_T1_34a,mu_T1_tr_ex_g^ins^trochanter_T1_left"/>
     </spatial>
-    <spatial name="mu_T1_33_right" class="muscle" group="1" rgba="0.17 0.296 0.639 1">
+    <spatial name="mu_T1_33_right" class="muscle" group="1" rgba="0.707 0.65 0.834 1">
       <site site="mu_T1_33^org^thorax_right"/>
       <site site="mu_T1_33^ins^coxa_T1_right"/>
     </spatial>
-    <spatial name="mu_T1_33_left" class="muscle" group="2" rgba="0.139 0.922 0.128 1">
+    <spatial name="mu_T1_33_left" class="muscle" group="2" rgba="0.139 0.024 0.0235 1">
       <site site="mu_T1_33^org^thorax_left"/>
       <site site="mu_T1_33^ins^coxa_T1_left"/>
     </spatial>
-    <spatial name="mu_T1_32d_right" class="muscle" group="1" rgba="0.144 0.65 0.372 1">
+    <spatial name="mu_T1_32d_right" class="muscle" group="1" rgba="0.299 0.0536 0.712 1">
       <site site="mu_T1_32d^org^thorax_right"/>
       <site site="mu_T1_32d^ins^coxa_T1_right"/>
     </spatial>
-    <spatial name="mu_T1_32d_left" class="muscle" group="2" rgba="0.642 0.361 0.8 1">
+    <spatial name="mu_T1_32d_left" class="muscle" group="2" rgba="0.279 0.421 0.821 1">
       <site site="mu_T1_32d^org^thorax_left"/>
       <site site="mu_T1_32d^ins^coxa_T1_left"/>
     </spatial>
-    <spatial name="mu_T1_32c_right" class="muscle" group="1" rgba="0.664 0.0813 0.854 1">
+    <spatial name="mu_T1_32c_right" class="muscle" group="1" rgba="0.645 0.906 0.383 1">
       <site site="mu_T1_32c^org^thorax_right"/>
       <site site="mu_T1_32c^ins^coxa_T1_right"/>
     </spatial>
-    <spatial name="mu_T1_32c_left" class="muscle" group="2" rgba="0.783 0.321 0.827 1">
+    <spatial name="mu_T1_32c_left" class="muscle" group="2" rgba="0.785 0.366 0.33 1">
       <site site="mu_T1_32c^org^thorax_left"/>
       <site site="mu_T1_32c^ins^coxa_T1_left"/>
     </spatial>
-    <spatial name="mu_T1_32b_right" class="muscle" group="1" rgba="0.0709 0.527 0.751 1">
+    <spatial name="mu_T1_32b_right" class="muscle" group="1" rgba="0.365 0.353 0.575 1">
       <site site="mu_T1_32b^org^thorax_right"/>
       <site site="mu_T1_32b^ins^coxa_T1_right"/>
     </spatial>
-    <spatial name="mu_T1_32b_left" class="muscle" group="2" rgba="0.296 0.888 0.42 1">
+    <spatial name="mu_T1_32b_left" class="muscle" group="2" rgba="0.0736 0.113 0.916 1">
       <site site="mu_T1_32b^org^thorax_left"/>
       <site site="mu_T1_32b^ins^coxa_T1_left"/>
     </spatial>
-    <spatial name="mu_T1_32a_right" class="muscle" group="1" rgba="0.732 0.039 0.497 1">
+    <spatial name="mu_T1_32a_right" class="muscle" group="1" rgba="0.406 0.0421 0.561 1">
       <site site="mu_T1_32a^org^thorax_right"/>
       <site site="mu_T1_32a^ins^coxa_T1_right"/>
     </spatial>
-    <spatial name="mu_T1_32a_left" class="muscle" group="2" rgba="0.0892 0.476 0.781 1">
+    <spatial name="mu_T1_32a_left" class="muscle" group="2" rgba="0.131 0.265 0.531 1">
       <site site="mu_T1_32a^org^thorax_left"/>
       <site site="mu_T1_32a^ins^coxa_T1_left"/>
     </spatial>
-    <spatial name="mu_T1_31c_right" class="muscle" group="1" rgba="0.557 0.311 0.112 1">
+    <spatial name="mu_T1_31c_right" class="muscle" group="1" rgba="0.296 0.0158 0.808 1">
       <site site="mu_T1_31c^org^thorax_right"/>
       <site site="mu_T1_31c^ins^coxa_T1_right"/>
     </spatial>
-    <spatial name="mu_T1_31c_left" class="muscle" group="2" rgba="0.406 0.752 0.801 1">
+    <spatial name="mu_T1_31c_left" class="muscle" group="2" rgba="0.432 0.262 0.723 1">
       <site site="mu_T1_31c^org^thorax_left"/>
       <site site="mu_T1_31c^ins^coxa_T1_left"/>
     </spatial>
-    <spatial name="mu_T1_31b_right" class="muscle" group="1" rgba="0.0195 0.385 0.893 1">
+    <spatial name="mu_T1_31b_right" class="muscle" group="1" rgba="0.776 0.361 0.00857 1">
       <site site="mu_T1_31b^org^thorax_right"/>
       <site site="mu_T1_31a,mu_T1_31b^ins^coxa_T1_right"/>
     </spatial>
-    <spatial name="mu_T1_31b_left" class="muscle" group="2" rgba="0.472 0.866 0.861 1">
+    <spatial name="mu_T1_31b_left" class="muscle" group="2" rgba="0.941 0.768 0.639 1">
       <site site="mu_T1_31b^org^thorax_left"/>
       <site site="mu_T1_31a,mu_T1_31b^ins^coxa_T1_left"/>
     </spatial>
-    <spatial name="mu_T1_31a_right" class="muscle" group="1" rgba="0.0195 0.385 0.893 1">
+    <spatial name="mu_T1_31a_right" class="muscle" group="1" rgba="0.776 0.361 0.00857 1">
       <site site="mu_T1_31a^org^thorax_right"/>
       <site site="mu_T1_31a,mu_T1_31b^ins^coxa_T1_right"/>
     </spatial>
-    <spatial name="mu_T1_31a_left" class="muscle" group="2" rgba="0.472 0.866 0.861 1">
+    <spatial name="mu_T1_31a_left" class="muscle" group="2" rgba="0.941 0.768 0.639 1">
       <site site="mu_T1_31a^org^thorax_left"/>
       <site site="mu_T1_31a,mu_T1_31b^ins^coxa_T1_left"/>
     </spatial>
-    <spatial name="mu_T1_29_right" class="muscle" group="1" rgba="0.183 0.86 0.641 1">
+    <spatial name="mu_T1_29_right" class="muscle" group="1" rgba="0.421 0.399 0.428 1">
       <site site="mu_T1_29^org^thorax_right"/>
       <site site="mu_T1_29^ins^coxa_T1_right"/>
     </spatial>
-    <spatial name="mu_T1_29_left" class="muscle" group="2" rgba="0.352 0.163 0.0528 1">
+    <spatial name="mu_T1_29_left" class="muscle" group="2" rgba="0.11 0.322 0.0686 1">
       <site site="mu_T1_29^org^thorax_left"/>
       <site site="mu_T1_29^ins^coxa_T1_left"/>
     </spatial>
-    <spatial name="mu_T1_28e_right" class="muscle" group="1" rgba="0.464 0.463 0.512 1">
+    <spatial name="mu_T1_28e_right" class="muscle" group="1" rgba="0.0723 0.947 0.845 1">
       <site site="mu_T1_28e^org^thorax_right"/>
       <site site="mu_T1_28b,mu_T1_28c,mu_T1_28d,mu_T1_28e^p0^thorax_right"/>
       <site site="mu_T1_28b,mu_T1_28c,mu_T1_28d,mu_T1_28e^ins^coxa_T1_right"/>
     </spatial>
-    <spatial name="mu_T1_28e_left" class="muscle" group="2" rgba="0.971 0.228 0.78 1">
+    <spatial name="mu_T1_28e_left" class="muscle" group="2" rgba="0.76 0.0318 0.323 1">
       <site site="mu_T1_28e^org^thorax_left"/>
       <site site="mu_T1_28b,mu_T1_28c,mu_T1_28d,mu_T1_28e^p0^thorax_left"/>
       <site site="mu_T1_28b,mu_T1_28c,mu_T1_28d,mu_T1_28e^ins^coxa_T1_left"/>
     </spatial>
-    <spatial name="mu_T1_28d_right" class="muscle" group="1" rgba="0.464 0.463 0.512 1">
+    <spatial name="mu_T1_28d_right" class="muscle" group="1" rgba="0.0723 0.947 0.845 1">
       <site site="mu_T1_28d^org^thorax_right"/>
       <site site="mu_T1_28b,mu_T1_28c,mu_T1_28d,mu_T1_28e^p0^thorax_right"/>
       <site site="mu_T1_28b,mu_T1_28c,mu_T1_28d,mu_T1_28e^ins^coxa_T1_right"/>
     </spatial>
-    <spatial name="mu_T1_28d_left" class="muscle" group="2" rgba="0.971 0.228 0.78 1">
+    <spatial name="mu_T1_28d_left" class="muscle" group="2" rgba="0.76 0.0318 0.323 1">
       <site site="mu_T1_28d^org^thorax_left"/>
       <site site="mu_T1_28b,mu_T1_28c,mu_T1_28d,mu_T1_28e^p0^thorax_left"/>
       <site site="mu_T1_28b,mu_T1_28c,mu_T1_28d,mu_T1_28e^ins^coxa_T1_left"/>
     </spatial>
-    <spatial name="mu_T1_28c_right" class="muscle" group="1" rgba="0.464 0.463 0.512 1">
+    <spatial name="mu_T1_28c_right" class="muscle" group="1" rgba="0.0723 0.947 0.845 1">
       <site site="mu_T1_28c^org^thorax_right"/>
       <site site="mu_T1_28b,mu_T1_28c,mu_T1_28d,mu_T1_28e^p0^thorax_right"/>
       <site site="mu_T1_28b,mu_T1_28c,mu_T1_28d,mu_T1_28e^ins^coxa_T1_right"/>
     </spatial>
-    <spatial name="mu_T1_28c_left" class="muscle" group="2" rgba="0.971 0.228 0.78 1">
+    <spatial name="mu_T1_28c_left" class="muscle" group="2" rgba="0.76 0.0318 0.323 1">
       <site site="mu_T1_28c^org^thorax_left"/>
       <site site="mu_T1_28b,mu_T1_28c,mu_T1_28d,mu_T1_28e^p0^thorax_left"/>
       <site site="mu_T1_28b,mu_T1_28c,mu_T1_28d,mu_T1_28e^ins^coxa_T1_left"/>
     </spatial>
-    <spatial name="mu_T1_28b_right" class="muscle" group="1" rgba="0.464 0.463 0.512 1">
+    <spatial name="mu_T1_28b_right" class="muscle" group="1" rgba="0.0723 0.947 0.845 1">
       <site site="mu_T1_28b^org^thorax_right"/>
       <site site="mu_T1_28b,mu_T1_28c,mu_T1_28d,mu_T1_28e^p0^thorax_right"/>
       <site site="mu_T1_28b,mu_T1_28c,mu_T1_28d,mu_T1_28e^ins^coxa_T1_right"/>
     </spatial>
-    <spatial name="mu_T1_28b_left" class="muscle" group="2" rgba="0.971 0.228 0.78 1">
+    <spatial name="mu_T1_28b_left" class="muscle" group="2" rgba="0.76 0.0318 0.323 1">
       <site site="mu_T1_28b^org^thorax_left"/>
       <site site="mu_T1_28b,mu_T1_28c,mu_T1_28d,mu_T1_28e^p0^thorax_left"/>
       <site site="mu_T1_28b,mu_T1_28c,mu_T1_28d,mu_T1_28e^ins^coxa_T1_left"/>
     </spatial>
-    <spatial name="mu_T1_28a_right" class="muscle" group="1" rgba="0.461 0.53 0.0906 1">
+    <spatial name="mu_T1_28a_right" class="muscle" group="1" rgba="0.0306 0.965 0.968 1">
       <site site="mu_T1_28a^org^thorax_right"/>
       <site site="mu_T1_28a^ins^coxa_T1_right"/>
     </spatial>
-    <spatial name="mu_T1_28a_left" class="muscle" group="2" rgba="0.206 0.243 0.18 1">
+    <spatial name="mu_T1_28a_left" class="muscle" group="2" rgba="0.573 0.666 0.768 1">
       <site site="mu_T1_28a^org^thorax_left"/>
       <site site="mu_T1_28a^ins^coxa_T1_left"/>
     </spatial>
-    <spatial name="mu_T2_small_sternal_anterior_adductor_B_right" class="muscle" group="1" rgba="0.0712 0.202 0.381 1">
+    <spatial name="mu_T2_small_sternal_anterior_adductor_B_right" class="muscle" group="1" rgba="0.0752 0.135 0.426 1">
       <site site="mu_T2_small_sternal_anterior_adductor_B^org^thorax_right"/>
       <site site="mu_T2_small_sternal_anterior_adductor_B^ins^coxa_T2_right"/>
     </spatial>
-    <spatial name="mu_T2_small_sternal_anterior_adductor_B_left" class="muscle" group="2" rgba="0.129 0.24 0.858 1">
+    <spatial name="mu_T2_small_sternal_anterior_adductor_B_left" class="muscle" group="2" rgba="0.891 0.661 0.131 1">
       <site site="mu_T2_small_sternal_anterior_adductor_B^org^thorax_left"/>
       <site site="mu_T2_small_sternal_anterior_adductor_B^ins^coxa_T2_left"/>
     </spatial>
-    <spatial name="mu_T2_small_sternal_anterior_adductor_A_right" class="muscle" group="1" rgba="0.58 0.428 0.962 1">
+    <spatial name="mu_T2_small_sternal_anterior_adductor_A_right" class="muscle" group="1" rgba="0.0561 0.627 0.312 1">
       <site site="mu_T2_small_sternal_anterior_adductor_A^org^thorax_right"/>
       <site site="mu_T2_small_sternal_anterior_adductor_A^ins^coxa_T2_right"/>
     </spatial>
-    <spatial name="mu_T2_small_sternal_anterior_adductor_A_left" class="muscle" group="2" rgba="0.478 0.255 0.223 1">
+    <spatial name="mu_T2_small_sternal_anterior_adductor_A_left" class="muscle" group="2" rgba="0.499 0.74 0.326 1">
       <site site="mu_T2_small_sternal_anterior_adductor_A^org^thorax_left"/>
       <site site="mu_T2_small_sternal_anterior_adductor_A^ins^coxa_T2_left"/>
     </spatial>
-    <spatial name="mu_T2_small_posterior_adductor_right" class="muscle" group="1" rgba="0.778 0.198 0.528 1">
+    <spatial name="mu_T2_small_posterior_adductor_right" class="muscle" group="1" rgba="0.638 0.699 0.417 1">
       <site site="mu_T2_small_posterior_adductor^org^thorax_right"/>
       <site site="mu_T2_small_posterior_adductor^ins^coxa_T2_right"/>
     </spatial>
-    <spatial name="mu_T2_small_posterior_adductor_left" class="muscle" group="2" rgba="0.886 0.806 0.42 1">
+    <spatial name="mu_T2_small_posterior_adductor_left" class="muscle" group="2" rgba="0.356 0.52 0.36 1">
       <site site="mu_T2_small_posterior_adductor^org^thorax_left"/>
       <site site="mu_T2_small_posterior_adductor^ins^coxa_T2_left"/>
     </spatial>
-    <spatial name="mu_T2_large_sternal_anterior_adductor_right" class="muscle" group="1" rgba="0.921 0.869 0.0369 1">
+    <spatial name="mu_T2_large_sternal_anterior_adductor_right" class="muscle" group="1" rgba="0.918 0.152 0.126 1">
       <site site="mu_T2_large_sternal_anterior_adductor^org^thorax_right"/>
       <site site="mu_T2_large_sternal_anterior_adductor^ins^coxa_T2_right"/>
     </spatial>
-    <spatial name="mu_T2_large_sternal_anterior_adductor_left" class="muscle" group="2" rgba="0.926 0.93 0.116 1">
+    <spatial name="mu_T2_large_sternal_anterior_adductor_left" class="muscle" group="2" rgba="0.327 0.187 0.718 1">
       <site site="mu_T2_large_sternal_anterior_adductor^org^thorax_left"/>
       <site site="mu_T2_large_sternal_anterior_adductor^ins^coxa_T2_left"/>
     </spatial>
-    <spatial name="mu_T2_large_posterior_adductor_b_right" class="muscle" group="1" rgba="0.295 0.274 0.569 1">
+    <spatial name="mu_T2_large_posterior_adductor_b_right" class="muscle" group="1" rgba="0.306 0.0377 0.0532 1">
       <site site="mu_T2_large_posterior_adductor_b^org^thorax_right"/>
       <site site="mu_T2_large_posterior_adductor_b^ins^coxa_T2_right"/>
     </spatial>
-    <spatial name="mu_T2_large_posterior_adductor_b_left" class="muscle" group="2" rgba="0.9 0.6 0.733 1">
+    <spatial name="mu_T2_large_posterior_adductor_b_left" class="muscle" group="2" rgba="0.0572 0.251 0.936 1">
       <site site="mu_T2_large_posterior_adductor_b^org^thorax_left"/>
       <site site="mu_T2_large_posterior_adductor_b^ins^coxa_T2_left"/>
     </spatial>
-    <spatial name="mu_T2_large_posterior_adductor_a_right" class="muscle" group="1" rgba="0.927 0.14 0.684 1">
+    <spatial name="mu_T2_large_posterior_adductor_a_right" class="muscle" group="1" rgba="0.241 0.306 0.548 1">
       <site site="mu_T2_large_posterior_adductor_a^org^thorax_right"/>
       <site site="mu_T2_large_posterior_adductor_a^ins^coxa_T2_right"/>
     </spatial>
-    <spatial name="mu_T2_large_posterior_adductor_a_left" class="muscle" group="2" rgba="0.303 0.733 0.745 1">
+    <spatial name="mu_T2_large_posterior_adductor_a_left" class="muscle" group="2" rgba="0.338 0.371 0.572 1">
       <site site="mu_T2_large_posterior_adductor_a^org^thorax_left"/>
       <site site="mu_T2_large_posterior_adductor_a^ins^coxa_T2_left"/>
     </spatial>
-    <spatial name="mu_T2_34A_right" class="muscle" group="1" rgba="0.365 0.702 0.701 1">
+    <spatial name="mu_T2_34A_right" class="muscle" group="1" rgba="0.48 0.306 0.842 1">
       <site site="mu_T2_34A^org^thorax_right"/>
       <site site="mu_T2_34A^p0^trochanter_T2_right"/>
       <site site="mu_T2_34,mu_T2_34A^ins^trochanter_T2_right"/>
     </spatial>
-    <spatial name="mu_T2_34A_left" class="muscle" group="2" rgba="0.38 0.571 0.379 1">
+    <spatial name="mu_T2_34A_left" class="muscle" group="2" rgba="0.471 0.55 0.367 1">
       <site site="mu_T2_34A^org^thorax_left"/>
       <site site="mu_T2_34A^p0^trochanter_T2_left"/>
       <site site="mu_T2_34,mu_T2_34A^ins^trochanter_T2_left"/>
     </spatial>
-    <spatial name="mu_T2_34_right" class="muscle" group="1" rgba="0.365 0.702 0.701 1">
+    <spatial name="mu_T2_34_right" class="muscle" group="1" rgba="0.48 0.306 0.842 1">
       <site site="mu_T2_34^org^thorax_right"/>
       <site site="mu_T2_34^p0^thorax_right"/>
       <site site="mu_T2_34^p1^trochanter_T2_right"/>
       <site site="mu_T2_34,mu_T2_34A^ins^trochanter_T2_right"/>
     </spatial>
-    <spatial name="mu_T2_34_left" class="muscle" group="2" rgba="0.38 0.571 0.379 1">
+    <spatial name="mu_T2_34_left" class="muscle" group="2" rgba="0.471 0.55 0.367 1">
       <site site="mu_T2_34^org^thorax_left"/>
       <site site="mu_T2_34^p0^thorax_left"/>
       <site site="mu_T2_34^p1^trochanter_T2_left"/>
       <site site="mu_T2_34,mu_T2_34A^ins^trochanter_T2_left"/>
     </spatial>
-    <spatial name="mu_T2_29_right" class="muscle" group="1" rgba="0.212 0.331 0.19 1">
+    <spatial name="mu_T2_29_right" class="muscle" group="1" rgba="0.383 0.541 0.586 1">
       <site site="mu_T2_29^org^thorax_right"/>
       <site site="mu_T2_29^p0^thorax_right"/>
       <site site="mu_T2_29,mu_T2_32,mu_T2_32a,mu_T2_32b,mu_T2_32c^ins^trochanter_T2_right"/>
     </spatial>
-    <spatial name="mu_T2_29_left" class="muscle" group="2" rgba="0.127 0.51 0.632 1">
+    <spatial name="mu_T2_29_left" class="muscle" group="2" rgba="0.34 0.59 0.48 1">
       <site site="mu_T2_29^org^thorax_left"/>
       <site site="mu_T2_29^p0^thorax_left"/>
       <site site="mu_T2_29,mu_T2_32,mu_T2_32a,mu_T2_32b,mu_T2_32c^ins^trochanter_T2_left"/>
     </spatial>
-    <spatial name="mu_T3_tro_ext_B_right" class="muscle" group="1" rgba="0.736 0.557 0.824 1">
+    <spatial name="mu_T3_tro_ext_B_right" class="muscle" group="1" rgba="0.358 0.569 0.283 1">
       <site site="mu_T3_tro_ext_B^org^thorax_right"/>
       <site site="mu_T3_tro_ext_B^p0^thorax_right"/>
       <site site="mu_T3_tro_ext_B^p1^thorax_right"/>
       <site site="mu_T3_tro_ext_B^p2^coxa_T3_right"/>
       <site site="mu_T3_tro_ext_A,mu_T3_tro_ext_B,mu_T3_tro_ext_C^ins^trochanter_T3_right"/>
     </spatial>
-    <spatial name="mu_T3_tro_ext_B_left" class="muscle" group="2" rgba="0.556 0.127 0.841 1">
+    <spatial name="mu_T3_tro_ext_B_left" class="muscle" group="2" rgba="0.454 0.365 0.964 1">
       <site site="mu_T3_tro_ext_B^org^thorax_left"/>
       <site site="mu_T3_tro_ext_B^p0^thorax_left"/>
       <site site="mu_T3_tro_ext_B^p1^thorax_left"/>
       <site site="mu_T3_tro_ext_B^p2^coxa_T3_left"/>
       <site site="mu_T3_tro_ext_A,mu_T3_tro_ext_B,mu_T3_tro_ext_C^ins^trochanter_T3_left"/>
     </spatial>
-    <spatial name="mu_T3_tro_ext_A_right" class="muscle" group="1" rgba="0.736 0.557 0.824 1">
+    <spatial name="mu_T3_tro_ext_A_right" class="muscle" group="1" rgba="0.358 0.569 0.283 1">
       <site site="mu_T3_tro_ext_A^org^thorax_right"/>
       <site site="mu_T3_tro_ext_A,mu_T3_tro_ext_B,mu_T3_tro_ext_C^ins^trochanter_T3_right"/>
     </spatial>
-    <spatial name="mu_T3_tro_ext_A_left" class="muscle" group="2" rgba="0.556 0.127 0.841 1">
+    <spatial name="mu_T3_tro_ext_A_left" class="muscle" group="2" rgba="0.454 0.365 0.964 1">
       <site site="mu_T3_tro_ext_A^org^thorax_left"/>
       <site site="mu_T3_tro_ext_A,mu_T3_tro_ext_B,mu_T3_tro_ext_C^ins^trochanter_T3_left"/>
     </spatial>
-    <spatial name="mu_T3_tfa_right" class="muscle" group="1" rgba="0.283 0.457 0.0135 1">
+    <spatial name="mu_T3_tfa_right" class="muscle" group="1" rgba="0.45 0.701 0.272 1">
       <site site="mu_T3_tfa^org^thorax_right"/>
       <site site="mu_T3_tfa^p0^coxa_T3_right"/>
       <site site="mu_T3_tfa,mu_T3_tf1,mu_T3_tf2,mu_T3_tf3^ins^trochanter_T3_right"/>
     </spatial>
-    <spatial name="mu_T3_tfa_left" class="muscle" group="2" rgba="0.814 0.735 0.595 1">
+    <spatial name="mu_T3_tfa_left" class="muscle" group="2" rgba="0.257 0.791 0.648 1">
       <site site="mu_T3_tfa^org^thorax_left"/>
       <site site="mu_T3_tfa^p0^coxa_T3_left"/>
       <site site="mu_T3_tfa,mu_T3_tf1,mu_T3_tf2,mu_T3_tf3^ins^trochanter_T3_left"/>
     </spatial>
-    <spatial name="mu_T3_tf1_right" class="muscle" group="1" rgba="0.283 0.457 0.0135 1">
+    <spatial name="mu_T3_tf1_right" class="muscle" group="1" rgba="0.45 0.701 0.272 1">
       <site site="mu_T3_tf1^org^thorax_right"/>
       <site site="mu_T3_tf1^p0^coxa_T3_right"/>
       <site site="mu_T3_tfa,mu_T3_tf1,mu_T3_tf2,mu_T3_tf3^ins^trochanter_T3_right"/>
     </spatial>
-    <spatial name="mu_T3_tf1_left" class="muscle" group="2" rgba="0.814 0.735 0.595 1">
+    <spatial name="mu_T3_tf1_left" class="muscle" group="2" rgba="0.257 0.791 0.648 1">
       <site site="mu_T3_tf1^org^thorax_left"/>
       <site site="mu_T3_tf1^p0^coxa_T3_left"/>
       <site site="mu_T3_tfa,mu_T3_tf1,mu_T3_tf2,mu_T3_tf3^ins^trochanter_T3_left"/>
     </spatial>
-    <spatial name="mu_T3_med_coxa_add_pos_right" class="muscle" group="1" rgba="0.881 0.652 0.603 1">
+    <spatial name="mu_T3_med_coxa_add_pos_right" class="muscle" group="1" rgba="0.801 0.274 0.725 1">
       <site site="mu_T3_med_coxa_add_pos^org^thorax_right"/>
       <site site="mu_T3_med_coxa_add_pos^ins^coxa_T3_right"/>
     </spatial>
-    <spatial name="mu_T3_med_coxa_add_pos_left" class="muscle" group="2" rgba="0.477 0.0233 0.838 1">
+    <spatial name="mu_T3_med_coxa_add_pos_left" class="muscle" group="2" rgba="0.13 0.157 0.281 1">
       <site site="mu_T3_med_coxa_add_pos^org^thorax_left"/>
       <site site="mu_T3_med_coxa_add_pos^ins^coxa_T3_left"/>
     </spatial>
-    <spatial name="mu_T3_med_coxa_add_ant_right" class="muscle" group="1" rgba="0.187 0.597 0.522 1">
+    <spatial name="mu_T3_med_coxa_add_ant_right" class="muscle" group="1" rgba="0.571 0.763 0.0561 1">
       <site site="mu_T3_med_coxa_add_ant^org^thorax_right"/>
       <site site="mu_T3_med_coxa_add_ant^ins^coxa_T3_right"/>
     </spatial>
-    <spatial name="mu_T3_med_coxa_add_ant_left" class="muscle" group="2" rgba="0.864 0.316 0.563 1">
+    <spatial name="mu_T3_med_coxa_add_ant_left" class="muscle" group="2" rgba="0.109 0.126 0.873 1">
       <site site="mu_T3_med_coxa_add_ant^org^thorax_left"/>
       <site site="mu_T3_med_coxa_add_ant^ins^coxa_T3_left"/>
     </spatial>
-    <spatial name="mu_T3_coxa_rem_S_right" class="muscle" group="1" rgba="0.681 0.987 0.397 1">
+    <spatial name="mu_T3_coxa_rem_S_right" class="muscle" group="1" rgba="0.0929 0.752 0.455 1">
       <site site="mu_T3_coxa_rem_S^org^thorax_right"/>
       <site site="mu_T3_coxa_rem_S^ins^coxa_T3_right"/>
     </spatial>
-    <spatial name="mu_T3_coxa_rem_S_left" class="muscle" group="2" rgba="0.426 0.395 0.31 1">
+    <spatial name="mu_T3_coxa_rem_S_left" class="muscle" group="2" rgba="0.498 0.994 0.168 1">
       <site site="mu_T3_coxa_rem_S^org^thorax_left"/>
       <site site="mu_T3_coxa_rem_S^ins^coxa_T3_left"/>
     </spatial>
-    <spatial name="mu_T3_coxa_rem_L_right" class="muscle" group="1" rgba="0.208 0.614 0.288 1">
+    <spatial name="mu_T3_coxa_rem_L_right" class="muscle" group="1" rgba="0.331 0.994 0.517 1">
       <site site="mu_T3_coxa_rem_L^org^thorax_right"/>
       <site site="mu_T3_coxa_rem_L^ins^coxa_T3_right"/>
     </spatial>
-    <spatial name="mu_T3_coxa_rem_L_left" class="muscle" group="2" rgba="0.85 0.228 0.857 1">
+    <spatial name="mu_T3_coxa_rem_L_left" class="muscle" group="2" rgba="0.527 0.385 0.874 1">
       <site site="mu_T3_coxa_rem_L^org^thorax_left"/>
       <site site="mu_T3_coxa_rem_L^ins^coxa_T3_left"/>
     </spatial>
-    <spatial name="mu_T3_coxa_promC_right" class="muscle" group="1" rgba="0.828 0.662 0.378 1">
+    <spatial name="mu_T3_coxa_promC_right" class="muscle" group="1" rgba="0.0498 0.392 0.557 1">
       <site site="mu_T3_coxa_promC^org^thorax_right"/>
       <site site="mu_T3_coxa_promC^ins^coxa_T3_right"/>
     </spatial>
-    <spatial name="mu_T3_coxa_promC_left" class="muscle" group="2" rgba="0.936 0.783 0.355 1">
+    <spatial name="mu_T3_coxa_promC_left" class="muscle" group="2" rgba="0.862 0.179 0.646 1">
       <site site="mu_T3_coxa_promC^org^thorax_left"/>
       <site site="mu_T3_coxa_promC^ins^coxa_T3_left"/>
     </spatial>
-    <spatial name="mu_T3_coxa_promB_right" class="muscle" group="1" rgba="0.0854 0.0811 0.747 1">
+    <spatial name="mu_T3_coxa_promB_right" class="muscle" group="1" rgba="0.686 0.134 0.174 1">
       <site site="mu_T3_coxa_promB^org^thorax_right"/>
       <site site="mu_T3_coxa_promB^ins^coxa_T3_right"/>
     </spatial>
-    <spatial name="mu_T3_coxa_promB_left" class="muscle" group="2" rgba="0.11 0.888 0.64 1">
+    <spatial name="mu_T3_coxa_promB_left" class="muscle" group="2" rgba="0.576 0.32 0.763 1">
       <site site="mu_T3_coxa_promB^org^thorax_left"/>
       <site site="mu_T3_coxa_promB^ins^coxa_T3_left"/>
     </spatial>
-    <spatial name="mu_T3_coxa_promA_right" class="muscle" group="1" rgba="0.89 0.86 0.195 1">
+    <spatial name="mu_T3_coxa_promA_right" class="muscle" group="1" rgba="0.393 0.465 0.336 1">
       <site site="mu_T3_coxa_promA^org^thorax_right"/>
       <site site="mu_T3_coxa_promA^ins^coxa_T3_right"/>
     </spatial>
-    <spatial name="mu_T3_coxa_promA_left" class="muscle" group="2" rgba="0.857 0.77 0.494 1">
+    <spatial name="mu_T3_coxa_promA_left" class="muscle" group="2" rgba="0.123 0.983 0.103 1">
       <site site="mu_T3_coxa_promA^org^thorax_left"/>
       <site site="mu_T3_coxa_promA^ins^coxa_T3_left"/>
     </spatial>
-    <spatial name="mu_T3_coxa_prom_rot_right" class="muscle" group="1" rgba="0.819 0.836 0.11 1">
+    <spatial name="mu_T3_coxa_prom_rot_right" class="muscle" group="1" rgba="0.901 0.543 0.384 1">
       <site site="mu_T3_coxa_prom_rot^org^thorax_right"/>
       <site site="mu_T3_coxa_prom_rot^ins^coxa_T3_right"/>
     </spatial>
-    <spatial name="mu_T3_coxa_prom_rot_left" class="muscle" group="2" rgba="0.928 0.516 0.228 1">
+    <spatial name="mu_T3_coxa_prom_rot_left" class="muscle" group="2" rgba="0.321 0.116 0.541 1">
       <site site="mu_T3_coxa_prom_rot^org^thorax_left"/>
       <site site="mu_T3_coxa_prom_rot^ins^coxa_T3_left"/>
     </spatial>
-    <spatial name="mu_VL2_right" class="muscle" group="3" rgba="0.31 0.542 0.338 1">
+    <spatial name="mu_VL2_right" class="muscle" group="3" rgba="0.947 0.327 0.5 1">
       <site site="mu_VL2^org^thorax_right"/>
       <site site="mu_VL2^p0^cervical_sclerite_right"/>
       <site site="mu_VL2^ins^head_right"/>
     </spatial>
-    <spatial name="mu_VL2_left" class="muscle" group="3" rgba="0.239 0.908 0.162 1">
+    <spatial name="mu_VL2_left" class="muscle" group="3" rgba="0.566 0.811 0.0676 1">
       <site site="mu_VL2^org^thorax_left"/>
       <site site="mu_VL2^p0^cervical_sclerite_left"/>
       <site site="mu_VL2^ins^head_left"/>
     </spatial>
-    <spatial name="mu_VL1_right" class="muscle" group="3" rgba="0.138 0.639 0.87 1">
+    <spatial name="mu_VL1_right" class="muscle" group="3" rgba="0.942 0.873 0.145 1">
       <site site="mu_VL1^org^thorax_right"/>
       <site site="mu_VL1^p0^cervical_sclerite_right"/>
       <site site="mu_VL1^ins^head_right"/>
     </spatial>
-    <spatial name="mu_VL1_left" class="muscle" group="3" rgba="0.794 0.94 0.87 1">
+    <spatial name="mu_VL1_left" class="muscle" group="3" rgba="0.129 0.367 0.652 1">
       <site site="mu_VL1^org^thorax_left"/>
       <site site="mu_VL1^p0^cervical_sclerite_left"/>
       <site site="mu_VL1^ins^head_left"/>
     </spatial>
-    <spatial name="mu_TH2_right" class="muscle" group="3" rgba="0.512 0.929 0.387 1">
+    <spatial name="mu_TH2_right" class="muscle" group="3" rgba="0.517 0.913 0.0183 1">
       <site site="mu_TH2^org^thorax_right"/>
       <site site="mu_TH1,mu_TH2,mu_OH1^p0^cervical_sclerite_right"/>
       <site site="mu_TH1,mu_TH2,mu_OH1^p1^cervical_sclerite_right"/>
       <site site="mu_TH1,mu_TH2,mu_OH1,mu_OH2,mu_OH3^ins^head_right"/>
     </spatial>
-    <spatial name="mu_TH2_left" class="muscle" group="3" rgba="0.33 0.243 0.467 1">
+    <spatial name="mu_TH2_left" class="muscle" group="3" rgba="0.499 0.111 0.849 1">
       <site site="mu_TH2^org^thorax_left"/>
       <site site="mu_TH1,mu_TH2,mu_OH1^p0^cervical_sclerite_left"/>
       <site site="mu_TH1,mu_TH2,mu_OH1^p1^cervical_sclerite_left"/>
       <site site="mu_TH1,mu_TH2,mu_OH1,mu_OH2,mu_OH3^ins^head_left"/>
     </spatial>
-    <spatial name="mu_TH1_right" class="muscle" group="3" rgba="0.512 0.929 0.387 1">
+    <spatial name="mu_TH1_right" class="muscle" group="3" rgba="0.517 0.913 0.0183 1">
       <site site="mu_TH1^org^thorax_right"/>
       <site site="mu_TH1,mu_TH2,mu_OH1^p0^cervical_sclerite_right"/>
       <site site="mu_TH1,mu_TH2,mu_OH1^p1^cervical_sclerite_right"/>
       <site site="mu_TH1,mu_TH2,mu_OH1,mu_OH2,mu_OH3^ins^head_right"/>
     </spatial>
-    <spatial name="mu_TH1_left" class="muscle" group="3" rgba="0.33 0.243 0.467 1">
+    <spatial name="mu_TH1_left" class="muscle" group="3" rgba="0.499 0.111 0.849 1">
       <site site="mu_TH1^org^thorax_left"/>
       <site site="mu_TH1,mu_TH2,mu_OH1^p0^cervical_sclerite_left"/>
       <site site="mu_TH1,mu_TH2,mu_OH1^p1^cervical_sclerite_left"/>
       <site site="mu_TH1,mu_TH2,mu_OH1,mu_OH2,mu_OH3^ins^head_left"/>
     </spatial>
-    <spatial name="mu_SC_RO_right" class="muscle" group="1" rgba="0.768 0.11 0.708 1">
-      <site site="mu_SC_RO^org^thorax_right"/>
-      <site site="mu_SC_RO^ins^cervical_sclerite_right"/>
-    </spatial>
-    <spatial name="mu_SC_RO_left" class="muscle" group="2" rgba="0.0911 0.695 0.676 1">
-      <site site="mu_SC_RO^org^thorax_left"/>
-      <site site="mu_SC_RO^ins^cervical_sclerite_left"/>
-    </spatial>
-    <spatial name="mu_SC_RE_right" class="muscle" group="1" rgba="0.399 0.0713 0.331 1">
-      <site site="mu_SC_RE^org^thorax_right"/>
-      <site site="mu_SC_RE^ins^cervical_sclerite_arm_right"/>
-    </spatial>
-    <spatial name="mu_SC_RE_left" class="muscle" group="2" rgba="0.00643 0.896 0.487 1">
-      <site site="mu_SC_RE^org^thorax_left"/>
-      <site site="mu_SC_RE^ins^cervical_sclerite_arm_left"/>
-    </spatial>
-    <spatial name="mu_OH3_right" class="muscle" group="3" rgba="0.512 0.929 0.387 1">
+    <spatial name="mu_OH3_right" class="muscle" group="3" rgba="0.517 0.913 0.0183 1">
       <site site="mu_OH3^org^thorax_right"/>
       <site site="mu_OH3^p0^cervical_sclerite_right"/>
       <site site="mu_TH1,mu_TH2,mu_OH1,mu_OH2,mu_OH3^ins^head_right"/>
     </spatial>
-    <spatial name="mu_OH3_left" class="muscle" group="3" rgba="0.33 0.243 0.467 1">
+    <spatial name="mu_OH3_left" class="muscle" group="3" rgba="0.499 0.111 0.849 1">
       <site site="mu_OH3^org^thorax_left"/>
       <site site="mu_OH3^p0^cervical_sclerite_left"/>
       <site site="mu_TH1,mu_TH2,mu_OH1,mu_OH2,mu_OH3^ins^head_left"/>
     </spatial>
-    <spatial name="mu_OH2_right" class="muscle" group="3" rgba="0.512 0.929 0.387 1">
+    <spatial name="mu_OH2_right" class="muscle" group="3" rgba="0.517 0.913 0.0183 1">
       <site site="mu_OH2^org^thorax_right"/>
       <site site="mu_OH2^p0^cervical_sclerite_right"/>
       <site site="mu_TH1,mu_TH2,mu_OH1,mu_OH2,mu_OH3^ins^head_right"/>
     </spatial>
-    <spatial name="mu_OH2_left" class="muscle" group="3" rgba="0.33 0.243 0.467 1">
+    <spatial name="mu_OH2_left" class="muscle" group="3" rgba="0.499 0.111 0.849 1">
       <site site="mu_OH2^org^thorax_left"/>
       <site site="mu_OH2^p0^cervical_sclerite_left"/>
       <site site="mu_TH1,mu_TH2,mu_OH1,mu_OH2,mu_OH3^ins^head_left"/>
     </spatial>
-    <spatial name="mu_OH1_right" class="muscle" group="3" rgba="0.512 0.929 0.387 1">
+    <spatial name="mu_OH1_right" class="muscle" group="3" rgba="0.517 0.913 0.0183 1">
       <site site="mu_OH1^org^thorax_right"/>
       <site site="mu_TH1,mu_TH2,mu_OH1^p0^cervical_sclerite_right"/>
       <site site="mu_TH1,mu_TH2,mu_OH1^p1^cervical_sclerite_right"/>
       <site site="mu_TH1,mu_TH2,mu_OH1,mu_OH2,mu_OH3^ins^head_right"/>
     </spatial>
-    <spatial name="mu_OH1_left" class="muscle" group="3" rgba="0.33 0.243 0.467 1">
+    <spatial name="mu_OH1_left" class="muscle" group="3" rgba="0.499 0.111 0.849 1">
       <site site="mu_OH1^org^thorax_left"/>
       <site site="mu_TH1,mu_TH2,mu_OH1^p0^cervical_sclerite_left"/>
       <site site="mu_TH1,mu_TH2,mu_OH1^p1^cervical_sclerite_left"/>
       <site site="mu_TH1,mu_TH2,mu_OH1,mu_OH2,mu_OH3^ins^head_left"/>
     </spatial>
-    <spatial name="mu_LEV_right" class="muscle" group="1" rgba="0.456 0.162 0.385 1">
-      <site site="mu_LEV^org^thorax_right"/>
-      <site site="mu_LEV^ins^cervical_sclerite_right"/>
-    </spatial>
-    <spatial name="mu_LEV_left" class="muscle" group="2" rgba="0.395 0.646 0.516 1">
-      <site site="mu_LEV^org^thorax_left"/>
-      <site site="mu_LEV^ins^cervical_sclerite_left"/>
-    </spatial>
-    <spatial name="mu_DE2_right" class="muscle" group="1" rgba="0.376 0.914 0.489 1">
-      <site site="mu_DE2^org^thorax_right"/>
-      <site site="mu_DE2^ins^cervical_sclerite_arm_right"/>
-    </spatial>
-    <spatial name="mu_DE2_left" class="muscle" group="2" rgba="0.723 0.0372 0.168 1">
-      <site site="mu_DE2^org^thorax_left"/>
-      <site site="mu_DE2^ins^cervical_sclerite_arm_left"/>
-    </spatial>
-    <spatial name="mu_DE1_right" class="muscle" group="1" rgba="0.55 0.181 0.837 1">
-      <site site="mu_DE1^org^thorax_right"/>
-      <site site="mu_DE1^ins^cervical_sclerite_arm_right"/>
-    </spatial>
-    <spatial name="mu_DE1_left" class="muscle" group="2" rgba="0.918 0.796 0.967 1">
-      <site site="mu_DE1^org^thorax_left"/>
-      <site site="mu_DE1^ins^cervical_sclerite_arm_left"/>
-    </spatial>
-    <spatial name="mu_AD_right" class="muscle" group="1" rgba="0.223 0.79 0.855 1">
-      <site site="mu_AD^org^thorax_right"/>
-      <site site="mu_AD^ins^cervical_sclerite_right"/>
-    </spatial>
-    <spatial name="mu_AD_left" class="muscle" group="2" rgba="0.641 0.283 0.539 1">
-      <site site="mu_AD^org^thorax_left"/>
-      <site site="mu_AD^ins^cervical_sclerite_left"/>
-    </spatial>
-    <spatial name="mu_ABD_right" class="muscle" group="1" rgba="0.024 0.577 0.666 1">
-      <site site="mu_ABD^org^thorax_right"/>
-      <site site="mu_ABD^p0^cervical_sclerite_right"/>
-      <site site="mu_ABD^p1^cervical_sclerite_right"/>
-      <site site="mu_ABD^ins^cervical_sclerite_right"/>
-    </spatial>
-    <spatial name="mu_ABD_left" class="muscle" group="2" rgba="0.901 0.879 0.134 1">
-      <site site="mu_ABD^org^thorax_left"/>
-      <site site="mu_ABD^p0^cervical_sclerite_left"/>
-      <site site="mu_ABD^p1^cervical_sclerite_left"/>
-      <site site="mu_ABD^ins^cervical_sclerite_left"/>
-    </spatial>
-    <spatial name="mu_T2_34Ac_right" class="muscle" group="1" rgba="0.0356 0.568 0.483 1">
+    <spatial name="mu_T2_34Ac_right" class="muscle" group="1" rgba="0.636 0.221 0.38 1">
       <site site="mu_T2_34Ac^org^thorax_right"/>
       <site site="mu_T2_34Aa,mu_T2_34Ab,mu_T2_34Ac^p0^T2_coxa_right"/>
       <site site="mu_T2_34Aa,mu_T2_34Ab,mu_T2_34Ac^p1^T2_trochanter_right"/>
       <site site="mu_T2_34Aa,mu_T2_34Ab,mu_T2_34Ac^ins^T2_trochanter_right"/>
     </spatial>
-    <spatial name="mu_T2_34Ac_left" class="muscle" group="2" rgba="0.881 0.849 0.618 1">
+    <spatial name="mu_T2_34Ac_left" class="muscle" group="2" rgba="0.439 0.361 0.932 1">
       <site site="mu_T2_34Ac^org^thorax_left"/>
       <site site="mu_T2_34Aa,mu_T2_34Ab,mu_T2_34Ac^p0^T2_coxa_left"/>
       <site site="mu_T2_34Aa,mu_T2_34Ab,mu_T2_34Ac^p1^T2_trochanter_left"/>
       <site site="mu_T2_34Aa,mu_T2_34Ab,mu_T2_34Ac^ins^T2_trochanter_left"/>
     </spatial>
-    <spatial name="mu_T2_34Ab_right" class="muscle" group="1" rgba="0.0356 0.568 0.483 1">
+    <spatial name="mu_T2_34Ab_right" class="muscle" group="1" rgba="0.636 0.221 0.38 1">
       <site site="mu_T2_34Ab^org^thorax_right"/>
       <site site="mu_T2_34Aa,mu_T2_34Ab,mu_T2_34Ac^p0^T2_coxa_right"/>
       <site site="mu_T2_34Aa,mu_T2_34Ab,mu_T2_34Ac^p1^T2_trochanter_right"/>
       <site site="mu_T2_34Aa,mu_T2_34Ab,mu_T2_34Ac^ins^T2_trochanter_right"/>
     </spatial>
-    <spatial name="mu_T2_34Ab_left" class="muscle" group="2" rgba="0.881 0.849 0.618 1">
+    <spatial name="mu_T2_34Ab_left" class="muscle" group="2" rgba="0.439 0.361 0.932 1">
       <site site="mu_T2_34Ab^org^thorax_left"/>
       <site site="mu_T2_34Aa,mu_T2_34Ab,mu_T2_34Ac^p0^T2_coxa_left"/>
       <site site="mu_T2_34Aa,mu_T2_34Ab,mu_T2_34Ac^p1^T2_trochanter_left"/>
       <site site="mu_T2_34Aa,mu_T2_34Ab,mu_T2_34Ac^ins^T2_trochanter_left"/>
     </spatial>
-    <spatial name="mu_T2_34Aa_right" class="muscle" group="1" rgba="0.0356 0.568 0.483 1">
+    <spatial name="mu_T2_34Aa_right" class="muscle" group="1" rgba="0.636 0.221 0.38 1">
       <site site="mu_T2_34Aa^org^thorax_right"/>
       <site site="mu_T2_34Aa,mu_T2_34Ab,mu_T2_34Ac^p0^T2_coxa_right"/>
       <site site="mu_T2_34Aa,mu_T2_34Ab,mu_T2_34Ac^p1^T2_trochanter_right"/>
       <site site="mu_T2_34Aa,mu_T2_34Ab,mu_T2_34Ac^ins^T2_trochanter_right"/>
     </spatial>
-    <spatial name="mu_T2_34Aa_left" class="muscle" group="2" rgba="0.881 0.849 0.618 1">
+    <spatial name="mu_T2_34Aa_left" class="muscle" group="2" rgba="0.439 0.361 0.932 1">
       <site site="mu_T2_34Aa^org^thorax_left"/>
       <site site="mu_T2_34Aa,mu_T2_34Ab,mu_T2_34Ac^p0^T2_coxa_left"/>
       <site site="mu_T2_34Aa,mu_T2_34Ab,mu_T2_34Ac^p1^T2_trochanter_left"/>
       <site site="mu_T2_34Aa,mu_T2_34Ab,mu_T2_34Ac^ins^T2_trochanter_left"/>
     </spatial>
-    <spatial name="mu_SC_CO_DV3_right" class="muscle" group="3" rgba="0.853 0.262 0.0703 1">
+    <spatial name="mu_SC_CO_DV3_right" class="muscle" group="3" rgba="0.24 0.774 0.557 1">
       <site site="mu_SC_CO_DV3^org^cervical_sclerite_right"/>
       <site site="mu_SC_CO_DV3^p0^cervical_sclerite_right"/>
       <site site="mu_SC_CO_DV3^ins^head_right"/>
     </spatial>
-    <spatial name="mu_SC_CO_DV3_left" class="muscle" group="3" rgba="0.394 0.432 0.0324 1">
+    <spatial name="mu_SC_CO_DV3_left" class="muscle" group="3" rgba="0.37 0.92 0.427 1">
       <site site="mu_SC_CO_DV3^org^cervical_sclerite_left"/>
       <site site="mu_SC_CO_DV3^p0^cervical_sclerite_left"/>
       <site site="mu_SC_CO_DV3^ins^head_left"/>
     </spatial>
-    <spatial name="mu_SC_CO_DV2_right" class="muscle" group="3" rgba="0.49 0.855 0.0827 1">
+    <spatial name="mu_SC_CO_DV2_right" class="muscle" group="3" rgba="0.29 0.00971 0.292 1">
       <site site="mu_SC_CO_DV2^org^cervical_sclerite_right"/>
       <site site="mu_SC_CO_DV2^ins^head_right"/>
     </spatial>
-    <spatial name="mu_SC_CO_DV2_left" class="muscle" group="3" rgba="0.0353 0.426 0.124 1">
+    <spatial name="mu_SC_CO_DV2_left" class="muscle" group="3" rgba="0.995 0.302 0.419 1">
       <site site="mu_SC_CO_DV2^org^cervical_sclerite_left"/>
       <site site="mu_SC_CO_DV2^ins^head_left"/>
     </spatial>
-    <spatial name="mu_SC_CO_DV1_right" class="muscle" group="3" rgba="0.522 0.741 0.146 1">
+    <spatial name="mu_SC_CO_DV1_right" class="muscle" group="3" rgba="0.828 0.065 0.846 1">
       <site site="mu_SC_CO_DV1^org^cervical_sclerite_right"/>
       <site site="mu_SC_CO_DV1^ins^head_right"/>
     </spatial>
-    <spatial name="mu_SC_CO_DV1_left" class="muscle" group="3" rgba="0.283 0.0975 0.109 1">
+    <spatial name="mu_SC_CO_DV1_left" class="muscle" group="3" rgba="0.205 0.09 0.232 1">
       <site site="mu_SC_CO_DV1^org^cervical_sclerite_left"/>
       <site site="mu_SC_CO_DV1^ins^head_left"/>
     </spatial>
-    <spatial name="mu_antenna_muscle_4b_right" class="muscle" group="3" rgba="0.836 0.593 0.0554 1">
+    <spatial name="mu_antenna_muscle_4b_right" class="muscle" group="3" rgba="0.673 0.318 0.448 1">
       <site site="mu_antenna_muscle_4b^org^head_right"/>
       <site site="mu_antenna_muscle_4b^ins^antenna_right"/>
     </spatial>
-    <spatial name="mu_antenna_muscle_4b_left" class="muscle" group="3" rgba="0.691 0.636 0.33 1">
+    <spatial name="mu_antenna_muscle_4b_left" class="muscle" group="3" rgba="0.383 0.179 0.646 1">
       <site site="mu_antenna_muscle_4b^org^head_left"/>
       <site site="mu_antenna_muscle_4b^ins^antenna_left"/>
     </spatial>
-    <spatial name="mu_antenna_muscle_4a_right" class="muscle" group="3" rgba="0.616 0.52 0.722 1">
+    <spatial name="mu_antenna_muscle_4a_right" class="muscle" group="3" rgba="0.149 0.756 0.337 1">
       <site site="mu_antenna_muscle_4a^org^head_right"/>
       <site site="mu_antenna_muscle_4a^ins^antenna_right"/>
     </spatial>
-    <spatial name="mu_antenna_muscle_4a_left" class="muscle" group="3" rgba="0.688 0.365 0.446 1">
+    <spatial name="mu_antenna_muscle_4a_left" class="muscle" group="3" rgba="0.488 0.407 0.933 1">
       <site site="mu_antenna_muscle_4a^org^head_left"/>
       <site site="mu_antenna_muscle_4a^ins^antenna_left"/>
     </spatial>
-    <spatial name="mu_antenna_muscle_3c_right" class="muscle" group="3" rgba="0.679 0.777 0.143 1">
+    <spatial name="mu_antenna_muscle_3c_right" class="muscle" group="3" rgba="0.313 0.222 0.16 1">
       <site site="mu_antenna_muscle_3c^org^head_right"/>
       <site site="mu_antenna_muscle_3c^ins^antenna_right"/>
     </spatial>
-    <spatial name="mu_antenna_muscle_3c_left" class="muscle" group="3" rgba="0.861 0.429 0.284 1">
+    <spatial name="mu_antenna_muscle_3c_left" class="muscle" group="3" rgba="0.965 0.98 0.731 1">
       <site site="mu_antenna_muscle_3c^org^head_left"/>
       <site site="mu_antenna_muscle_3c^ins^antenna_left"/>
     </spatial>
-    <spatial name="mu_antenna_muscle_3b_right" class="muscle" group="3" rgba="0.334 0.607 0.624 1">
+    <spatial name="mu_antenna_muscle_3b_right" class="muscle" group="3" rgba="0.421 0.105 0.833 1">
       <site site="mu_antenna_muscle_3b^org^head_right"/>
       <site site="mu_antenna_muscle_3b^ins^antenna_right"/>
     </spatial>
-    <spatial name="mu_antenna_muscle_3b_left" class="muscle" group="3" rgba="0.647 0.716 0.605 1">
+    <spatial name="mu_antenna_muscle_3b_left" class="muscle" group="3" rgba="0.517 0.4 0.961 1">
       <site site="mu_antenna_muscle_3b^org^head_left"/>
       <site site="mu_antenna_muscle_3b^ins^antenna_left"/>
     </spatial>
-    <spatial name="mu_antenna_muscle_3a_right" class="muscle" group="3" rgba="0.578 0.583 0.487 1">
+    <spatial name="mu_antenna_muscle_3a_right" class="muscle" group="3" rgba="0.485 0.574 0.915 1">
       <site site="mu_antenna_muscle_3a^org^head_right"/>
       <site site="mu_antenna_muscle_3a^ins^antenna_right"/>
     </spatial>
-    <spatial name="mu_antenna_muscle_3a_left" class="muscle" group="3" rgba="0.281 0.61 0.679 1">
+    <spatial name="mu_antenna_muscle_3a_left" class="muscle" group="3" rgba="0.849 0.0507 0.618 1">
       <site site="mu_antenna_muscle_3a^org^head_left"/>
       <site site="mu_antenna_muscle_3a^ins^antenna_left"/>
     </spatial>
-    <spatial name="mu_antenna_muscle_2_right" class="muscle" group="3" rgba="0.444 0.35 0.874 1">
+    <spatial name="mu_antenna_muscle_2_right" class="muscle" group="3" rgba="0.409 0.242 0.504 1">
       <site site="mu_antenna_muscle_2^org^head_right"/>
       <site site="mu_antenna_muscle_2^ins^antenna_right"/>
     </spatial>
-    <spatial name="mu_antenna_muscle_2_left" class="muscle" group="3" rgba="0.655 0.491 0.0346 1">
+    <spatial name="mu_antenna_muscle_2_left" class="muscle" group="3" rgba="0.886 0.124 0.906 1">
       <site site="mu_antenna_muscle_2^org^head_left"/>
       <site site="mu_antenna_muscle_2^ins^antenna_left"/>
     </spatial>
-    <spatial name="mu_antenna_muscle_1_right" class="muscle" group="3" rgba="0.272 0.659 0.708 1">
+    <spatial name="mu_antenna_muscle_1_right" class="muscle" group="3" rgba="0.108 0.534 0.042 1">
       <site site="mu_antenna_muscle_1^org^head_right"/>
       <site site="mu_antenna_muscle_1^ins^antenna_right"/>
     </spatial>
-    <spatial name="mu_antenna_muscle_1_left" class="muscle" group="3" rgba="0.423 0.0413 0.803 1">
+    <spatial name="mu_antenna_muscle_1_left" class="muscle" group="3" rgba="0.179 0.511 0.453 1">
       <site site="mu_antenna_muscle_1^org^head_left"/>
       <site site="mu_antenna_muscle_1^ins^antenna_left"/>
     </spatial>
-    <spatial name="mu_proboscis_muscle_2V_right_right" class="muscle" group="3" rgba="0.688 0.521 0.597 1">
+    <spatial name="mu_proboscis_muscle_2V_right_right" class="muscle" group="3" rgba="0.327 0.668 0.71 1">
       <site site="mu_proboscis_muscle_2V_right^org^head"/>
       <site site="mu_proboscis_muscle_2V_right^p0^haustellum"/>
       <site site="mu_proboscis_muscle_2V_right^ins^haustellum"/>
     </spatial>
-    <spatial name="mu_proboscis_muscle_2V_left_left" class="muscle" group="3" rgba="0.058 0.135 0.958 1">
+    <spatial name="mu_proboscis_muscle_2V_left_left" class="muscle" group="3" rgba="0.0902 0.423 0.697 1">
       <site site="mu_proboscis_muscle_2V_left^org^head"/>
       <site site="mu_proboscis_muscle_2V_left^p0^haustellum"/>
       <site site="mu_proboscis_muscle_2V_left^ins^haustellum"/>
     </spatial>
-    <spatial name="mu_proboscis_muscle_2D_right_right" class="muscle" group="3" rgba="0.188 0.791 0.119 1">
+    <spatial name="mu_proboscis_muscle_2D_right_right" class="muscle" group="3" rgba="0.798 0.449 0.479 1">
       <site site="mu_proboscis_muscle_2D_right^org^head"/>
       <site site="mu_proboscis_muscle_2D_right^ins^haustellum"/>
     </spatial>
-    <spatial name="mu_proboscis_muscle_2D_left_left" class="muscle" group="3" rgba="0.509 0.498 0.459 1">
+    <spatial name="mu_proboscis_muscle_2D_left_left" class="muscle" group="3" rgba="0.523 0.293 0.796 1">
       <site site="mu_proboscis_muscle_2D_left^org^head"/>
       <site site="mu_proboscis_muscle_2D_left^ins^haustellum"/>
     </spatial>
-    <spatial name="mu_proboscis_muscle_1_right_right" class="muscle" group="3" rgba="0.564 0.648 0.911 1">
+    <spatial name="mu_proboscis_muscle_1_right_right" class="muscle" group="3" rgba="0.531 0.737 0.553 1">
       <site site="mu_proboscis_muscle_1_right^org^head"/>
       <site site="mu_proboscis_muscle_1_right^p0^head"/>
       <site site="mu_proboscis_muscle_1_right^ins^haustellum"/>
     </spatial>
-    <spatial name="mu_proboscis_muscle_1_left_left" class="muscle" group="3" rgba="0.279 0.425 0.872 1">
+    <spatial name="mu_proboscis_muscle_1_left_left" class="muscle" group="3" rgba="0.499 0.433 0.546 1">
       <site site="mu_proboscis_muscle_1_left^org^head"/>
       <site site="mu_proboscis_muscle_1_left^p0^head"/>
       <site site="mu_proboscis_muscle_1_left^ins^haustellum"/>
     </spatial>
-    <spatial name="mu_proboscis_muscle_4_right_right" class="muscle" group="3" rgba="0.363 0.045 0.366 1">
+    <spatial name="mu_proboscis_muscle_4_right_right" class="muscle" group="3" rgba="0.558 0.768 0.835 1">
       <site site="mu_proboscis_muscle_4_right^org^rostrum"/>
       <site site="mu_proboscis_muscle_4_right^p0^rostrum"/>
       <site site="mu_proboscis_muscle_4_right^p1^haustellum"/>
@@ -1745,7 +1685,7 @@
       <site site="mu_proboscis_muscle_4_right^p3^haustellum"/>
       <site site="mu_proboscis_muscle_4_right^ins^haustellum"/>
     </spatial>
-    <spatial name="mu_proboscis_muscle_4_left_left" class="muscle" group="3" rgba="0.0179 0.566 0.76 1">
+    <spatial name="mu_proboscis_muscle_4_left_left" class="muscle" group="3" rgba="0.526 0.405 0.536 1">
       <site site="mu_proboscis_muscle_4_left^org^rostrum"/>
       <site site="mu_proboscis_muscle_4_left^p0^rostrum"/>
       <site site="mu_proboscis_muscle_4_left^p1^haustellum"/>
@@ -1753,102 +1693,102 @@
       <site site="mu_proboscis_muscle_4_left^p3^haustellum"/>
       <site site="mu_proboscis_muscle_4_left^ins^haustellum"/>
     </spatial>
-    <spatial name="mu_proboscis_muscle_3M_right_right" class="muscle" group="3" rgba="0.244 0.528 0.833 1">
+    <spatial name="mu_proboscis_muscle_3M_right_right" class="muscle" group="3" rgba="0.35 0.62 0.702 1">
       <site site="mu_proboscis_muscle_3M_right^org^rostrum"/>
       <site site="mu_proboscis_muscle_3M_right^ins^haustellum"/>
     </spatial>
-    <spatial name="mu_proboscis_muscle_3M_left_left" class="muscle" group="3" rgba="0.197 0.64 0.791 1">
+    <spatial name="mu_proboscis_muscle_3M_left_left" class="muscle" group="3" rgba="0.339 0.506 0.235 1">
       <site site="mu_proboscis_muscle_3M_left^org^rostrum"/>
       <site site="mu_proboscis_muscle_3M_left^ins^haustellum"/>
     </spatial>
-    <spatial name="mu_proboscis_muscle_3L_right_right" class="muscle" group="3" rgba="0.0174 0.331 0.344 1">
+    <spatial name="mu_proboscis_muscle_3L_right_right" class="muscle" group="3" rgba="0.594 0.331 0.137 1">
       <site site="mu_proboscis_muscle_3L_right^org^rostrum"/>
       <site site="mu_proboscis_muscle_3L_right^ins^haustellum"/>
     </spatial>
-    <spatial name="mu_proboscis_muscle_3L_left_left" class="muscle" group="3" rgba="0.0134 0.321 0.376 1">
+    <spatial name="mu_proboscis_muscle_3L_left_left" class="muscle" group="3" rgba="0.247 0.868 0.0465 1">
       <site site="mu_proboscis_muscle_3L_left^org^rostrum"/>
       <site site="mu_proboscis_muscle_3L_left^ins^haustellum"/>
     </spatial>
-    <spatial name="mu_proboscis_muscle_7_right_right" class="muscle" group="3" rgba="0.478 0.768 0.065 1">
+    <spatial name="mu_proboscis_muscle_7_right_right" class="muscle" group="3" rgba="0.0892 0.949 0.12 1">
       <site site="mu_proboscis_muscle_7_right^org^haustellum"/>
       <site site="mu_proboscis_muscle_7_right^ins^labrum_right"/>
     </spatial>
-    <spatial name="mu_proboscis_muscle_7_left_left" class="muscle" group="3" rgba="0.0098 0.141 0.083 1">
+    <spatial name="mu_proboscis_muscle_7_left_left" class="muscle" group="3" rgba="0.556 0.847 0.979 1">
       <site site="mu_proboscis_muscle_7_left^org^haustellum"/>
       <site site="mu_proboscis_muscle_7_left^ins^labrum_left"/>
     </spatial>
-    <spatial name="mu_proboscis_muscle_6_right_right" class="muscle" group="3" rgba="0.366 0.904 0.419 1">
+    <spatial name="mu_proboscis_muscle_6_right_right" class="muscle" group="3" rgba="0.44 0.488 0.0974 1">
       <site site="mu_proboscis_muscle_6_right^org^haustellum"/>
       <site site="mu_proboscis_muscle_6_right^ins^labrum_right"/>
     </spatial>
-    <spatial name="mu_proboscis_muscle_6_left_left" class="muscle" group="3" rgba="0.749 0.634 0.226 1">
+    <spatial name="mu_proboscis_muscle_6_left_left" class="muscle" group="3" rgba="0.235 0.16 0.827 1">
       <site site="mu_proboscis_muscle_6_left^org^haustellum"/>
       <site site="mu_proboscis_muscle_6_left^ins^labrum_left"/>
     </spatial>
-    <spatial name="mu_T1_trochanter_flexor_L_left" class="muscle" group="2" rgba="0.261 0.929 0.174 1">
+    <spatial name="mu_T1_trochanter_flexor_L_left" class="muscle" group="2" rgba="0.186 0.814 0.814 1">
       <site site="mu_T1_trochanter_flexor_L^org^coxa_T1_left"/>
       <site site="mu_T1_trochanter_flexor_L^ins^trochanter_T1_left"/>
     </spatial>
-    <spatial name="mu_T1_trochanter_flexor_S_left" class="muscle" group="2" rgba="0.176 0.694 0.444 1">
+    <spatial name="mu_T1_trochanter_flexor_S_left" class="muscle" group="2" rgba="0.568 0.478 0.0362 1">
       <site site="mu_T1_trochanter_flexor_S^org^coxa_T1_left"/>
       <site site="mu_T1_trochanter_flexor_S^ins^trochanter_T1_left"/>
     </spatial>
-    <spatial name="mu_T1_tr_ex_g_left" class="muscle" group="2" rgba="0.859 0.249 0.439 1">
+    <spatial name="mu_T1_tr_ex_g_left" class="muscle" group="2" rgba="0.18 0.533 0.537 1">
       <site site="mu_T1_tr_ex_g^org^coxa_T1_left"/>
       <site site="mu_T1_tr_ex_g^p0^coxa_T1_left"/>
       <site site="mu_T1_34,mu_T1_34a,mu_T1_tr_ex_g^ins^trochanter_T1_left"/>
     </spatial>
-    <spatial name="mu_T1_tr_ex_f_left" class="muscle" group="2" rgba="0.396 0.532 0.0742 1">
+    <spatial name="mu_T1_tr_ex_f_left" class="muscle" group="2" rgba="0.505 0.705 0.4 1">
       <site site="mu_T1_tr_ex_f^org^coxa_T1_left"/>
       <site site="mu_T1_tr_ex_f^p0^coxa_T1_left"/>
       <site site="mu_T1_tr_ex_d,mu_T1_tr_ex_e,mu_T1_tr_ex_f^ins^trochanter_T1_left"/>
     </spatial>
-    <spatial name="mu_T1_tr_ex_e_left" class="muscle" group="2" rgba="0.396 0.532 0.0742 1">
+    <spatial name="mu_T1_tr_ex_e_left" class="muscle" group="2" rgba="0.505 0.705 0.4 1">
       <site site="mu_T1_tr_ex_e^org^coxa_T1_left"/>
       <site site="mu_T1_tr_ex_e^p0^coxa_T1_left"/>
       <site site="mu_T1_tr_ex_d,mu_T1_tr_ex_e,mu_T1_tr_ex_f^ins^trochanter_T1_left"/>
     </spatial>
-    <spatial name="mu_T1_tr_ex_d_left" class="muscle" group="2" rgba="0.396 0.532 0.0742 1">
+    <spatial name="mu_T1_tr_ex_d_left" class="muscle" group="2" rgba="0.505 0.705 0.4 1">
       <site site="mu_T1_tr_ex_d^org^coxa_T1_left"/>
       <site site="mu_T1_tr_ex_d^p0^coxa_T1_left"/>
       <site site="mu_T1_tr_ex_d,mu_T1_tr_ex_e,mu_T1_tr_ex_f^ins^trochanter_T1_left"/>
     </spatial>
-    <spatial name="mu_T1_tr_ex_c_left" class="muscle" group="2" rgba="0.529 0.413 0.707 1">
+    <spatial name="mu_T1_tr_ex_c_left" class="muscle" group="2" rgba="0.588 0.584 0.363 1">
       <site site="mu_T1_tr_ex_c^org^coxa_T1_left"/>
       <site site="mu_T1_tr_ex_c^p0^coxa_T1_left"/>
       <site site="mu_T1_tr_ex_a,mu_T1_tr_ex_b,mu_T1_tr_ex_c^ins^trochanter_T1_left"/>
     </spatial>
-    <spatial name="mu_T1_tr_ex_b_left" class="muscle" group="2" rgba="0.529 0.413 0.707 1">
+    <spatial name="mu_T1_tr_ex_b_left" class="muscle" group="2" rgba="0.588 0.584 0.363 1">
       <site site="mu_T1_tr_ex_b^org^coxa_T1_left"/>
       <site site="mu_T1_tr_ex_b^p0^coxa_T1_left"/>
       <site site="mu_T1_tr_ex_a,mu_T1_tr_ex_b,mu_T1_tr_ex_c^ins^trochanter_T1_left"/>
     </spatial>
-    <spatial name="mu_T1_tr_ex_a_left" class="muscle" group="2" rgba="0.529 0.413 0.707 1">
+    <spatial name="mu_T1_tr_ex_a_left" class="muscle" group="2" rgba="0.588 0.584 0.363 1">
       <site site="mu_T1_tr_ex_a^org^coxa_T1_left"/>
       <site site="mu_T1_tr_ex_a^p0^coxa_T1_left"/>
       <site site="mu_T1_tr_ex_a,mu_T1_tr_ex_b,mu_T1_tr_ex_c^ins^trochanter_T1_left"/>
     </spatial>
-    <spatial name="mu_T1_femur_flexor_left" class="muscle" group="2" rgba="0.686 0.702 0.146 1">
+    <spatial name="mu_T1_femur_flexor_left" class="muscle" group="2" rgba="0.676 0.158 0.597 1">
       <site site="mu_T1_femur_flexor^org^trochanter_T1_left"/>
       <site site="mu_T1_femur_flexor^ins^femur_T1_left"/>
     </spatial>
-    <spatial name="mu_T1_a_t_f_1_left" class="muscle" group="2" rgba="0.198 0.949 0.918 1">
+    <spatial name="mu_T1_a_t_f_1_left" class="muscle" group="2" rgba="0.582 0.844 0.581 1">
       <site site="mu_T1_a_t_f_1^org^femur_T1_left"/>
       <site site="mu_T1_tibia_flexion,mu_T1_a_t_f_1,mu_T1_a_t_f_2^ins^tibia_T1_left"/>
     </spatial>
-    <spatial name="mu_T1_a_t_f_2_left" class="muscle" group="2" rgba="0.198 0.949 0.918 1">
+    <spatial name="mu_T1_a_t_f_2_left" class="muscle" group="2" rgba="0.582 0.844 0.581 1">
       <site site="mu_T1_a_t_f_2^org^femur_T1_left"/>
       <site site="mu_T1_tibia_flexion,mu_T1_a_t_f_1,mu_T1_a_t_f_2^ins^tibia_T1_left"/>
     </spatial>
-    <spatial name="mu_T1_tibia_extension_left" class="muscle" group="2" rgba="0.914 0.442 0.967 1">
+    <spatial name="mu_T1_tibia_extension_left" class="muscle" group="2" rgba="0.331 0.425 0.16 1">
       <site site="mu_T1_tibia_extension^org^femur_T1_left"/>
       <site site="mu_T1_tibia_extension^ins^tibia_T1_left"/>
     </spatial>
-    <spatial name="mu_T1_tibia_flexion_left" class="muscle" group="2" rgba="0.198 0.949 0.918 1">
+    <spatial name="mu_T1_tibia_flexion_left" class="muscle" group="2" rgba="0.582 0.844 0.581 1">
       <site site="mu_T1_tibia_flexion^org^femur_T1_left"/>
       <site site="mu_T1_tibia_flexion,mu_T1_a_t_f_1,mu_T1_a_t_f_2^ins^tibia_T1_left"/>
     </spatial>
-    <spatial name="mu_T1_tarsal_flexor_left" class="muscle" group="2" rgba="0.381 0.5 0.595 1">
+    <spatial name="mu_T1_tarsal_flexor_left" class="muscle" group="2" rgba="0.126 0.862 0.953 1">
       <site site="mu_T1_tarsal_flexor^org^femur_T1_left"/>
       <site site="mu_T1_tarsal_flexor^p0^tibia_T1_left"/>
       <site site="mu_T1_tarsal_flexor^p1^tibia_T1_left"/>
@@ -1859,15 +1799,15 @@
       <site site="mu_T1_tarsal_flexor,mu_T1_LTF_tibia^p6^tarsus_T1_4_left"/>
       <site site="mu_T1_tarsal_flexor,mu_T1_LTF_tibia^ins^tarsal_claw_T1_left"/>
     </spatial>
-    <spatial name="mu_T1_tarsal_extension_left" class="muscle" group="2" rgba="0.0842 0.293 0.669 1">
+    <spatial name="mu_T1_tarsal_extension_left" class="muscle" group="2" rgba="0.688 0.248 0.765 1">
       <site site="mu_T1_tarsal_extension^org^tibia_T1_left"/>
       <site site="mu_T1_tarsal_extension^ins^tarsus_T1_1_left"/>
     </spatial>
-    <spatial name="mu_T1_tarsal_flexion_left" class="muscle" group="2" rgba="0.738 0.476 0.812 1">
+    <spatial name="mu_T1_tarsal_flexion_left" class="muscle" group="2" rgba="0.448 0.0582 0.232 1">
       <site site="mu_T1_tarsal_flexion^org^tibia_T1_left"/>
       <site site="mu_T1_tarsal_flexion^ins^tarsus_T1_1_left"/>
     </spatial>
-    <spatial name="mu_T1_LTF_tibia_left" class="muscle" group="2" rgba="0.381 0.5 0.595 1">
+    <spatial name="mu_T1_LTF_tibia_left" class="muscle" group="2" rgba="0.126 0.862 0.953 1">
       <site site="mu_T1_LTF_tibia^org^tibia_T1_left"/>
       <site site="mu_T1_tarsal_flexor,mu_T1_LTF_tibia^p2^tarsus_T1_1_left"/>
       <site site="mu_T1_tarsal_flexor,mu_T1_LTF_tibia^p3^tarsus_T1_1_left"/>
@@ -1876,70 +1816,70 @@
       <site site="mu_T1_tarsal_flexor,mu_T1_LTF_tibia^p6^tarsus_T1_4_left"/>
       <site site="mu_T1_tarsal_flexor,mu_T1_LTF_tibia^ins^tarsal_claw_T1_left"/>
     </spatial>
-    <spatial name="mu_T1_trochanter_flexor_L_right" class="muscle" group="1" rgba="0.652 0.822 0.428 1">
+    <spatial name="mu_T1_trochanter_flexor_L_right" class="muscle" group="1" rgba="0.89 0.0308 0.783 1">
       <site site="mu_T1_trochanter_flexor_L^org^coxa_T1_right"/>
       <site site="mu_T1_trochanter_flexor_L^ins^trochanter_T1_right"/>
     </spatial>
-    <spatial name="mu_T1_trochanter_flexor_S_right" class="muscle" group="1" rgba="0.147 0.685 0.294 1">
+    <spatial name="mu_T1_trochanter_flexor_S_right" class="muscle" group="1" rgba="0.767 0.599 0.713 1">
       <site site="mu_T1_trochanter_flexor_S^org^coxa_T1_right"/>
       <site site="mu_T1_trochanter_flexor_S^ins^trochanter_T1_right"/>
     </spatial>
-    <spatial name="mu_T1_tr_ex_g_right" class="muscle" group="1" rgba="0.121 0.718 0.164 1">
+    <spatial name="mu_T1_tr_ex_g_right" class="muscle" group="1" rgba="0.591 0.204 0.934 1">
       <site site="mu_T1_tr_ex_g^org^coxa_T1_right"/>
       <site site="mu_T1_tr_ex_g^p0^coxa_T1_right"/>
       <site site="mu_T1_34,mu_T1_34a,mu_T1_tr_ex_g^ins^trochanter_T1_right"/>
     </spatial>
-    <spatial name="mu_T1_tr_ex_f_right" class="muscle" group="1" rgba="0.674 0.744 0.811 1">
+    <spatial name="mu_T1_tr_ex_f_right" class="muscle" group="1" rgba="0.235 0.178 0.118 1">
       <site site="mu_T1_tr_ex_f^org^coxa_T1_right"/>
       <site site="mu_T1_tr_ex_f^p0^coxa_T1_right"/>
       <site site="mu_T1_tr_ex_d,mu_T1_tr_ex_e,mu_T1_tr_ex_f^ins^trochanter_T1_right"/>
     </spatial>
-    <spatial name="mu_T1_tr_ex_e_right" class="muscle" group="1" rgba="0.674 0.744 0.811 1">
+    <spatial name="mu_T1_tr_ex_e_right" class="muscle" group="1" rgba="0.235 0.178 0.118 1">
       <site site="mu_T1_tr_ex_e^org^coxa_T1_right"/>
       <site site="mu_T1_tr_ex_e^p0^coxa_T1_right"/>
       <site site="mu_T1_tr_ex_d,mu_T1_tr_ex_e,mu_T1_tr_ex_f^ins^trochanter_T1_right"/>
     </spatial>
-    <spatial name="mu_T1_tr_ex_d_right" class="muscle" group="1" rgba="0.674 0.744 0.811 1">
+    <spatial name="mu_T1_tr_ex_d_right" class="muscle" group="1" rgba="0.235 0.178 0.118 1">
       <site site="mu_T1_tr_ex_d^org^coxa_T1_right"/>
       <site site="mu_T1_tr_ex_d^p0^coxa_T1_right"/>
       <site site="mu_T1_tr_ex_d,mu_T1_tr_ex_e,mu_T1_tr_ex_f^ins^trochanter_T1_right"/>
     </spatial>
-    <spatial name="mu_T1_tr_ex_c_right" class="muscle" group="1" rgba="0.544 0.114 0.865 1">
+    <spatial name="mu_T1_tr_ex_c_right" class="muscle" group="1" rgba="0.198 0.566 0.0308 1">
       <site site="mu_T1_tr_ex_c^org^coxa_T1_right"/>
       <site site="mu_T1_tr_ex_c^p0^coxa_T1_right"/>
       <site site="mu_T1_tr_ex_a,mu_T1_tr_ex_b,mu_T1_tr_ex_c^ins^trochanter_T1_right"/>
     </spatial>
-    <spatial name="mu_T1_tr_ex_b_right" class="muscle" group="1" rgba="0.544 0.114 0.865 1">
+    <spatial name="mu_T1_tr_ex_b_right" class="muscle" group="1" rgba="0.198 0.566 0.0308 1">
       <site site="mu_T1_tr_ex_b^org^coxa_T1_right"/>
       <site site="mu_T1_tr_ex_b^p0^coxa_T1_right"/>
       <site site="mu_T1_tr_ex_a,mu_T1_tr_ex_b,mu_T1_tr_ex_c^ins^trochanter_T1_right"/>
     </spatial>
-    <spatial name="mu_T1_tr_ex_a_right" class="muscle" group="1" rgba="0.544 0.114 0.865 1">
+    <spatial name="mu_T1_tr_ex_a_right" class="muscle" group="1" rgba="0.198 0.566 0.0308 1">
       <site site="mu_T1_tr_ex_a^org^coxa_T1_right"/>
       <site site="mu_T1_tr_ex_a^p0^coxa_T1_right"/>
       <site site="mu_T1_tr_ex_a,mu_T1_tr_ex_b,mu_T1_tr_ex_c^ins^trochanter_T1_right"/>
     </spatial>
-    <spatial name="mu_T1_femur_flexor_right" class="muscle" group="1" rgba="0.39 0.537 0.222 1">
+    <spatial name="mu_T1_femur_flexor_right" class="muscle" group="1" rgba="0.188 0.212 0.298 1">
       <site site="mu_T1_femur_flexor^org^trochanter_T1_right"/>
       <site site="mu_T1_femur_flexor^ins^femur_T1_right"/>
     </spatial>
-    <spatial name="mu_T1_a_t_f_1_right" class="muscle" group="1" rgba="0.351 0.354 0.264 1">
+    <spatial name="mu_T1_a_t_f_1_right" class="muscle" group="1" rgba="0.0128 0.239 0.857 1">
       <site site="mu_T1_a_t_f_1^org^femur_T1_right"/>
       <site site="mu_T1_tibia_flexion,mu_T1_a_t_f_1,mu_T1_a_t_f_2^ins^tibia_T1_right"/>
     </spatial>
-    <spatial name="mu_T1_a_t_f_2_right" class="muscle" group="1" rgba="0.351 0.354 0.264 1">
+    <spatial name="mu_T1_a_t_f_2_right" class="muscle" group="1" rgba="0.0128 0.239 0.857 1">
       <site site="mu_T1_a_t_f_2^org^femur_T1_right"/>
       <site site="mu_T1_tibia_flexion,mu_T1_a_t_f_1,mu_T1_a_t_f_2^ins^tibia_T1_right"/>
     </spatial>
-    <spatial name="mu_T1_tibia_extension_right" class="muscle" group="1" rgba="0.468 0.939 0.821 1">
+    <spatial name="mu_T1_tibia_extension_right" class="muscle" group="1" rgba="0.591 0.459 0.396 1">
       <site site="mu_T1_tibia_extension^org^femur_T1_right"/>
       <site site="mu_T1_tibia_extension^ins^tibia_T1_right"/>
     </spatial>
-    <spatial name="mu_T1_tibia_flexion_right" class="muscle" group="1" rgba="0.351 0.354 0.264 1">
+    <spatial name="mu_T1_tibia_flexion_right" class="muscle" group="1" rgba="0.0128 0.239 0.857 1">
       <site site="mu_T1_tibia_flexion^org^femur_T1_right"/>
       <site site="mu_T1_tibia_flexion,mu_T1_a_t_f_1,mu_T1_a_t_f_2^ins^tibia_T1_right"/>
     </spatial>
-    <spatial name="mu_T1_tarsal_flexor_right" class="muscle" group="1" rgba="0.732 0.86 0.122 1">
+    <spatial name="mu_T1_tarsal_flexor_right" class="muscle" group="1" rgba="0.295 0.678 0.0167 1">
       <site site="mu_T1_tarsal_flexor^org^femur_T1_right"/>
       <site site="mu_T1_tarsal_flexor^p0^tibia_T1_right"/>
       <site site="mu_T1_tarsal_flexor^p1^tibia_T1_right"/>
@@ -1950,15 +1890,15 @@
       <site site="mu_T1_tarsal_flexor,mu_T1_LTF_tibia^p6^tarsus_T1_4_right"/>
       <site site="mu_T1_tarsal_flexor,mu_T1_LTF_tibia^ins^tarsal_claw_T1_right"/>
     </spatial>
-    <spatial name="mu_T1_tarsal_extension_right" class="muscle" group="1" rgba="0.959 0.425 0.877 1">
+    <spatial name="mu_T1_tarsal_extension_right" class="muscle" group="1" rgba="0.689 0.717 0.818 1">
       <site site="mu_T1_tarsal_extension^org^tibia_T1_right"/>
       <site site="mu_T1_tarsal_extension^ins^tarsus_T1_1_right"/>
     </spatial>
-    <spatial name="mu_T1_tarsal_flexion_right" class="muscle" group="1" rgba="0.729 0.735 0.291 1">
+    <spatial name="mu_T1_tarsal_flexion_right" class="muscle" group="1" rgba="0.35 0.197 0.517 1">
       <site site="mu_T1_tarsal_flexion^org^tibia_T1_right"/>
       <site site="mu_T1_tarsal_flexion^ins^tarsus_T1_1_right"/>
     </spatial>
-    <spatial name="mu_T1_LTF_tibia_right" class="muscle" group="1" rgba="0.732 0.86 0.122 1">
+    <spatial name="mu_T1_LTF_tibia_right" class="muscle" group="1" rgba="0.295 0.678 0.0167 1">
       <site site="mu_T1_LTF_tibia^org^tibia_T1_right"/>
       <site site="mu_T1_tarsal_flexor,mu_T1_LTF_tibia^p2^tarsus_T1_1_right"/>
       <site site="mu_T1_tarsal_flexor,mu_T1_LTF_tibia^p3^tarsus_T1_1_right"/>
@@ -1967,76 +1907,76 @@
       <site site="mu_T1_tarsal_flexor,mu_T1_LTF_tibia^p6^tarsus_T1_4_right"/>
       <site site="mu_T1_tarsal_flexor,mu_T1_LTF_tibia^ins^tarsal_claw_T1_right"/>
     </spatial>
-    <spatial name="mu_T2_32_left" class="muscle" group="2" rgba="0.127 0.51 0.632 1">
+    <spatial name="mu_T2_32_left" class="muscle" group="2" rgba="0.34 0.59 0.48 1">
       <site site="mu_T2_32^org^coxa_T2_left"/>
       <site site="mu_T2_29,mu_T2_32,mu_T2_32a,mu_T2_32b,mu_T2_32c^ins^trochanter_T2_left"/>
     </spatial>
-    <spatial name="mu_T2_32a_left" class="muscle" group="2" rgba="0.127 0.51 0.632 1">
+    <spatial name="mu_T2_32a_left" class="muscle" group="2" rgba="0.34 0.59 0.48 1">
       <site site="mu_T2_32a^org^coxa_T2_left"/>
       <site site="mu_T2_29,mu_T2_32,mu_T2_32a,mu_T2_32b,mu_T2_32c^ins^trochanter_T2_left"/>
     </spatial>
-    <spatial name="mu_T2_32b_left" class="muscle" group="2" rgba="0.127 0.51 0.632 1">
+    <spatial name="mu_T2_32b_left" class="muscle" group="2" rgba="0.34 0.59 0.48 1">
       <site site="mu_T2_32b^org^coxa_T2_left"/>
       <site site="mu_T2_29,mu_T2_32,mu_T2_32a,mu_T2_32b,mu_T2_32c^ins^trochanter_T2_left"/>
     </spatial>
-    <spatial name="mu_T2_32c_left" class="muscle" group="2" rgba="0.127 0.51 0.632 1">
+    <spatial name="mu_T2_32c_left" class="muscle" group="2" rgba="0.34 0.59 0.48 1">
       <site site="mu_T2_32c^org^coxa_T2_left"/>
       <site site="mu_T2_29,mu_T2_32,mu_T2_32a,mu_T2_32b,mu_T2_32c^ins^trochanter_T2_left"/>
     </spatial>
-    <spatial name="mu_T2_c_t_r2A_left" class="muscle" group="2" rgba="0.836 0.481 0.451 1">
+    <spatial name="mu_T2_c_t_r2A_left" class="muscle" group="2" rgba="0.173 0.154 0.364 1">
       <site site="mu_T2_c_t_r2A^org^coxa_T2_left"/>
       <site site="mu_T2_c_t_r2A^p0^coxa_T2_left"/>
       <site site="mu_T2_c_t_r2A^ins^trochanter_T2_left"/>
     </spatial>
-    <spatial name="mu_T2_c_t_r_A_left" class="muscle" group="2" rgba="0.849 0.583 0.655 1">
+    <spatial name="mu_T2_c_t_r_A_left" class="muscle" group="2" rgba="0.687 0.691 0.336 1">
       <site site="mu_T2_c_t_r_A^org^coxa_T2_left"/>
       <site site="mu_T2_c_t_r_A,mu_T2_c_t_r_B,mu_T2_c_t_r_C^ins^trochanter_T2_left"/>
     </spatial>
-    <spatial name="mu_T2_c_t_r_B_left" class="muscle" group="2" rgba="0.849 0.583 0.655 1">
+    <spatial name="mu_T2_c_t_r_B_left" class="muscle" group="2" rgba="0.687 0.691 0.336 1">
       <site site="mu_T2_c_t_r_B^org^coxa_T2_left"/>
       <site site="mu_T2_c_t_r_A,mu_T2_c_t_r_B,mu_T2_c_t_r_C^ins^trochanter_T2_left"/>
     </spatial>
-    <spatial name="mu_T2_c_t_r_C_left" class="muscle" group="2" rgba="0.849 0.583 0.655 1">
+    <spatial name="mu_T2_c_t_r_C_left" class="muscle" group="2" rgba="0.687 0.691 0.336 1">
       <site site="mu_T2_c_t_r_C^org^coxa_T2_left"/>
       <site site="mu_T2_c_t_r_A,mu_T2_c_t_r_B,mu_T2_c_t_r_C^ins^trochanter_T2_left"/>
     </spatial>
-    <spatial name="mu_T2_trx_d_left" class="muscle" group="2" rgba="0.393 0.281 0.569 1">
+    <spatial name="mu_T2_trx_d_left" class="muscle" group="2" rgba="0.297 0.84 0.0368 1">
       <site site="mu_T2_trx_d^org^coxa_T2_left"/>
       <site site="mu_T2_trx_a,mu_T2_trx_b,mu_T2_trx_c,mu_T2_trx_d^p0^coxa_T2_left"/>
       <site site="mu_T2_trx_a,mu_T2_trx_b,mu_T2_trx_c,mu_T2_trx_d^p1^trochanter_T2_left"/>
       <site site="mu_T2_trx_a,mu_T2_trx_b,mu_T2_trx_c,mu_T2_trx_d^ins^trochanter_T2_left"/>
     </spatial>
-    <spatial name="mu_T2_trx_c_left" class="muscle" group="2" rgba="0.393 0.281 0.569 1">
+    <spatial name="mu_T2_trx_c_left" class="muscle" group="2" rgba="0.297 0.84 0.0368 1">
       <site site="mu_T2_trx_c^org^coxa_T2_left"/>
       <site site="mu_T2_trx_a,mu_T2_trx_b,mu_T2_trx_c,mu_T2_trx_d^p0^coxa_T2_left"/>
       <site site="mu_T2_trx_a,mu_T2_trx_b,mu_T2_trx_c,mu_T2_trx_d^p1^trochanter_T2_left"/>
       <site site="mu_T2_trx_a,mu_T2_trx_b,mu_T2_trx_c,mu_T2_trx_d^ins^trochanter_T2_left"/>
     </spatial>
-    <spatial name="mu_T2_trx_b_left" class="muscle" group="2" rgba="0.393 0.281 0.569 1">
+    <spatial name="mu_T2_trx_b_left" class="muscle" group="2" rgba="0.297 0.84 0.0368 1">
       <site site="mu_T2_trx_b^org^coxa_T2_left"/>
       <site site="mu_T2_trx_a,mu_T2_trx_b,mu_T2_trx_c,mu_T2_trx_d^p0^coxa_T2_left"/>
       <site site="mu_T2_trx_a,mu_T2_trx_b,mu_T2_trx_c,mu_T2_trx_d^p1^trochanter_T2_left"/>
       <site site="mu_T2_trx_a,mu_T2_trx_b,mu_T2_trx_c,mu_T2_trx_d^ins^trochanter_T2_left"/>
     </spatial>
-    <spatial name="mu_T2_trx_a_left" class="muscle" group="2" rgba="0.393 0.281 0.569 1">
+    <spatial name="mu_T2_trx_a_left" class="muscle" group="2" rgba="0.297 0.84 0.0368 1">
       <site site="mu_T2_trx_a^org^coxa_T2_left"/>
       <site site="mu_T2_trx_a,mu_T2_trx_b,mu_T2_trx_c,mu_T2_trx_d^p0^coxa_T2_left"/>
       <site site="mu_T2_trx_a,mu_T2_trx_b,mu_T2_trx_c,mu_T2_trx_d^p1^trochanter_T2_left"/>
       <site site="mu_T2_trx_a,mu_T2_trx_b,mu_T2_trx_c,mu_T2_trx_d^ins^trochanter_T2_left"/>
     </spatial>
-    <spatial name="mu_T2_femur_flexor_left" class="muscle" group="2" rgba="0.0958 0.668 0.765 1">
+    <spatial name="mu_T2_femur_flexor_left" class="muscle" group="2" rgba="0.33 0.132 0.463 1">
       <site site="mu_T2_femur_flexor^org^trochanter_T2_left"/>
       <site site="mu_T2_femur_flexor^ins^femur_T2_left"/>
     </spatial>
-    <spatial name="mu_T2_a_t_f_1_left" class="muscle" group="2" rgba="0.721 0.337 0.00411 1">
+    <spatial name="mu_T2_a_t_f_1_left" class="muscle" group="2" rgba="0.266 0.824 0.056 1">
       <site site="mu_T2_a_t_f_1^org^femur_T2_left"/>
       <site site="mu_T2_tibia_flexion,mu_T2_a_t_f_1,mu_T2_a_t_f_2^ins^tibia_T2_left"/>
     </spatial>
-    <spatial name="mu_T2_a_t_f_2_left" class="muscle" group="2" rgba="0.721 0.337 0.00411 1">
+    <spatial name="mu_T2_a_t_f_2_left" class="muscle" group="2" rgba="0.266 0.824 0.056 1">
       <site site="mu_T2_a_t_f_2^org^femur_T2_left"/>
       <site site="mu_T2_tibia_flexion,mu_T2_a_t_f_1,mu_T2_a_t_f_2^ins^tibia_T2_left"/>
     </spatial>
-    <spatial name="mu_T2_tarsal_flexor_left" class="muscle" group="2" rgba="0.544 0.419 0.757 1">
+    <spatial name="mu_T2_tarsal_flexor_left" class="muscle" group="2" rgba="0.0395 0.643 0.749 1">
       <site site="mu_T2_tarsal_flexor^org^femur_T2_left"/>
       <site site="mu_T2_tarsal_flexor^p0^tibia_T2_left"/>
       <site site="mu_T2_tarsal_flexor,mu_T2_LTF_tibia^p1^tarsus_T2_1_left"/>
@@ -2046,23 +1986,23 @@
       <site site="mu_T2_tarsal_flexor,mu_T2_LTF_tibia^p5^tarsus_T2_4_left"/>
       <site site="mu_T2_tarsal_flexor,mu_T2_LTF_tibia^ins^tarsal_claw_T2_left"/>
     </spatial>
-    <spatial name="mu_T2_tibia_extension_left" class="muscle" group="2" rgba="0.533 0.0475 0.235 1">
+    <spatial name="mu_T2_tibia_extension_left" class="muscle" group="2" rgba="0.511 0.557 0.733 1">
       <site site="mu_T2_tibia_extension^org^femur_T2_left"/>
       <site site="mu_T2_tibia_extension^ins^tibia_T2_left"/>
     </spatial>
-    <spatial name="mu_T2_tibia_flexion_left" class="muscle" group="2" rgba="0.721 0.337 0.00411 1">
+    <spatial name="mu_T2_tibia_flexion_left" class="muscle" group="2" rgba="0.266 0.824 0.056 1">
       <site site="mu_T2_tibia_flexion^org^femur_T2_left"/>
       <site site="mu_T2_tibia_flexion,mu_T2_a_t_f_1,mu_T2_a_t_f_2^ins^tibia_T2_left"/>
     </spatial>
-    <spatial name="mu_T2_tarsal_extension_left" class="muscle" group="2" rgba="0.0664 0.972 0.532 1">
+    <spatial name="mu_T2_tarsal_extension_left" class="muscle" group="2" rgba="0.294 0.529 0.803 1">
       <site site="mu_T2_tarsal_extension^org^tibia_T2_left"/>
       <site site="mu_T2_tarsal_extension^ins^tarsus_T2_1_left"/>
     </spatial>
-    <spatial name="mu_T2_tarsal_flexion_left" class="muscle" group="2" rgba="0.568 0.542 0.692 1">
+    <spatial name="mu_T2_tarsal_flexion_left" class="muscle" group="2" rgba="0.298 0.352 0.943 1">
       <site site="mu_T2_tarsal_flexion^org^tibia_T2_left"/>
       <site site="mu_T2_tarsal_flexion^ins^tarsus_T2_1_left"/>
     </spatial>
-    <spatial name="mu_T2_LTF_tibia_left" class="muscle" group="2" rgba="0.544 0.419 0.757 1">
+    <spatial name="mu_T2_LTF_tibia_left" class="muscle" group="2" rgba="0.0395 0.643 0.749 1">
       <site site="mu_T2_LTF_tibia^org^tibia_T2_left"/>
       <site site="mu_T2_LTF_tibia^p0^tibia_T2_left"/>
       <site site="mu_T2_tarsal_flexor,mu_T2_LTF_tibia^p1^tarsus_T2_1_left"/>
@@ -2072,76 +2012,76 @@
       <site site="mu_T2_tarsal_flexor,mu_T2_LTF_tibia^p5^tarsus_T2_4_left"/>
       <site site="mu_T2_tarsal_flexor,mu_T2_LTF_tibia^ins^tarsal_claw_T2_left"/>
     </spatial>
-    <spatial name="mu_T2_32_right" class="muscle" group="1" rgba="0.212 0.331 0.19 1">
+    <spatial name="mu_T2_32_right" class="muscle" group="1" rgba="0.383 0.541 0.586 1">
       <site site="mu_T2_32^org^coxa_T2_right"/>
       <site site="mu_T2_29,mu_T2_32,mu_T2_32a,mu_T2_32b,mu_T2_32c^ins^trochanter_T2_right"/>
     </spatial>
-    <spatial name="mu_T2_32a_right" class="muscle" group="1" rgba="0.212 0.331 0.19 1">
+    <spatial name="mu_T2_32a_right" class="muscle" group="1" rgba="0.383 0.541 0.586 1">
       <site site="mu_T2_32a^org^coxa_T2_right"/>
       <site site="mu_T2_29,mu_T2_32,mu_T2_32a,mu_T2_32b,mu_T2_32c^ins^trochanter_T2_right"/>
     </spatial>
-    <spatial name="mu_T2_32b_right" class="muscle" group="1" rgba="0.212 0.331 0.19 1">
+    <spatial name="mu_T2_32b_right" class="muscle" group="1" rgba="0.383 0.541 0.586 1">
       <site site="mu_T2_32b^org^coxa_T2_right"/>
       <site site="mu_T2_29,mu_T2_32,mu_T2_32a,mu_T2_32b,mu_T2_32c^ins^trochanter_T2_right"/>
     </spatial>
-    <spatial name="mu_T2_32c_right" class="muscle" group="1" rgba="0.212 0.331 0.19 1">
+    <spatial name="mu_T2_32c_right" class="muscle" group="1" rgba="0.383 0.541 0.586 1">
       <site site="mu_T2_32c^org^coxa_T2_right"/>
       <site site="mu_T2_29,mu_T2_32,mu_T2_32a,mu_T2_32b,mu_T2_32c^ins^trochanter_T2_right"/>
     </spatial>
-    <spatial name="mu_T2_c_t_r2A_right" class="muscle" group="1" rgba="0.286 0.226 0.917 1">
+    <spatial name="mu_T2_c_t_r2A_right" class="muscle" group="1" rgba="0.0657 0.154 0.198 1">
       <site site="mu_T2_c_t_r2A^org^coxa_T2_right"/>
       <site site="mu_T2_c_t_r2A^p0^coxa_T2_right"/>
       <site site="mu_T2_c_t_r2A^ins^trochanter_T2_right"/>
     </spatial>
-    <spatial name="mu_T2_c_t_r_A_right" class="muscle" group="1" rgba="0.191 0.0346 0.76 1">
+    <spatial name="mu_T2_c_t_r_A_right" class="muscle" group="1" rgba="0.675 0.518 0.565 1">
       <site site="mu_T2_c_t_r_A^org^coxa_T2_right"/>
       <site site="mu_T2_c_t_r_A,mu_T2_c_t_r_B,mu_T2_c_t_r_C^ins^trochanter_T2_right"/>
     </spatial>
-    <spatial name="mu_T2_c_t_r_B_right" class="muscle" group="1" rgba="0.191 0.0346 0.76 1">
+    <spatial name="mu_T2_c_t_r_B_right" class="muscle" group="1" rgba="0.675 0.518 0.565 1">
       <site site="mu_T2_c_t_r_B^org^coxa_T2_right"/>
       <site site="mu_T2_c_t_r_A,mu_T2_c_t_r_B,mu_T2_c_t_r_C^ins^trochanter_T2_right"/>
     </spatial>
-    <spatial name="mu_T2_c_t_r_C_right" class="muscle" group="1" rgba="0.191 0.0346 0.76 1">
+    <spatial name="mu_T2_c_t_r_C_right" class="muscle" group="1" rgba="0.675 0.518 0.565 1">
       <site site="mu_T2_c_t_r_C^org^coxa_T2_right"/>
       <site site="mu_T2_c_t_r_A,mu_T2_c_t_r_B,mu_T2_c_t_r_C^ins^trochanter_T2_right"/>
     </spatial>
-    <spatial name="mu_T2_trx_d_right" class="muscle" group="1" rgba="0.921 0.0202 0.526 1">
+    <spatial name="mu_T2_trx_d_right" class="muscle" group="1" rgba="0.256 0.454 0.393 1">
       <site site="mu_T2_trx_d^org^coxa_T2_right"/>
       <site site="mu_T2_trx_a,mu_T2_trx_b,mu_T2_trx_c,mu_T2_trx_d^p0^coxa_T2_right"/>
       <site site="mu_T2_trx_a,mu_T2_trx_b,mu_T2_trx_c,mu_T2_trx_d^p1^trochanter_T2_right"/>
       <site site="mu_T2_trx_a,mu_T2_trx_b,mu_T2_trx_c,mu_T2_trx_d^ins^trochanter_T2_right"/>
     </spatial>
-    <spatial name="mu_T2_trx_c_right" class="muscle" group="1" rgba="0.921 0.0202 0.526 1">
+    <spatial name="mu_T2_trx_c_right" class="muscle" group="1" rgba="0.256 0.454 0.393 1">
       <site site="mu_T2_trx_c^org^coxa_T2_right"/>
       <site site="mu_T2_trx_a,mu_T2_trx_b,mu_T2_trx_c,mu_T2_trx_d^p0^coxa_T2_right"/>
       <site site="mu_T2_trx_a,mu_T2_trx_b,mu_T2_trx_c,mu_T2_trx_d^p1^trochanter_T2_right"/>
       <site site="mu_T2_trx_a,mu_T2_trx_b,mu_T2_trx_c,mu_T2_trx_d^ins^trochanter_T2_right"/>
     </spatial>
-    <spatial name="mu_T2_trx_b_right" class="muscle" group="1" rgba="0.921 0.0202 0.526 1">
+    <spatial name="mu_T2_trx_b_right" class="muscle" group="1" rgba="0.256 0.454 0.393 1">
       <site site="mu_T2_trx_b^org^coxa_T2_right"/>
       <site site="mu_T2_trx_a,mu_T2_trx_b,mu_T2_trx_c,mu_T2_trx_d^p0^coxa_T2_right"/>
       <site site="mu_T2_trx_a,mu_T2_trx_b,mu_T2_trx_c,mu_T2_trx_d^p1^trochanter_T2_right"/>
       <site site="mu_T2_trx_a,mu_T2_trx_b,mu_T2_trx_c,mu_T2_trx_d^ins^trochanter_T2_right"/>
     </spatial>
-    <spatial name="mu_T2_trx_a_right" class="muscle" group="1" rgba="0.921 0.0202 0.526 1">
+    <spatial name="mu_T2_trx_a_right" class="muscle" group="1" rgba="0.256 0.454 0.393 1">
       <site site="mu_T2_trx_a^org^coxa_T2_right"/>
       <site site="mu_T2_trx_a,mu_T2_trx_b,mu_T2_trx_c,mu_T2_trx_d^p0^coxa_T2_right"/>
       <site site="mu_T2_trx_a,mu_T2_trx_b,mu_T2_trx_c,mu_T2_trx_d^p1^trochanter_T2_right"/>
       <site site="mu_T2_trx_a,mu_T2_trx_b,mu_T2_trx_c,mu_T2_trx_d^ins^trochanter_T2_right"/>
     </spatial>
-    <spatial name="mu_T2_femur_flexor_right" class="muscle" group="1" rgba="0.584 0.576 0.289 1">
+    <spatial name="mu_T2_femur_flexor_right" class="muscle" group="1" rgba="0.281 0.975 0.14 1">
       <site site="mu_T2_femur_flexor^org^trochanter_T2_right"/>
       <site site="mu_T2_femur_flexor^ins^femur_T2_right"/>
     </spatial>
-    <spatial name="mu_T2_a_t_f_1_right" class="muscle" group="1" rgba="0.593 0.44 0.693 1">
+    <spatial name="mu_T2_a_t_f_1_right" class="muscle" group="1" rgba="0.881 0.728 0.309 1">
       <site site="mu_T2_a_t_f_1^org^femur_T2_right"/>
       <site site="mu_T2_tibia_flexion,mu_T2_a_t_f_1,mu_T2_a_t_f_2^ins^tibia_T2_right"/>
     </spatial>
-    <spatial name="mu_T2_a_t_f_2_right" class="muscle" group="1" rgba="0.593 0.44 0.693 1">
+    <spatial name="mu_T2_a_t_f_2_right" class="muscle" group="1" rgba="0.881 0.728 0.309 1">
       <site site="mu_T2_a_t_f_2^org^femur_T2_right"/>
       <site site="mu_T2_tibia_flexion,mu_T2_a_t_f_1,mu_T2_a_t_f_2^ins^tibia_T2_right"/>
     </spatial>
-    <spatial name="mu_T2_tarsal_flexor_right" class="muscle" group="1" rgba="0.507 0.115 0.145 1">
+    <spatial name="mu_T2_tarsal_flexor_right" class="muscle" group="1" rgba="0.302 0.606 0.992 1">
       <site site="mu_T2_tarsal_flexor^org^femur_T2_right"/>
       <site site="mu_T2_tarsal_flexor^p0^tibia_T2_right"/>
       <site site="mu_T2_tarsal_flexor,mu_T2_LTF_tibia^p1^tarsus_T2_1_right"/>
@@ -2151,23 +2091,23 @@
       <site site="mu_T2_tarsal_flexor,mu_T2_LTF_tibia^p5^tarsus_T2_4_right"/>
       <site site="mu_T2_tarsal_flexor,mu_T2_LTF_tibia^ins^tarsal_claw_T2_right"/>
     </spatial>
-    <spatial name="mu_T2_tibia_extension_right" class="muscle" group="1" rgba="0.496 0.713 0.522 1">
+    <spatial name="mu_T2_tibia_extension_right" class="muscle" group="1" rgba="0.102 0.36 0.77 1">
       <site site="mu_T2_tibia_extension^org^femur_T2_right"/>
       <site site="mu_T2_tibia_extension^ins^tibia_T2_right"/>
     </spatial>
-    <spatial name="mu_T2_tibia_flexion_right" class="muscle" group="1" rgba="0.593 0.44 0.693 1">
+    <spatial name="mu_T2_tibia_flexion_right" class="muscle" group="1" rgba="0.881 0.728 0.309 1">
       <site site="mu_T2_tibia_flexion^org^femur_T2_right"/>
       <site site="mu_T2_tibia_flexion,mu_T2_a_t_f_1,mu_T2_a_t_f_2^ins^tibia_T2_right"/>
     </spatial>
-    <spatial name="mu_T2_tarsal_extension_right" class="muscle" group="1" rgba="0.657 0.614 0.183 1">
+    <spatial name="mu_T2_tarsal_extension_right" class="muscle" group="1" rgba="0.121 0.0923 0.779 1">
       <site site="mu_T2_tarsal_extension^org^tibia_T2_right"/>
       <site site="mu_T2_tarsal_extension^ins^tarsus_T2_1_right"/>
     </spatial>
-    <spatial name="mu_T2_tarsal_flexion_right" class="muscle" group="1" rgba="0.398 0.644 0.305 1">
+    <spatial name="mu_T2_tarsal_flexion_right" class="muscle" group="1" rgba="0.913 0.00479 0.981 1">
       <site site="mu_T2_tarsal_flexion^org^tibia_T2_right"/>
       <site site="mu_T2_tarsal_flexion^ins^tarsus_T2_1_right"/>
     </spatial>
-    <spatial name="mu_T2_LTF_tibia_right" class="muscle" group="1" rgba="0.507 0.115 0.145 1">
+    <spatial name="mu_T2_LTF_tibia_right" class="muscle" group="1" rgba="0.302 0.606 0.992 1">
       <site site="mu_T2_LTF_tibia^org^tibia_T2_right"/>
       <site site="mu_T2_LTF_tibia^p0^tibia_T2_right"/>
       <site site="mu_T2_tarsal_flexor,mu_T2_LTF_tibia^p1^tarsus_T2_1_right"/>
@@ -2177,89 +2117,89 @@
       <site site="mu_T2_tarsal_flexor,mu_T2_LTF_tibia^p5^tarsus_T2_4_right"/>
       <site site="mu_T2_tarsal_flexor,mu_T2_LTF_tibia^ins^tarsal_claw_T2_right"/>
     </spatial>
-    <spatial name="mu_T3_tro_ext_C_left" class="muscle" group="2" rgba="0.556 0.127 0.841 1">
+    <spatial name="mu_T3_tro_ext_C_left" class="muscle" group="2" rgba="0.454 0.365 0.964 1">
       <site site="mu_T3_tro_ext_C^org^coxa_T3_left"/>
       <site site="mu_T3_tro_ext_A,mu_T3_tro_ext_B,mu_T3_tro_ext_C^ins^trochanter_T3_left"/>
     </spatial>
-    <spatial name="mu_T3_tr_prom_5_left" class="muscle" group="2" rgba="0.167 0.0113 0.26 1">
+    <spatial name="mu_T3_tr_prom_5_left" class="muscle" group="2" rgba="0.678 0.707 0.152 1">
       <site site="mu_T3_tr_prom_5^org^coxa_T3_left"/>
       <site site="mu_T3_tr_prom_5^ins^trochanter_T3_left"/>
     </spatial>
-    <spatial name="mu_T3_tr_prom_4_left" class="muscle" group="2" rgba="0.0804 0.32 0.548 1">
+    <spatial name="mu_T3_tr_prom_4_left" class="muscle" group="2" rgba="0.214 0.907 0.353 1">
       <site site="mu_T3_tr_prom_4^org^coxa_T3_left"/>
       <site site="mu_T3_tr_prom_4^ins^trochanter_T3_left"/>
     </spatial>
-    <spatial name="mu_T3_tr_prom_3_left" class="muscle" group="2" rgba="0.327 0.558 0.275 1">
+    <spatial name="mu_T3_tr_prom_3_left" class="muscle" group="2" rgba="0.521 0.815 0.876 1">
       <site site="mu_T3_tr_prom_3^org^coxa_T3_left"/>
       <site site="mu_T3_tr_prom_3^ins^trochanter_T3_left"/>
     </spatial>
-    <spatial name="mu_T3_tr_prom_2_left" class="muscle" group="2" rgba="0.151 0.547 0.253 1">
+    <spatial name="mu_T3_tr_prom_2_left" class="muscle" group="2" rgba="0.461 0.416 0.574 1">
       <site site="mu_T3_tr_prom_2^org^coxa_T3_left"/>
       <site site="mu_T3_tr_prom_1,mu_T3_tr_prom_2^ins^trochanter_T3_left"/>
     </spatial>
-    <spatial name="mu_T3_tr_prom_1_left" class="muscle" group="2" rgba="0.151 0.547 0.253 1">
+    <spatial name="mu_T3_tr_prom_1_left" class="muscle" group="2" rgba="0.461 0.416 0.574 1">
       <site site="mu_T3_tr_prom_1^org^coxa_T3_left"/>
       <site site="mu_T3_tr_prom_1,mu_T3_tr_prom_2^ins^trochanter_T3_left"/>
     </spatial>
-    <spatial name="mu_T3_tr_prom6_left" class="muscle" group="2" rgba="0.768 0.119 0.0403 1">
+    <spatial name="mu_T3_tr_prom6_left" class="muscle" group="2" rgba="0.48 0.673 0.76 1">
       <site site="mu_T3_tr_prom6^org^coxa_T3_left"/>
       <site site="mu_T3_tr_prom6^p0^trochanter_T3_left"/>
       <site site="mu_T3_tr_prom6^p1^trochanter_T3_left"/>
       <site site="mu_T3_tr_prom6^ins^trochanter_T3_left"/>
     </spatial>
-    <spatial name="mu_T3_tf8_left" class="muscle" group="2" rgba="0.0402 0.169 0.453 1">
+    <spatial name="mu_T3_tf8_left" class="muscle" group="2" rgba="0.418 0.303 0.0783 1">
       <site site="mu_T3_tf8^org^coxa_T3_left"/>
       <site site="mu_T3_tf4,mu_T3_tf5,mu_T3_tf6,mu_T3_tf7,mu_T3_tf8^ins^trochanter_T3_left"/>
     </spatial>
-    <spatial name="mu_T3_tf7_left" class="muscle" group="2" rgba="0.0402 0.169 0.453 1">
+    <spatial name="mu_T3_tf7_left" class="muscle" group="2" rgba="0.418 0.303 0.0783 1">
       <site site="mu_T3_tf7^org^coxa_T3_left"/>
       <site site="mu_T3_tf4,mu_T3_tf5,mu_T3_tf6,mu_T3_tf7,mu_T3_tf8^ins^trochanter_T3_left"/>
     </spatial>
-    <spatial name="mu_T3_tf6_left" class="muscle" group="2" rgba="0.0402 0.169 0.453 1">
+    <spatial name="mu_T3_tf6_left" class="muscle" group="2" rgba="0.418 0.303 0.0783 1">
       <site site="mu_T3_tf6^org^coxa_T3_left"/>
       <site site="mu_T3_tf4,mu_T3_tf5,mu_T3_tf6,mu_T3_tf7,mu_T3_tf8^ins^trochanter_T3_left"/>
     </spatial>
-    <spatial name="mu_T3_tf5_left" class="muscle" group="2" rgba="0.0402 0.169 0.453 1">
+    <spatial name="mu_T3_tf5_left" class="muscle" group="2" rgba="0.418 0.303 0.0783 1">
       <site site="mu_T3_tf5^org^coxa_T3_left"/>
       <site site="mu_T3_tf4,mu_T3_tf5,mu_T3_tf6,mu_T3_tf7,mu_T3_tf8^ins^trochanter_T3_left"/>
     </spatial>
-    <spatial name="mu_T3_tf4_left" class="muscle" group="2" rgba="0.0402 0.169 0.453 1">
+    <spatial name="mu_T3_tf4_left" class="muscle" group="2" rgba="0.418 0.303 0.0783 1">
       <site site="mu_T3_tf4^org^coxa_T3_left"/>
       <site site="mu_T3_tf4,mu_T3_tf5,mu_T3_tf6,mu_T3_tf7,mu_T3_tf8^ins^trochanter_T3_left"/>
     </spatial>
-    <spatial name="mu_T3_tf3_left" class="muscle" group="2" rgba="0.814 0.735 0.595 1">
+    <spatial name="mu_T3_tf3_left" class="muscle" group="2" rgba="0.257 0.791 0.648 1">
       <site site="mu_T3_tf3^org^coxa_T3_left"/>
       <site site="mu_T3_tfa,mu_T3_tf1,mu_T3_tf2,mu_T3_tf3^ins^trochanter_T3_left"/>
     </spatial>
-    <spatial name="mu_T3_tf2_left" class="muscle" group="2" rgba="0.814 0.735 0.595 1">
+    <spatial name="mu_T3_tf2_left" class="muscle" group="2" rgba="0.257 0.791 0.648 1">
       <site site="mu_T3_tf2^org^coxa_T3_left"/>
       <site site="mu_T3_tfa,mu_T3_tf1,mu_T3_tf2,mu_T3_tf3^ins^trochanter_T3_left"/>
     </spatial>
-    <spatial name="mu_T3_post_tr_flex_left" class="muscle" group="2" rgba="0.0803 0.991 0.522 1">
+    <spatial name="mu_T3_post_tr_flex_left" class="muscle" group="2" rgba="0.0329 0.925 0.609 1">
       <site site="mu_T3_post_tr_flex^org^coxa_T3_left"/>
       <site site="mu_T3_post_tr_flex^ins^trochanter_T3_left"/>
     </spatial>
-    <spatial name="mu_T3_femur_flexor_left" class="muscle" group="2" rgba="0.609 0.329 0.644 1">
+    <spatial name="mu_T3_femur_flexor_left" class="muscle" group="2" rgba="0.137 0.778 0.404 1">
       <site site="mu_T3_femur_flexor^org^trochanter_T3_left"/>
       <site site="mu_T3_femur_flexor^ins^femur_T3_left"/>
     </spatial>
-    <spatial name="mu_T3_tibia_flexion_L_left" class="muscle" group="2" rgba="0.502 0.253 0.0161 1">
+    <spatial name="mu_T3_tibia_flexion_L_left" class="muscle" group="2" rgba="0.659 0.0603 0.623 1">
       <site site="mu_T3_tibia_flexion_L^org^femur_T3_left"/>
       <site site="mu_T3_tibia_flexion_L^ins^tibia_T3_left"/>
     </spatial>
-    <spatial name="mu_T3_tibia_extension_left" class="muscle" group="2" rgba="0.00481 0.232 0.642 1">
+    <spatial name="mu_T3_tibia_extension_left" class="muscle" group="2" rgba="0.0507 0.264 0.629 1">
       <site site="mu_T3_tibia_extension^org^femur_T3_left"/>
       <site site="mu_T3_tibia_extension^ins^tibia_T3_left"/>
     </spatial>
-    <spatial name="mu_T3_tibia_acc_flexion_2_left" class="muscle" group="2" rgba="0.234 0.439 0.969 1">
+    <spatial name="mu_T3_tibia_acc_flexion_2_left" class="muscle" group="2" rgba="0.245 0.835 0.568 1">
       <site site="mu_T3_tibia_acc_flexion_2^org^femur_T3_left"/>
       <site site="mu_T3_tibia_acc_flexion_2^ins^tibia_T3_left"/>
     </spatial>
-    <spatial name="mu_T3_tibia_acc_flexion_1_left" class="muscle" group="2" rgba="0.202 0.835 0.101 1">
+    <spatial name="mu_T3_tibia_acc_flexion_1_left" class="muscle" group="2" rgba="0.167 0.92 0.779 1">
       <site site="mu_T3_tibia_acc_flexion_1^org^femur_T3_left"/>
       <site site="mu_T3_tibia_acc_flexion_1^ins^tibia_T3_left"/>
     </spatial>
-    <spatial name="mu_T3_tarsal_flexor_left" class="muscle" group="2" rgba="0.512 0.409 0.787 1">
+    <spatial name="mu_T3_tarsal_flexor_left" class="muscle" group="2" rgba="0.489 0.796 0.361 1">
       <site site="mu_T3_tarsal_flexor^org^femur_T3_left"/>
       <site site="mu_T3_tarsal_flexor^p0^tibia_T3_left"/>
       <site site="mu_T3_tarsal_flexor^p1^tibia_T3_left"/>
@@ -2270,15 +2210,15 @@
       <site site="mu_T3_tarsal_flexor,mu_T3_LTF_tibia^p6^tarsus_T3_4_left"/>
       <site site="mu_T3_tarsal_flexor,mu_T3_LTF_tibia^ins^tarsal_claw_T3_left"/>
     </spatial>
-    <spatial name="mu_T3_tarsal_flexion_left" class="muscle" group="2" rgba="0.485 0.0744 0.468 1">
+    <spatial name="mu_T3_tarsal_flexion_left" class="muscle" group="2" rgba="0.543 0.336 0.853 1">
       <site site="mu_T3_tarsal_flexion^org^tibia_T3_left"/>
       <site site="mu_T3_tarsal_flexion^ins^tarsus_T3_1_left"/>
     </spatial>
-    <spatial name="mu_T3_tarsal_extension_left" class="muscle" group="2" rgba="0.442 0.223 0.15 1">
+    <spatial name="mu_T3_tarsal_extension_left" class="muscle" group="2" rgba="0.283 0.569 0.303 1">
       <site site="mu_T3_tarsal_extension^org^tibia_T3_left"/>
       <site site="mu_T3_tarsal_extension^ins^tarsus_T3_1_left"/>
     </spatial>
-    <spatial name="mu_T3_LTF_tibia_left" class="muscle" group="2" rgba="0.512 0.409 0.787 1">
+    <spatial name="mu_T3_LTF_tibia_left" class="muscle" group="2" rgba="0.489 0.796 0.361 1">
       <site site="mu_T3_LTF_tibia^org^tibia_T3_left"/>
       <site site="mu_T3_LTF_tibia^p0^tibia_T3_left"/>
       <site site="mu_T3_LTF_tibia^p1^tibia_T3_left"/>
@@ -2289,89 +2229,89 @@
       <site site="mu_T3_tarsal_flexor,mu_T3_LTF_tibia^p6^tarsus_T3_4_left"/>
       <site site="mu_T3_tarsal_flexor,mu_T3_LTF_tibia^ins^tarsal_claw_T3_left"/>
     </spatial>
-    <spatial name="mu_T3_tro_ext_C_right" class="muscle" group="1" rgba="0.736 0.557 0.824 1">
+    <spatial name="mu_T3_tro_ext_C_right" class="muscle" group="1" rgba="0.358 0.569 0.283 1">
       <site site="mu_T3_tro_ext_C^org^coxa_T3_right"/>
       <site site="mu_T3_tro_ext_A,mu_T3_tro_ext_B,mu_T3_tro_ext_C^ins^trochanter_T3_right"/>
     </spatial>
-    <spatial name="mu_T3_tr_prom_5_right" class="muscle" group="1" rgba="0.255 0.15 0.839 1">
+    <spatial name="mu_T3_tr_prom_5_right" class="muscle" group="1" rgba="0.246 0.817 0.0704 1">
       <site site="mu_T3_tr_prom_5^org^coxa_T3_right"/>
       <site site="mu_T3_tr_prom_5^ins^trochanter_T3_right"/>
     </spatial>
-    <spatial name="mu_T3_tr_prom_4_right" class="muscle" group="1" rgba="0.202 0.174 0.76 1">
+    <spatial name="mu_T3_tr_prom_4_right" class="muscle" group="1" rgba="0.456 0.863 0.0789 1">
       <site site="mu_T3_tr_prom_4^org^coxa_T3_right"/>
       <site site="mu_T3_tr_prom_4^ins^trochanter_T3_right"/>
     </spatial>
-    <spatial name="mu_T3_tr_prom_3_right" class="muscle" group="1" rgba="0.587 0.655 0.762 1">
+    <spatial name="mu_T3_tr_prom_3_right" class="muscle" group="1" rgba="0.551 0.894 0.294 1">
       <site site="mu_T3_tr_prom_3^org^coxa_T3_right"/>
       <site site="mu_T3_tr_prom_3^ins^trochanter_T3_right"/>
     </spatial>
-    <spatial name="mu_T3_tr_prom_2_right" class="muscle" group="1" rgba="0.0919 0.812 0.000568 1">
+    <spatial name="mu_T3_tr_prom_2_right" class="muscle" group="1" rgba="0.0412 0.338 0.354 1">
       <site site="mu_T3_tr_prom_2^org^coxa_T3_right"/>
       <site site="mu_T3_tr_prom_1,mu_T3_tr_prom_2^ins^trochanter_T3_right"/>
     </spatial>
-    <spatial name="mu_T3_tr_prom_1_right" class="muscle" group="1" rgba="0.0919 0.812 0.000568 1">
+    <spatial name="mu_T3_tr_prom_1_right" class="muscle" group="1" rgba="0.0412 0.338 0.354 1">
       <site site="mu_T3_tr_prom_1^org^coxa_T3_right"/>
       <site site="mu_T3_tr_prom_1,mu_T3_tr_prom_2^ins^trochanter_T3_right"/>
     </spatial>
-    <spatial name="mu_T3_tr_prom6_right" class="muscle" group="1" rgba="0.142 0.652 0.37 1">
+    <spatial name="mu_T3_tr_prom6_right" class="muscle" group="1" rgba="0.529 0.328 0.993 1">
       <site site="mu_T3_tr_prom6^org^coxa_T3_right"/>
       <site site="mu_T3_tr_prom6^p0^trochanter_T3_right"/>
       <site site="mu_T3_tr_prom6^p1^trochanter_T3_right"/>
       <site site="mu_T3_tr_prom6^ins^trochanter_T3_right"/>
     </spatial>
-    <spatial name="mu_T3_tf8_right" class="muscle" group="1" rgba="0.373 0.895 0.131 1">
+    <spatial name="mu_T3_tf8_right" class="muscle" group="1" rgba="0.506 0.439 0.727 1">
       <site site="mu_T3_tf8^org^coxa_T3_right"/>
       <site site="mu_T3_tf4,mu_T3_tf5,mu_T3_tf6,mu_T3_tf7,mu_T3_tf8^ins^trochanter_T3_right"/>
     </spatial>
-    <spatial name="mu_T3_tf7_right" class="muscle" group="1" rgba="0.373 0.895 0.131 1">
+    <spatial name="mu_T3_tf7_right" class="muscle" group="1" rgba="0.506 0.439 0.727 1">
       <site site="mu_T3_tf7^org^coxa_T3_right"/>
       <site site="mu_T3_tf4,mu_T3_tf5,mu_T3_tf6,mu_T3_tf7,mu_T3_tf8^ins^trochanter_T3_right"/>
     </spatial>
-    <spatial name="mu_T3_tf6_right" class="muscle" group="1" rgba="0.373 0.895 0.131 1">
+    <spatial name="mu_T3_tf6_right" class="muscle" group="1" rgba="0.506 0.439 0.727 1">
       <site site="mu_T3_tf6^org^coxa_T3_right"/>
       <site site="mu_T3_tf4,mu_T3_tf5,mu_T3_tf6,mu_T3_tf7,mu_T3_tf8^ins^trochanter_T3_right"/>
     </spatial>
-    <spatial name="mu_T3_tf5_right" class="muscle" group="1" rgba="0.373 0.895 0.131 1">
+    <spatial name="mu_T3_tf5_right" class="muscle" group="1" rgba="0.506 0.439 0.727 1">
       <site site="mu_T3_tf5^org^coxa_T3_right"/>
       <site site="mu_T3_tf4,mu_T3_tf5,mu_T3_tf6,mu_T3_tf7,mu_T3_tf8^ins^trochanter_T3_right"/>
     </spatial>
-    <spatial name="mu_T3_tf4_right" class="muscle" group="1" rgba="0.373 0.895 0.131 1">
+    <spatial name="mu_T3_tf4_right" class="muscle" group="1" rgba="0.506 0.439 0.727 1">
       <site site="mu_T3_tf4^org^coxa_T3_right"/>
       <site site="mu_T3_tf4,mu_T3_tf5,mu_T3_tf6,mu_T3_tf7,mu_T3_tf8^ins^trochanter_T3_right"/>
     </spatial>
-    <spatial name="mu_T3_tf3_right" class="muscle" group="1" rgba="0.283 0.457 0.0135 1">
+    <spatial name="mu_T3_tf3_right" class="muscle" group="1" rgba="0.45 0.701 0.272 1">
       <site site="mu_T3_tf3^org^coxa_T3_right"/>
       <site site="mu_T3_tfa,mu_T3_tf1,mu_T3_tf2,mu_T3_tf3^ins^trochanter_T3_right"/>
     </spatial>
-    <spatial name="mu_T3_tf2_right" class="muscle" group="1" rgba="0.283 0.457 0.0135 1">
+    <spatial name="mu_T3_tf2_right" class="muscle" group="1" rgba="0.45 0.701 0.272 1">
       <site site="mu_T3_tf2^org^coxa_T3_right"/>
       <site site="mu_T3_tfa,mu_T3_tf1,mu_T3_tf2,mu_T3_tf3^ins^trochanter_T3_right"/>
     </spatial>
-    <spatial name="mu_T3_post_tr_flex_right" class="muscle" group="1" rgba="0.23 0.906 0.494 1">
+    <spatial name="mu_T3_post_tr_flex_right" class="muscle" group="1" rgba="0.387 0.122 0.0518 1">
       <site site="mu_T3_post_tr_flex^org^coxa_T3_right"/>
       <site site="mu_T3_post_tr_flex^ins^trochanter_T3_right"/>
     </spatial>
-    <spatial name="mu_T3_femur_flexor_right" class="muscle" group="1" rgba="0.837 0.769 0.326 1">
+    <spatial name="mu_T3_femur_flexor_right" class="muscle" group="1" rgba="0.19 0.784 0.11 1">
       <site site="mu_T3_femur_flexor^org^trochanter_T3_right"/>
       <site site="mu_T3_femur_flexor^ins^femur_T3_right"/>
     </spatial>
-    <spatial name="mu_T3_tibia_flexion_L_right" class="muscle" group="1" rgba="0.521 0.136 0.447 1">
+    <spatial name="mu_T3_tibia_flexion_L_right" class="muscle" group="1" rgba="0.0535 0.256 0.955 1">
       <site site="mu_T3_tibia_flexion_L^org^femur_T3_right"/>
       <site site="mu_T3_tibia_flexion_L^ins^tibia_T3_right"/>
     </spatial>
-    <spatial name="mu_T3_tibia_extension_right" class="muscle" group="1" rgba="0.795 0.628 0.0461 1">
+    <spatial name="mu_T3_tibia_extension_right" class="muscle" group="1" rgba="0.891 0.414 0.835 1">
       <site site="mu_T3_tibia_extension^org^femur_T3_right"/>
       <site site="mu_T3_tibia_extension^ins^tibia_T3_right"/>
     </spatial>
-    <spatial name="mu_T3_tibia_acc_flexion_2_right" class="muscle" group="1" rgba="0.0946 0.561 0.0848 1">
+    <spatial name="mu_T3_tibia_acc_flexion_2_right" class="muscle" group="1" rgba="0.579 0.774 0.455 1">
       <site site="mu_T3_tibia_acc_flexion_2^org^femur_T3_right"/>
       <site site="mu_T3_tibia_acc_flexion_2^ins^tibia_T3_right"/>
     </spatial>
-    <spatial name="mu_T3_tibia_acc_flexion_1_right" class="muscle" group="1" rgba="0.0748 0.998 0.814 1">
+    <spatial name="mu_T3_tibia_acc_flexion_1_right" class="muscle" group="1" rgba="0.221 0.773 0.863 1">
       <site site="mu_T3_tibia_acc_flexion_1^org^femur_T3_right"/>
       <site site="mu_T3_tibia_acc_flexion_1^ins^tibia_T3_right"/>
     </spatial>
-    <spatial name="mu_T3_tarsal_flexor_right" class="muscle" group="1" rgba="0.631 0.0492 0.835 1">
+    <spatial name="mu_T3_tarsal_flexor_right" class="muscle" group="1" rgba="0.149 0.434 0.599 1">
       <site site="mu_T3_tarsal_flexor^org^femur_T3_right"/>
       <site site="mu_T3_tarsal_flexor^p0^tibia_T3_right"/>
       <site site="mu_T3_tarsal_flexor^p1^tibia_T3_right"/>
@@ -2382,15 +2322,15 @@
       <site site="mu_T3_tarsal_flexor,mu_T3_LTF_tibia^p6^tarsus_T3_4_right"/>
       <site site="mu_T3_tarsal_flexor,mu_T3_LTF_tibia^ins^tarsal_claw_T3_right"/>
     </spatial>
-    <spatial name="mu_T3_tarsal_flexion_right" class="muscle" group="1" rgba="0.906 0.279 0.0266 1">
+    <spatial name="mu_T3_tarsal_flexion_right" class="muscle" group="1" rgba="0.426 0.95 0.665 1">
       <site site="mu_T3_tarsal_flexion^org^tibia_T3_right"/>
       <site site="mu_T3_tarsal_flexion^ins^tarsus_T3_1_right"/>
     </spatial>
-    <spatial name="mu_T3_tarsal_extension_right" class="muscle" group="1" rgba="0.938 0.285 0.13 1">
+    <spatial name="mu_T3_tarsal_extension_right" class="muscle" group="1" rgba="0.535 0.801 0.752 1">
       <site site="mu_T3_tarsal_extension^org^tibia_T3_right"/>
       <site site="mu_T3_tarsal_extension^ins^tarsus_T3_1_right"/>
     </spatial>
-    <spatial name="mu_T3_LTF_tibia_right" class="muscle" group="1" rgba="0.631 0.0492 0.835 1">
+    <spatial name="mu_T3_LTF_tibia_right" class="muscle" group="1" rgba="0.149 0.434 0.599 1">
       <site site="mu_T3_LTF_tibia^org^tibia_T3_right"/>
       <site site="mu_T3_LTF_tibia^p0^tibia_T3_right"/>
       <site site="mu_T3_LTF_tibia^p1^tibia_T3_right"/>
@@ -2502,26 +2442,12 @@
     <general name="mu_TH2_left" class="muscle" group="3" tendon="mu_TH2_left"/>
     <general name="mu_TH1_right" class="muscle" group="3" tendon="mu_TH1_right"/>
     <general name="mu_TH1_left" class="muscle" group="3" tendon="mu_TH1_left"/>
-    <general name="mu_SC_RO_right" class="muscle" group="1" tendon="mu_SC_RO_right"/>
-    <general name="mu_SC_RO_left" class="muscle" group="2" tendon="mu_SC_RO_left"/>
-    <general name="mu_SC_RE_right" class="muscle" group="1" tendon="mu_SC_RE_right"/>
-    <general name="mu_SC_RE_left" class="muscle" group="2" tendon="mu_SC_RE_left"/>
     <general name="mu_OH3_right" class="muscle" group="3" tendon="mu_OH3_right"/>
     <general name="mu_OH3_left" class="muscle" group="3" tendon="mu_OH3_left"/>
     <general name="mu_OH2_right" class="muscle" group="3" tendon="mu_OH2_right"/>
     <general name="mu_OH2_left" class="muscle" group="3" tendon="mu_OH2_left"/>
     <general name="mu_OH1_right" class="muscle" group="3" tendon="mu_OH1_right"/>
     <general name="mu_OH1_left" class="muscle" group="3" tendon="mu_OH1_left"/>
-    <general name="mu_LEV_right" class="muscle" group="1" tendon="mu_LEV_right"/>
-    <general name="mu_LEV_left" class="muscle" group="2" tendon="mu_LEV_left"/>
-    <general name="mu_DE2_right" class="muscle" group="1" tendon="mu_DE2_right"/>
-    <general name="mu_DE2_left" class="muscle" group="2" tendon="mu_DE2_left"/>
-    <general name="mu_DE1_right" class="muscle" group="1" tendon="mu_DE1_right"/>
-    <general name="mu_DE1_left" class="muscle" group="2" tendon="mu_DE1_left"/>
-    <general name="mu_AD_right" class="muscle" group="1" tendon="mu_AD_right"/>
-    <general name="mu_AD_left" class="muscle" group="2" tendon="mu_AD_left"/>
-    <general name="mu_ABD_right" class="muscle" group="1" tendon="mu_ABD_right"/>
-    <general name="mu_ABD_left" class="muscle" group="2" tendon="mu_ABD_left"/>
     <general name="mu_T2_34Ac_right" class="muscle" group="1" tendon="mu_T2_34Ac_right"/>
     <general name="mu_T2_34Ac_left" class="muscle" group="2" tendon="mu_T2_34Ac_left"/>
     <general name="mu_T2_34Ab_right" class="muscle" group="1" tendon="mu_T2_34Ab_right"/>
