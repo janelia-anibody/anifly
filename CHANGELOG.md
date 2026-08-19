@@ -1,6 +1,21 @@
 # Changelog
 All notable changes to this project will be documented here.
 
+<a id="v2.2"></a>
+## v2.2
+- Summary of new muscles:
+  - T1_trochanter_extensor (markers: T1_tr_ex_a to T1_tr_ex_g).
+  - T2_34a_sternotrochanter_extensor (markers: T2_34Aa to T2_34Ac. T2_34A was already in the older version of the model).
+  - T2_trochanter_extensor (markers: T2_trx_a to T2_trx_d).
+  - T1, T2 and T3 tibial long tendon muscles (markers: T1_LTF_tibia, T2_LTF_tibia and T3_LTF_tibia).
+- Re-adjust abdomen collision geoms.
+- Replace `abdomen_{1, 5, 6}` collision cylinders with ellipsoids.
+- Re-adjust proboscis collision geoms.
+- Add markers for T2 Trochanter extensor muscle, additional markers for T2 34A (sternotrochanter extensor).
+- New male and female abdomen implemented. New haltere meshes, slightly moved posteriorly. T1 trochanter extensor markers and the long tendon muscle (T1,T2,T3) markers added.
+- Modified proboscis meshes and pivot points positions (joints)  based on newly processed high-resolution confocal data. Made 3d proboscis muscles model. Rigged muscles responsible for proboscis extension/retraction/positioning and exported corresponding markers to MuJoCo.
+- New abdomen meshes (female + male). Pivots/joints between abdominal segments adjusted. In the hi-res model, abdominal bristles added (mostly for visual consistency, although Did my best to represent reality).
+
 <a id="v2.1"></a>
 ## v2.1
 - Pre-process `include`s (only relevant to mjcf).
