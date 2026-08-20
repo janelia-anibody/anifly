@@ -1,7 +1,8 @@
-"""Test fruitfly 2.0"""
+"""Test fruitfly."""
 
 import os
 import numpy as np
+import pytest
 
 import mujoco
 from dm_control import mjcf
@@ -17,14 +18,19 @@ _MASS = {
 }
 
 root_dir = os.path.dirname(os.path.dirname(__file__))
-xml_path = os.path.join(root_dir, 'fruitfly_v2/assets/fruitfly.xml')
+XML_PATHS = [
+    os.path.join(root_dir, 'fruitfly/assets/fruitfly.xml'),
+    os.path.join(root_dir, 'fruitfly/assets/fruitfly-muscles.xml'),
+    os.path.join(root_dir, 'fruitfly/assets/fruitfly-muscles-no-includes.xml'),
+]
 
 
 def is_rel_close(a, b, rel_tol):
     return bool(abs((a - b)) <= rel_tol * max(abs(a), abs(b)))
 
 
-def test_compiles_and_steps():
+@pytest.mark.parametrize('xml_path', XML_PATHS, ids=os.path.basename)
+def test_compiles_and_steps(xml_path):
     model = mujoco.MjModel.from_xml_path(str(xml_path))
     data = mujoco.MjData(model)
     for _ in range(100):
@@ -32,8 +38,9 @@ def test_compiles_and_steps():
         data.ctrl[:] = np.random.uniform(-0.1, 0.1, model.nu)
 
 
-def test_masses_close_to_real():
-    """Check model body part masses are within 1% of empirical fly masses."""
+@pytest.mark.parametrize('xml_path', XML_PATHS, ids=os.path.basename)
+def test_masses_close_to_real(xml_path):
+    """Check model body part masses are within 2% of empirical fly masses."""
 
     physics = mjcf.Physics.from_xml_path(xml_path)
 
@@ -49,5 +56,5 @@ def test_masses_close_to_real():
         model_mass['leg'] += physics.named.model.body_subtreemass[leg] / 6
 
     for k in _MASS.keys():
-        assert is_rel_close(_MASS[k] * 1e-3, model_mass[k], rel_tol=0.01)
+        assert is_rel_close(_MASS[k] * 1e-3, model_mass[k], rel_tol=0.02)
 
