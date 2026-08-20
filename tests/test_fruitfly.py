@@ -1,4 +1,4 @@
-"""Test fruitfly."""
+"""pytests for fruitfly."""
 
 import os
 import numpy as np
@@ -57,4 +57,34 @@ def test_masses_close_to_real(xml_path):
 
     for k in _MASS.keys():
         assert is_rel_close(_MASS[k] * 1e-3, model_mass[k], rel_tol=0.02)
+
+
+@pytest.mark.parametrize('xml_path', XML_PATHS, ids=os.path.basename)
+def test_no_same_body_tendons(xml_path):
+    """Check no spatial tendon has all its waypoints on a single body.
+
+    Such a tendon can never change length (none of its sites can move
+    relative to each other), which produces a degenerate lengthrange and
+    crashes stricter compile pipelines that force full lengthrange
+    computation for every actuator.
+    """
+    model = mujoco.MjModel.from_xml_path(str(xml_path))
+
+    flagged = []
+    for tendon_id in range(model.ntendon):
+        adr = model.tendon_adr[tendon_id]
+        num = model.tendon_num[tendon_id]
+        wrap_types = model.wrap_type[adr:adr + num]
+        if num < 2 or not all(wt == mujoco.mjtWrap.mjWRAP_SITE for wt in wrap_types):
+            continue  # Not a plain site-to-site spatial tendon.
+        site_ids = model.wrap_objid[adr:adr + num]
+        body_ids = {model.site_bodyid[sid] for sid in site_ids}
+        if len(body_ids) == 1:
+            body_name = model.body(next(iter(body_ids))).name
+            flagged.append((tendon_id, model.tendon(tendon_id).name, body_name))
+
+    assert not flagged, (
+        f'{len(flagged)} tendon(s) have all waypoints on a single body: '
+        + ', '.join(f'"{name}" (body "{body}")' for _, name, body in flagged)
+    )
 
