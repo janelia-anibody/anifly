@@ -1,6 +1,15 @@
 # Changelog
 All notable changes to this project will be documented here.
 
+<a id="v2.3"></a>
+## v2.3
+- Add neck muscles.
+- Temporarily remove dummy neck (tendon) actuators.
+- Add abdomen (fem) and eye bristles markers.
+- Add neck sclerites rig and neck muscles markers.
+- Slightly modify the head mesh (eyes curvature and neck foramen diameter).
+- Add eye lenses from Reiser lab to the hi-res model.
+
 <a id="v2.2"></a>
 ## v2.2
 - Summary of new muscles:
