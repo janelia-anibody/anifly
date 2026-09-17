@@ -498,8 +498,8 @@
         <include file="include/head.xml"/>
         <site name="head" pos="0 0.014638 0.0032734" quat="0 0 0.10978 -0.99396"/>
         <joint name="head_abduct" axis="0 0 1" range="-0.2 0.2"/>
-        <joint name="head_twist" axis="0 1 0" range="-3 3"/>
         <joint name="head" axis="1 0 0" range="-0.5 0.3"/>
+        <joint name="head_twist" axis="0 1 0" range="-3 3"/>
         <geom name="head_collision" class="collision" type="ellipsoid" size="0.04459 0.023625 0.029834" pos="0 0.018107 0.00082132" quat="-0.99549 -0.094857 0 0"/>
         <geom name="head_body" pos="0.00014533 -0.038237 -0.1326" quat="-0.99396 -0.10978 0.00059698 6.6092e-05" mesh="head_body"/>
         <geom name="head_black" class="weightless" material="black" pos="0.00014533 -0.038237 -0.1326" quat="-0.99396 -0.10978 0.00059698 6.6092e-05" mesh="head_black"/>
@@ -510,8 +510,8 @@
         <body name="antenna_left" pos="-0.0060137 0.03793 0.010944" quat="-0.5508 0.57067 -0.56545 0.22632">
           <include file="include/antenna_left.xml"/>
           <joint name="antenna_abduct_left" class="antenna_abduct"/>
-          <joint name="antenna_twist_left" class="antenna_twist"/>
           <joint name="antenna_left" class="antenna_extend"/>
+          <joint name="antenna_twist_left" class="antenna_twist"/>
           <geom name="antenna_left_body" pos="0.12207 0.10578 0.018778" quat="0.48451 0.62786 -0.53747 0.28665" mesh="antenna_left_body"/>
           <geom name="antenna_left_black" class="weightless" material="black" pos="0.12207 0.10578 0.018778" quat="0.48451 0.62786 -0.53747 0.28665" mesh="antenna_left_black"/>
           <geom name="antenna_left_collision" class="collision" type="capsule" size="0.004331 0.008645" pos="-0.00225 0.010045 -0.0023625" quat="0.70711 -0.69413 0.13486 0"/>
@@ -519,8 +519,8 @@
         <body name="antenna_right" pos="0.006008 0.037927 0.010958" quat="0.57108 0.5502 0.22551 0.56594">
           <include file="include/antenna_right.xml"/>
           <joint name="antenna_abduct_right" class="antenna_abduct"/>
-          <joint name="antenna_twist_right" class="antenna_twist"/>
           <joint name="antenna_right" class="antenna_extend"/>
+          <joint name="antenna_twist_right" class="antenna_twist"/>
           <geom name="antenna_right_body" pos="-0.12207 -0.10578 -0.018778" quat="0.62786 -0.48451 -0.28665 -0.53747" mesh="antenna_right_body"/>
           <geom name="antenna_right_black" class="weightless" material="black" pos="-0.12207 -0.10578 -0.018778" quat="0.62786 -0.48451 -0.28665 -0.53747" mesh="antenna_right_black"/>
           <geom name="antenna_right_collision" class="collision" type="capsule" size="0.004331 0.008645" pos="0.00225 -0.010045 0.0023625" quat="-0.69413 -0.70711 8.8708e-07 0.13486"/>
@@ -649,8 +649,8 @@
       <body name="coxa_T1_left" childclass="leg" pos="0.030659 0.023241 -0.025826" quat="-0.50047 0.63567 -0.45879 0.36737">
         <include file="include/coxa_T1_left.xml"/>
         <joint name="coxa_abduct_T1_left" class="abduct_coxa_T1"/>
-        <joint name="coxa_twist_T1_left" class="twist_coxa_T1"/>
         <joint name="coxa_T1_left" class="extend_coxa_T1"/>
+        <joint name="coxa_twist_T1_left" class="twist_coxa_T1"/>
         <geom name="coxa_T1_left_body" pos="0.0075107 0.11655 -0.023391" quat="0.61366 0.7739 0.12507 -0.094111" mesh="coxa_T1_left_body"/>
         <geom name="coxa_T1_left_body_collision" class="collision" type="ellipsoid" size="0.00681 0.00722 0.02807" pos="0.0023582 0.019543 0.00022484" quat="0.70711 -0.70711 0 0"/>
         <geom name="coxa_T1_left_black" class="weightless" material="black" pos="0.0075107 0.11655 -0.023391" quat="0.61366 0.7739 0.12507 -0.094111" mesh="coxa_T1_left_black"/>
@@ -760,8 +760,8 @@
       <body name="coxa_T1_right" childclass="leg" pos="0.030659 -0.023241 -0.025826" quat="0.45879 0.36737 -0.50047 -0.63567">
         <include file="include/coxa_T1_right.xml"/>
         <joint name="coxa_abduct_T1_right" class="abduct_coxa_T1"/>
-        <joint name="coxa_twist_T1_right" class="twist_coxa_T1"/>
         <joint name="coxa_T1_right" class="extend_coxa_T1"/>
+        <joint name="coxa_twist_T1_right" class="twist_coxa_T1"/>
         <geom name="coxa_T1_right_body" pos="-0.0075111 -0.11655 0.023391" quat="-0.7739 0.61366 -0.094112 -0.12507" mesh="coxa_T1_right_body"/>
         <geom name="coxa_T1_right_body_collision" class="collision" type="ellipsoid" size="0.00681 0.00722 0.02807" pos="-0.0023584 -0.019543 -0.00022478" quat="0.70711 0.70711 8.3499e-07 0"/>
         <geom name="coxa_T1_right_black" class="weightless" material="black" pos="-0.0075111 -0.11655 0.023391" quat="-0.7739 0.61366 -0.094112 -0.12507" mesh="coxa_T1_right_black"/>
@@ -1593,14 +1593,14 @@
 
   <actuator>
     <general name="head_abduct" class="head" ctrlrange="-0.2 0.2" joint="head_abduct"/>
-    <general name="head_twist" class="head" ctrlrange="-3 3" joint="head_twist"/>
     <general name="head" class="head" ctrlrange="-0.5 0.3" joint="head"/>
+    <general name="head_twist" class="head" ctrlrange="-3 3" joint="head_twist"/>
     <general name="antenna_abduct_left" class="antenna_abduct" ctrlrange="-0.4 0.8" joint="antenna_abduct_left"/>
-    <general name="antenna_twist_left" class="antenna_twist" ctrlrange="-0.1 0.09" joint="antenna_twist_left"/>
     <general name="antenna_left" class="antenna_extend" ctrlrange="-0.2 0.5" joint="antenna_left"/>
+    <general name="antenna_twist_left" class="antenna_twist" ctrlrange="-0.1 0.09" joint="antenna_twist_left"/>
     <general name="antenna_abduct_right" class="antenna_abduct" ctrlrange="-0.4 0.8" joint="antenna_abduct_right"/>
-    <general name="antenna_twist_right" class="antenna_twist" ctrlrange="-0.1 0.09" joint="antenna_twist_right"/>
     <general name="antenna_right" class="antenna_extend" ctrlrange="-0.2 0.5" joint="antenna_right"/>
+    <general name="antenna_twist_right" class="antenna_twist" ctrlrange="-0.1 0.09" joint="antenna_twist_right"/>
     <general name="rostrum" class="head" ctrlrange="-1.2427 0.18326" joint="rostrum"/>
     <general name="haustellum_abduct" class="head" ctrlrange="-0.087266 0.087266" joint="haustellum_abduct"/>
     <general name="haustellum" class="head" ctrlrange="-1.5935 0.7" joint="haustellum"/>
@@ -1615,16 +1615,16 @@
     <general name="abdomen_abduct" class="abduct_abdomen" ctrlrange="-0.7 0.7" tendon="abduct_abdomen"/>
     <general name="abdomen" class="extend_abdomen" ctrlrange="-1.05 0.7" tendon="abdomen"/>
     <general name="coxa_abduct_T1_left" class="abduct_coxa_T1" joint="coxa_abduct_T1_left"/>
-    <general name="coxa_twist_T1_left" class="twist_coxa_T1" joint="coxa_twist_T1_left"/>
     <general name="coxa_T1_left" class="extend_coxa_T1" joint="coxa_T1_left"/>
+    <general name="coxa_twist_T1_left" class="twist_coxa_T1" joint="coxa_twist_T1_left"/>
     <general name="trochanter_T1_left" class="extend_trochanter_T1" joint="trochanter_T1_left"/>
     <general name="femur_T1_left" class="extend_femur_T1" joint="femur_T1_left"/>
     <general name="tibia_T1_left" class="extend_tibia" joint="tibia_T1_left"/>
     <general name="tarsus1_T1_left" class="extend_tarsus1_T1" joint="tarsus1_T1_left"/>
     <general name="tarsus2_T1_left" class="extend_tarsal_segment" ctrlrange="-0.4785 0.8285" tendon="tarsus2_T1_left"/>
     <general name="coxa_abduct_T1_right" class="abduct_coxa_T1" joint="coxa_abduct_T1_right"/>
-    <general name="coxa_twist_T1_right" class="twist_coxa_T1" joint="coxa_twist_T1_right"/>
     <general name="coxa_T1_right" class="extend_coxa_T1" joint="coxa_T1_right"/>
+    <general name="coxa_twist_T1_right" class="twist_coxa_T1" joint="coxa_twist_T1_right"/>
     <general name="trochanter_T1_right" class="extend_trochanter_T1" joint="trochanter_T1_right"/>
     <general name="femur_T1_right" class="extend_femur_T1" joint="femur_T1_right"/>
     <general name="tibia_T1_right" class="extend_tibia" joint="tibia_T1_right"/>
