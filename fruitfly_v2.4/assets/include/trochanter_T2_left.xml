@@ -1,0 +1,62 @@
+<mujoco>
+  <site name="cs_T2_TrG^trochanter_T2_left%.001" class="camp_sens" size="0.00033001 0.00026614 0.00026614" pos="-0.0070297 0.0050387 0.0019232" quat="0.36219 0.53966 0.55954 -0.5143"/>
+  <site name="cs_T2_TrG^trochanter_T2_left%.005" class="camp_sens" size="0.0003364 0.00026292 0.00026292" pos="-0.0072544 0.0054978 0.0023215" quat="0.56318 -0.33098 0.54245 0.52823"/>
+  <site name="cs_T2_TrG^trochanter_T2_left%.006" class="camp_sens" size="0.00034981 0.00026627 0.00026627" pos="-0.0074536 0.0059466 0.0027154" quat="0.3729 0.52828 0.56996 -0.50697"/>
+  <site name="cs_T2_TrFP^trochanter_T2_left%.002" class="camp_sens" size="0.00020573 0.00013714 0.0001325" pos="-0.0034807 0.004444 0.0053603" quat="0.91314 0.35471 0.20005 -0.018299"/>
+  <site name="cs_T2_TrFP^trochanter_T2_left%.003" class="camp_sens" size="0.00025992 0.00019464 0.00018824" pos="-0.0032979 0.00481 0.0055295" quat="-0.23152 -0.07319 0.90654 0.3453"/>
+  <site name="cs_T2_TrFP^trochanter_T2_left%.004" class="camp_sens" size="0.0002884 0.00021594 0.00020887" pos="-0.0031755 0.0052557 0.0057258" quat="0.22414 0.11613 -0.90501 -0.34239"/>
+  <site name="cs_T2_TrFP^trochanter_T2_left%.011" class="camp_sens" size="0.0002884 0.00021597 0.00020887" pos="-0.0029516 0.0057731 0.0058717" quat="0.91314 0.30197 0.2725 0.027273"/>
+  <site name="cs_T2_TrFP^trochanter_T2_left%.013" class="camp_sens" size="0.00020236 0.00013109 0.00013109" pos="-0.0027021 0.0054944 0.0055571" quat="0.28943 0.92145 0.23426 -0.11086"/>
+  <site name="cs_T2_TrFP^trochanter_T2_left%.014" class="camp_sens" size="0.00023238 0.00013834 0.00013834" pos="-0.0025014 0.0058435 0.0055927" quat="0.056678 0.27247 -0.80602 0.52238"/>
+  <site name="cs_T2_TrFP^trochanter_T2_left%.015" class="camp_sens" size="0.00025494 0.00016734 0.00016734" pos="-0.0027651 0.0063489 0.0060875" quat="0.28551 0.88517 0.36729 0.0073922"/>
+  <site name="cs_T2_TrFA^trochanter_T2_left%.001" class="camp_sens" size="0.00029213 0.00016238 0.00016238" pos="-0.0025236 0.0069595 0.0061124" quat="-0.257 0.45379 0.80978 0.26883"/>
+  <site name="cs_T2_TrFA^trochanter_T2_left%.002" class="camp_sens" size="0.00027769 0.00017662 0.00017662" pos="-0.0024481 0.0074179 0.0061627" quat="-0.26155 0.50745 0.79747 0.19526"/>
+  <site name="cs_T2_TrFA^trochanter_T2_left%.003" class="camp_sens" size="0.00031502 0.00016865 0.00016797" pos="-0.0021582 0.0072828 0.005836" quat="0.08208 0.60938 0.69562 0.37152"/>
+  <site name="cs_T2_TrFA^trochanter_T2_left%.004" class="camp_sens" size="0.00024614 0.00014713 0.00014713" pos="-0.0019425 0.0071483 0.0055245" quat="0.63136 0.27943 0.15631 0.70631"/>
+  <site name="cs_T2_TrFA^trochanter_T2_left%.005" class="camp_sens" size="0.00025086 0.00014337 0.00014337" pos="-0.001738 0.0071313 0.005234" quat="-0.066051 0.69647 -0.71453 -0.0045796"/>
+  <site name="cs_T2_TrFP^trochanter_T2_left%.016" class="camp_sens" size="0.00025494 0.00016694 0.00016694" pos="-0.0025284 0.0061858 0.0057966" quat="0.23396 0.88867 0.39221 -0.041289"/>
+  <site name="mu_T2_29,mu_T2_32,mu_T2_32a,mu_T2_32b,mu_T2_32c^ins^trochanter_T2_left" class="muscle" pos="0.00087761 0.0029131 0.0011493"/>
+  <site name="mu_T2_34,mu_T2_34A^ins^trochanter_T2_left" class="muscle" pos="0.0026293 0.00030359 -0.0060149"/>
+  <site name="mu_T2_34^p1^trochanter_T2_left" class="muscle" pos="0.0047674 -0.002572 -0.0012779"/>
+  <site name="mu_T2_34A^p0^trochanter_T2_left" class="muscle" pos="0.0047674 -0.002572 -0.0012779"/>
+  <site name="mu_T2_c_t_r2A^ins^trochanter_T2_left" class="muscle" pos="0.00014981 0.0040284 0.0012179"/>
+  <site name="mu_T2_c_t_r_A,mu_T2_c_t_r_B,mu_T2_c_t_r_C^ins^trochanter_T2_left" class="muscle" pos="-0.001143 0.0020749 0.002048"/>
+  <site name="mu_T2_femur_flexor^org^trochanter_T2_left" class="muscle" pos="-0.0025891 -8.711e-06 -0.0021907"/>
+  <site name="br_T2_trochanter_left_1324^trochanter_T2_left" class="bristle" pos="-0.0021535 -0.00060162 -0.0045847"/>
+  <site name="br_T2_trochanter_left_1326^trochanter_T2_left" class="bristle" pos="-0.0014398 0.0002149 -0.0057611"/>
+  <site name="br_T2_trochanter_left_1328^trochanter_T2_left" class="bristle" pos="-0.0020715 0.0014531 -0.0057309"/>
+  <site name="br_T2_trochanter_left_1330^trochanter_T2_left" class="bristle" pos="-0.0033089 0.0030232 -0.0053845"/>
+  <site name="br_T2_trochanter_left_1332^trochanter_T2_left" class="bristle" pos="-0.0064714 0.0037559 -0.00054524"/>
+  <site name="br_T2_trochanter_left_1334^trochanter_T2_left" class="bristle" pos="-0.0061706 0.0031163 -9.1065e-06"/>
+  <site name="br_T2_trochanter_left_1336^trochanter_T2_left" class="bristle" pos="-0.0061514 0.0032646 0.0010053"/>
+  <site name="br_T2_trochanter_left_1338^trochanter_T2_left" class="bristle" pos="-0.0065569 0.0084508 -0.0029551"/>
+  <site name="br_T2_trochanter_left_1340^trochanter_T2_left" class="bristle" pos="-0.0051771 0.0064944 -0.0042325"/>
+  <site name="br_T2_trochanter_left_1342^trochanter_T2_left" class="bristle" pos="-1.814e-05 0.005823 -0.0045771"/>
+  <site name="br_T2_trochanter_left_1344^trochanter_T2_left" class="bristle" pos="-0.0023146 0.0092328 -0.0030897"/>
+  <site name="br_T2_trochanter_left_1346^trochanter_T2_left" class="bristle" pos="-0.00067696 0.009991 0.002018"/>
+  <site name="br_T2_trochanter_left_1348^trochanter_T2_left" class="bristle" pos="-0.0007277 0.010525 0.00039707"/>
+  <site name="br_T2_trochanter_left_1350^trochanter_T2_left" class="bristle" pos="-0.00164 0.0081168 0.0050746"/>
+  <site name="br_T2_trochanter_left_1352^trochanter_T2_left" class="bristle" pos="-0.0019284 0.010942 -0.0016266"/>
+  <site name="mu_T2_trx_a,mu_T2_trx_b,mu_T2_trx_c,mu_T2_trx_d^p1^trochanter_T2_left" class="muscle" pos="0.0047562 -0.0026091 -0.0012552"/>
+  <site name="mu_T2_trx_a,mu_T2_trx_b,mu_T2_trx_c,mu_T2_trx_d^ins^trochanter_T2_left" class="muscle" pos="0.0026389 0.00025481 -0.0060084"/>
+  <site name="mu_T2_34Aa,mu_T2_34Ab,mu_T2_34Ac^p1^T2_trochanter_left" class="muscle" pos="0.0047562 -0.0026091 -0.0012552"/>
+  <site name="mu_T2_34Aa,mu_T2_34Ab,mu_T2_34Ac^ins^T2_trochanter_left" class="muscle" pos="0.0026389 0.00025481 -0.0060084"/>
+  <site name="hp_T2_TrHP5a_trochanter_left^trochanter_T2_left" class="hairplate" size="0.00012199 0.00035004" pos="-0.0017967 -0.0017432 -0.00077913" quat="0.1333 -0.43032 -0.63362 -0.62895"/>
+  <site name="hp_T2_TrHP5b_trochanter_left^trochanter_T2_left" class="hairplate" size="0.00012443 0.00034744" pos="-0.0019314 -0.0017937 -0.001054" quat="0.50225 -0.83244 0.056629 -0.22713"/>
+  <site name="hp_T2_TrHP5c_trochanter_left^trochanter_T2_left" class="hairplate" size="0.00012519 0.00040487" pos="-0.0021016 -0.0018817 -0.0014475" quat="0.55009 -0.77195 0.31273 -0.060831"/>
+  <site name="hp_T2_TrHP5d_trochanter_left^trochanter_T2_left" class="hairplate" size="0.00013118 0.00039933" pos="-0.0023171 -0.0018511 -0.0018461" quat="0.51761 0.6052 0.14732 -0.58661"/>
+  <site name="hp_T2_TrHP5e_trochanter_left^trochanter_T2_left" class="hairplate" size="0.00013147 0.00039972" pos="-0.0025085 -0.0017479 -0.0022117" quat="0.08389 -0.42691 -0.63673 -0.63662"/>
+  <site name="hp_T2_TrHP6a_trochanter_left^trochanter_T2_left" class="hairplate" size="0.0001272 0.00040187" pos="0.0049666 -0.00025091 -0.0016507" quat="-0.048641 -0.77478 -0.027259 0.62977"/>
+  <site name="hp_T2_TrHP6b_trochanter_left^trochanter_T2_left" class="hairplate" size="0.00012334 0.00037487" pos="0.005027 -0.00039174 -0.0018969" quat="-0.096193 -0.77066 -0.023717 0.6295"/>
+  <site name="hp_T2_TrHP6c_trochanter_left^trochanter_T2_left" class="hairplate" size="0.00011413 0.00038369" pos="0.0051677 -0.00024595 -0.0023166" quat="-0.14889 -0.78551 -0.067016 0.59691"/>
+  <site name="hp_T2_TrHP6d_trochanter_left^trochanter_T2_left" class="hairplate" size="0.00012364 0.00037403" pos="0.0052666 -0.00039502 -0.0027045" quat="0.53662 -0.28402 -0.72358 0.32833"/>
+  <site name="hp_T2_TrHP6e_trochanter_left^trochanter_T2_left" class="hairplate" size="0.00011968 0.00037874" pos="0.004899 -0.00079171 -0.0018772" quat="-0.54346 -0.41623 0.68576 0.24726"/>
+  <site name="hp_T2_TrHP6f_trochanter_left^trochanter_T2_left" class="hairplate" size="0.00012347 0.00037318" pos="0.0050714 -0.00082431 -0.0024223" quat="0.55787 -0.28835 -0.68447 0.37031"/>
+  <site name="hp_T2_TrHP7a_trochanter_left^trochanter_T2_left" class="hairplate" size="0.00012715 0.00046925" pos="0.0043412 0.002462 -0.00203" quat="-0.28831 -0.37252 -0.66283 0.58203"/>
+  <site name="hp_T2_TrHP7b_trochanter_left^trochanter_T2_left" class="hairplate" size="0.00012886 0.00043394" pos="0.0042784 0.0025459 -0.0015205" quat="0.51525 0.58164 -0.49291 0.39148"/>
+  <site name="hp_T2_TrHP7c_trochanter_left^trochanter_T2_left" class="hairplate" size="0.00012799 0.00043338" pos="0.0046322 0.0025537 -0.0013929" quat="-0.3303 -0.34636 -0.60398 0.6373"/>
+  <site name="hp_T2_TrHP7d_trochanter_left^trochanter_T2_left" class="hairplate" size="0.00012271 0.00043949" pos="0.0050631 0.002444 -0.0012956" quat="0.54241 0.47694 -0.51816 0.45807"/>
+  <site name="hp_T2_TrHP7e_trochanter_left^trochanter_T2_left" class="hairplate" size="0.00012508 0.00043672" pos="0.0048409 0.0023916 -0.0017564" quat="0.62807 0.58856 -0.37961 0.33915"/>
+  <site name="hp_T2_TrHP7f_trochanter_left^trochanter_T2_left" class="hairplate" size="0.0001261 0.00043555" pos="0.0048536 0.002188 -0.0021914" quat="-0.13375 -0.19124 -0.71554 0.65844"/>
+  <site name="hp_T2_TrHP7g_trochanter_left^trochanter_T2_left" class="hairplate" size="0.00012671 0.0004365" pos="0.0054035 0.0022518 -0.0010886" quat="-0.17721 -0.25404 -0.66586 0.67874"/>
+</mujoco>
