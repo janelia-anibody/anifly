@@ -105,7 +105,7 @@
           </default>
           <default class="extend_coxa_T1">
             <joint axis="1 0 0" range="-1 0.9" springref="-0.43"/>
-            <general ctrlrange="-0.2 1.7"/>
+            <general ctrlrange="-1 0.9"/>
           </default>
           <default class="twist_coxa_T2">
             <joint axis="0 1 0" range="-0.75 0.8" springref="-0.74159"/>
@@ -117,7 +117,7 @@
           </default>
           <default class="extend_coxa_T2">
             <joint axis="1 0 0" range="-0.2 1.45" springref="1.31"/>
-            <general ctrlrange="-0.2 0.9"/>
+            <general ctrlrange="-0.2 1.45"/>
           </default>
           <default class="twist_coxa_T3">
             <joint axis="0 1 0" range="-0.15 0.8" springref="0.00841"/>

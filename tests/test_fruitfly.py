@@ -88,3 +88,40 @@ def test_no_same_body_tendons(xml_path):
         + ', '.join(f'"{name}" (body "{body}")' for _, name, body in flagged)
     )
 
+
+def test_joint_range_matches_ctrlrange():
+    """Check position actuators' ctrlrange matches their joint's range.
+
+    Only position actuators (biastype=affine, ctrl is a target angle) are
+    checked. Torque actuators (biastype=none, e.g. wings) use ctrl in force
+    units, not angle, so their ctrlrange isn't comparable to jnt_range.
+    Tendon- and body-driven (adhesion) actuators are skipped too.
+    """
+    xml_path = os.path.join(root_dir, 'fruitfly/assets/fruitfly.xml')
+    model = mujoco.MjModel.from_xml_path(str(xml_path))
+
+    mismatches = []
+    for i in range(model.nu):
+        if model.actuator_trntype[i] != mujoco.mjtTrn.mjTRN_JOINT:
+            continue
+        if model.actuator_biastype[i] != mujoco.mjtBias.mjBIAS_AFFINE:
+            continue
+        if not model.actuator_ctrllimited[i]:
+            continue
+        joint_id = model.actuator_trnid[i][0]
+        if not model.jnt_limited[joint_id]:
+            continue
+        ctrlrange = model.actuator_ctrlrange[i]
+        jnt_range = model.jnt_range[joint_id]
+        if not np.allclose(ctrlrange, jnt_range):
+            mismatches.append((model.actuator(i).name, model.joint(joint_id).name,
+                                tuple(ctrlrange), tuple(jnt_range)))
+
+    assert not mismatches, (
+        f'{len(mismatches)} actuator(s) with ctrlrange != joint range: '
+        + ', '.join(
+            f'"{a}" (joint "{j}"): ctrlrange={c} vs range={r}'
+            for a, j, c, r in mismatches
+        )
+    )
+
