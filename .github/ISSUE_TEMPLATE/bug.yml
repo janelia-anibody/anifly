@@ -1,0 +1,36 @@
+name: Bug
+description: Model fails to compile, unstable simulation, wrong geometry, etc.
+labels: ["type:bug"]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Model version
+      description: Folder or release, and commit SHA
+      placeholder: "fruitfly_v2.4, abc1234"
+    validations: {required: true}
+  - type: input
+    id: mujoco
+    attributes: {label: "MuJoCo version and OS", placeholder: "mujoco 3.3.0, macOS 15"}
+    validations: {required: true}
+  - type: dropdown
+    id: region
+    attributes:
+      label: Region
+      description: Triage applies the matching region:* label.
+      multiple: true
+      options: [Leg T1, Leg T2, Leg T3, Thorax, Wing, Haltere, Abdomen, Head / neck, Eye / antenna, Whole body]
+  - type: textarea
+    id: what
+    attributes: {label: "What happened?", description: "Include error message or screenshot."}
+    validations: {required: true}
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce
+      value: |
+        1. 
+        2. 
+  - type: textarea
+    id: expected
+    attributes: {label: "Expected behavior"}
