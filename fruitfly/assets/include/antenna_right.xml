@@ -1,23 +1,29 @@
 <mujoco>
-  <site name="mu_antenna_muscle_4b^ins^antenna_right" class="muscle" pos="0.00018709 0.0026178 0.00084559"/>
-  <site name="mu_antenna_muscle_4a^ins^antenna_right" class="muscle" pos="0.00012609 0.0025562 0.00077751"/>
-  <site name="mu_antenna_muscle_3c^ins^antenna_right" class="muscle" pos="-0.00025172 -0.00044299 0.0032177"/>
-  <site name="mu_antenna_muscle_3b^ins^antenna_right" class="muscle" pos="-0.00022369 -0.00077278 0.0029632"/>
-  <site name="mu_antenna_muscle_3a^ins^antenna_right" class="muscle" pos="-0.00026062 -0.0011613 0.002637"/>
-  <site name="mu_antenna_muscle_2^ins^antenna_right" class="muscle" pos="-2.6303e-05 -0.0022058 0.00066356"/>
-  <site name="mu_antenna_muscle_1^ins^antenna_right" class="muscle" pos="0.00018603 0.0025917 0.00061416"/>
-  <site name="br_antenna_5410^antenna_right" class="bristle" pos="0.0050684 -0.0013457 0.0080117"/>
-  <site name="br_antenna_5412^antenna_right" class="bristle" pos="0.0066685 -0.0074385 -0.001018"/>
-  <site name="br_antenna_5414^antenna_right" class="bristle" pos="0.0088032 -0.0056527 0.0065974"/>
-  <site name="br_antenna_5416^antenna_right" class="bristle" pos="0.0089916 -0.0080413 0.0030982"/>
-  <site name="br_antenna_5418^antenna_right" class="bristle" pos="0.0089488 -0.0028271 0.0047452"/>
-  <site name="br_antenna_5420^antenna_right" class="bristle" pos="0.0080157 -0.0029423 0.00097405"/>
-  <site name="br_antenna_5422^antenna_right" class="bristle" pos="0.0068624 0.00090427 0.0040948"/>
-  <site name="br_antenna_5424^antenna_right" class="bristle" pos="0.0092123 -0.0037951 0.0029469"/>
-  <site name="br_antenna_5426^antenna_right" class="bristle" pos="0.006715 0.00026944 0.0018238"/>
-  <site name="br_antenna_5428^antenna_right" class="bristle" pos="0.0064367 -0.0046405 -0.00088711"/>
-  <site name="br_antenna_5430^antenna_right" class="bristle" pos="0.0042532 -0.0059363 -0.001958"/>
-  <site name="br_antenna_5432^antenna_right" class="bristle" pos="0.0025241 -0.0073546 -0.0022846"/>
-  <site name="br_antenna_5434^antenna_right" class="bristle" pos="0.008249 -0.00058222 0.003884"/>
-  <site name="br_antenna_5436^antenna_right" class="bristle" pos="0.0051873 0.0013001 0.0061972"/>
+  <site name="chs_funiculus^antenna_right" class="olfactory" pos="0.0029803 -0.013019 0.003291" size="0.001"/>
+  <site name="chs_sacculus^antenna_right" class="hygrosensory" pos="-0.00015978 -0.0091492 0.0035507" size="0.001"/>
+  <site name="chs_arista_base^antenna_right" class="thermosensory" pos="0.0063801 -0.013719 0.010401" size="0.001"/>
+  <site name="jo_pedicel^antenna_right" class="johnston" pos="0.0039002 -0.0039891 0.0041506" size="0.001"/>
+  <site name="jo_arista^antenna_right" class="johnston" pos="0.0063801 -0.013719 0.010401" size="0.001"/>
+  <site name="jo_segment3^antenna_right" class="johnston" pos="0.0049101 -0.0049491 0.0057107" size="0.001"/>
+  <site name="mu_ant_4b^ins^antenna_right" class="muscle" pos="0.00018708 0.0026178 0.00084559"/>
+  <site name="mu_ant_4a^ins^antenna_right" class="muscle" pos="0.00012609 0.0025562 0.00077751"/>
+  <site name="mu_ant_3c^ins^antenna_right" class="muscle" pos="-0.00025174 -0.00044301 0.0032177"/>
+  <site name="mu_ant_3b^ins^antenna_right" class="muscle" pos="-0.00022371 -0.00077281 0.0029632"/>
+  <site name="mu_ant_3a^ins^antenna_right" class="muscle" pos="-0.00026065 -0.0011613 0.002637"/>
+  <site name="mu_ant_2^ins^antenna_right" class="muscle" pos="-2.633e-05 -0.0022058 0.00066357"/>
+  <site name="mu_ant_1^ins^antenna_right" class="muscle" pos="0.00018602 0.0025917 0.00061416"/>
+  <site name="br_antenna_5400^antenna_right" class="bristle" pos="0.0050684 -0.0013457 0.0080117"/>
+  <site name="br_antenna_5402^antenna_right" class="bristle" pos="0.0066685 -0.0074385 -0.001018"/>
+  <site name="br_antenna_5404^antenna_right" class="bristle" pos="0.0088032 -0.0056527 0.0065974"/>
+  <site name="br_antenna_5406^antenna_right" class="bristle" pos="0.0089916 -0.0080413 0.0030982"/>
+  <site name="br_antenna_5408^antenna_right" class="bristle" pos="0.0089488 -0.0028271 0.0047452"/>
+  <site name="br_antenna_5410^antenna_right" class="bristle" pos="0.0080157 -0.0029423 0.00097405"/>
+  <site name="br_antenna_5412^antenna_right" class="bristle" pos="0.0068624 0.00090424 0.0040948"/>
+  <site name="br_antenna_5414^antenna_right" class="bristle" pos="0.0092122 -0.0037951 0.0029469"/>
+  <site name="br_antenna_5416^antenna_right" class="bristle" pos="0.006715 0.0002694 0.0018237"/>
+  <site name="br_antenna_5418^antenna_right" class="bristle" pos="0.0064366 -0.0046405 -0.0008871"/>
+  <site name="br_antenna_5420^antenna_right" class="bristle" pos="0.0042532 -0.0059364 -0.001958"/>
+  <site name="br_antenna_5422^antenna_right" class="bristle" pos="0.0025241 -0.0073546 -0.0022846"/>
+  <site name="br_antenna_5424^antenna_right" class="bristle" pos="0.008249 -0.00058226 0.003884"/>
+  <site name="br_antenna_5426^antenna_right" class="bristle" pos="0.0051873 0.0013 0.0061972"/>
 </mujoco>

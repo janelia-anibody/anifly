@@ -9,10 +9,13 @@ First-pass simplification towards the v1 model:
      its matching <contact><pair> entry.
   3. Removes every hairplate-patch highlight geom (material CHP3, CHP4,
      CHP8, TrHP5, TrHP6, TrHP7, or TbHP).
-  4. Removes the cervical sclerite geoms (decorative, not in v1).
-  5. Removes any <mesh> or <material> asset left unreferenced as a result
+  4. Removes every hairplate collider geom (name starting with "hpcol_"),
+     the geom2 target of the pairs removed in step 2.
+  5. Removes the neck mechanism geoms (class "neck": cervical sclerite,
+     BRIDGE, lateral/medial struts; decorative, not in v1).
+  6. Removes any <mesh> or <material> asset left unreferenced as a result
      of the above.
-  6. Removes any <default> class left unused (directly or via descendants)
+  7. Removes any <default> class left unused (directly or via descendants)
      as a result of the above.
 The skeletal structure -- bodies, joints, remaining geoms, actuators,
 tendons, sensors -- lives directly in the input file and is left untouched.
@@ -20,7 +23,7 @@ tendons, sensors -- lives directly in the input file and is left untouched.
 Usage:
     python simplify_fruitfly.py <input_xml_path> [--overwrite]
 
-The result is saved as fruitfly_simple.xml next to the input file.
+The result is saved as fruitfly-simple.xml next to the input file.
 """
 
 import os
@@ -33,7 +36,7 @@ from lxml import etree
 
 FLAGS = flags.FLAGS
 flags.DEFINE_bool('overwrite', False,
-                   'Overwrite an existing output file, if present.')
+                  'Overwrite an existing output file, if present.')
 
 
 def main(argv: Sequence[str]):
@@ -43,7 +46,7 @@ def main(argv: Sequence[str]):
         raise app.UsageError('Too many command-line arguments.')
 
     input_path = argv[1]
-    output_path = os.path.join(os.path.dirname(input_path), 'fruitfly_simple.xml')
+    output_path = os.path.join(os.path.dirname(input_path), 'fruitfly-simple.xml')
 
     assert not os.path.exists(output_path) or FLAGS.overwrite, (
         f'{output_path} already exists. Pass --overwrite to force overwrite.')
@@ -78,10 +81,15 @@ def main(argv: Sequence[str]):
     for geom in patch_geoms:
         geom.getparent().remove(geom)
 
-    print('Remove cervical sclerite geoms.')
-    cs_geoms = [g for g in root.findall('.//geom')
-                if 'cervical_sclerite' in (g.get('name') or '')]
-    for geom in cs_geoms:
+    print('Remove hairplate collider ("hpcol_") geoms.')
+    hpcol_geoms = [g for g in root.findall('.//geom')
+                   if (g.get('name') or '').startswith('hpcol_')]
+    for geom in hpcol_geoms:
+        geom.getparent().remove(geom)
+
+    print('Remove neck mechanism geoms.')
+    neck_geoms = [g for g in root.findall('.//geom') if g.get('class') == 'neck']
+    for geom in neck_geoms:
         geom.getparent().remove(geom)
 
     print('Remove now-unreferenced <mesh> asset entries.')

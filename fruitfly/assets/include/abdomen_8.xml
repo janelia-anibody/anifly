@@ -1,0 +1,22 @@
+<mujoco>
+  <site name="br_abdomen_8_3826^abdomen_8" class="bristle" pos="-0.0019011 0.0073687 0.020437"/>
+  <site name="br_abdomen_8_3827^abdomen_8" class="bristle" pos="0.0019011 0.0073687 0.020437"/>
+  <site name="br_abdomen_8_3828^abdomen_8" class="bristle" pos="-0.0037939 0.0082245 0.014116"/>
+  <site name="br_abdomen_8_3829^abdomen_8" class="bristle" pos="0.0037939 0.0082245 0.014116"/>
+  <site name="br_abdomen_8_3830^abdomen_8" class="bristle" pos="-0.0021791 0.010221 0.015737"/>
+  <site name="br_abdomen_8_3831^abdomen_8" class="bristle" pos="0.0021791 0.010221 0.015737"/>
+  <site name="br_abdomen_8_3832^abdomen_8" class="bristle" pos="-0.0045662 0.0070974 0.016279"/>
+  <site name="br_abdomen_8_3833^abdomen_8" class="bristle" pos="0.0045662 0.0070974 0.016279"/>
+  <site name="br_abdomen_8_3834^abdomen_8" class="bristle" pos="-0.0009318 0.013115 0.0070213"/>
+  <site name="br_abdomen_8_3835^abdomen_8" class="bristle" pos="0.0009318 0.013115 0.0070213"/>
+  <site name="br_abdomen_8_3836^abdomen_8" class="bristle" pos="-0.0014061 0.015137 0.0061493"/>
+  <site name="br_abdomen_8_3837^abdomen_8" class="bristle" pos="0.0014061 0.015137 0.0061493"/>
+  <site name="br_abdomen_8_3838^abdomen_8" class="bristle" pos="-0.0018712 0.016834 0.0049435"/>
+  <site name="br_abdomen_8_3839^abdomen_8" class="bristle" pos="0.0018712 0.016834 0.0049435"/>
+  <site name="br_abdomen_8_3840^abdomen_8" class="bristle" pos="-0.0023146 0.017775 0.0029309"/>
+  <site name="br_abdomen_8_3841^abdomen_8" class="bristle" pos="0.0023146 0.017775 0.0029309"/>
+  <site name="br_abdomen_8_3842^abdomen_8" class="bristle" pos="-0.0026408 0.016824 -0.0013824"/>
+  <site name="br_abdomen_8_3843^abdomen_8" class="bristle" pos="0.0026408 0.016824 -0.0013824"/>
+  <site name="br_abdomen_8_3844^abdomen_8" class="bristle" pos="-0.0024401 0.017582 0.00063835"/>
+  <site name="br_abdomen_8_3845^abdomen_8" class="bristle" pos="0.0024401 0.017582 0.00063835"/>
+</mujoco>

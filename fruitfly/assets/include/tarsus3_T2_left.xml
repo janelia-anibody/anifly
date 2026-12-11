@@ -1,27 +1,27 @@
 <mujoco>
-  <site name="cs_T2_Ta3G^tarsus_T2_3_left%.003" class="camp_sens" size="0.00023141 0.00019042 0.00019042" pos="0.00087811 0.012321 0.00011634" quat="0.34016 0.22628 0.45698 0.7901"/>
-  <site name="cs_T2_Ta3G^tarsus_T2_3_left%.004" class="camp_sens" size="0.00022838 0.00017834 0.00017834" pos="-0.00095782 0.012099 0.00012764" quat="0.17017 0.85199 0.48223 0.11227"/>
-  <site name="mu_T2_tarsal_flexor,mu_T2_LTF_tibia^p4^tarsus_T2_3_left" class="muscle" pos="4.7404e-05 0.011232 -0.00087702"/>
-  <site name="br_T2_tarsus_T2_3_left_2118^tarsus_T2_3_left" class="bristle" pos="-0.0010849 0.0078863 0.00079632"/>
-  <site name="br_T2_tarsus_T2_3_left_2120^tarsus_T2_3_left" class="bristle" pos="-0.0016779 0.0094963 -0.00095599"/>
-  <site name="br_T2_tarsus_T2_3_left_2122^tarsus_T2_3_left" class="bristle" pos="-0.0016064 0.0050879 -0.00074829"/>
-  <site name="br_T2_tarsus_T2_3_left_2124^tarsus_T2_3_left" class="bristle" pos="0.0015417 0.0095785 -0.00091361"/>
-  <site name="br_T2_tarsus_T2_3_left_2126^tarsus_T2_3_left" class="bristle" pos="0.00083499 0.0058075 -0.0018506"/>
-  <site name="br_T2_tarsus_T2_3_left_2128^tarsus_T2_3_left" class="bristle" pos="0.00089714 0.0096662 -0.001919"/>
-  <site name="br_T2_tarsus_T2_3_left_2130^tarsus_T2_3_left" class="bristle" pos="0.00082867 0.0078078 -0.001928"/>
-  <site name="br_T2_tarsus_T2_3_left_2132^tarsus_T2_3_left" class="bristle" pos="-0.0011743 0.0095162 -0.0019145"/>
-  <site name="br_T2_tarsus_T2_3_left_2134^tarsus_T2_3_left" class="bristle" pos="-0.0013166 0.0098282 0.00028514"/>
-  <site name="br_T2_tarsus_T2_3_left_2136^tarsus_T2_3_left" class="bristle" pos="-0.0014872 0.0067791 7.4135e-05"/>
-  <site name="br_T2_tarsus_T2_3_left_2138^tarsus_T2_3_left" class="bristle" pos="-0.0011848 0.0071595 -0.0018982"/>
-  <site name="br_T2_tarsus_T2_3_left_2140^tarsus_T2_3_left" class="bristle" pos="-0.0011265 0.005119 -0.0018429"/>
-  <site name="br_T2_tarsus_T2_3_left_2142^tarsus_T2_3_left" class="bristle" pos="0.0013028 0.0043317 -0.00057841"/>
-  <site name="br_T2_tarsus_T2_3_left_2144^tarsus_T2_3_left" class="bristle" pos="-0.0011074 0.011588 -0.0019407"/>
-  <site name="br_T2_tarsus_T2_3_left_2146^tarsus_T2_3_left" class="bristle" pos="0.0010309 0.012026 -0.0019314"/>
-  <site name="br_T2_tarsus_T2_3_left_2148^tarsus_T2_3_left" class="bristle" pos="-0.0012722 0.0036068 0.00032747"/>
-  <site name="br_T2_tarsus_T2_3_left_2150^tarsus_T2_3_left" class="bristle" pos="0.00031738 0.0097408 0.00099354"/>
-  <site name="br_T2_tarsus_T2_3_left_2152^tarsus_T2_3_left" class="bristle" pos="0.0012729 0.0094562 0.0001962"/>
-  <site name="br_T2_tarsus_T2_3_left_2154^tarsus_T2_3_left" class="bristle" pos="0.00092225 0.0041853 0.00039517"/>
-  <site name="br_T2_tarsus_T2_3_left_2156^tarsus_T2_3_left" class="bristle" pos="0.00021592 0.0043986 0.00098622"/>
-  <site name="br_T2_tarsus_T2_3_left_2158^tarsus_T2_3_left" class="bristle" pos="-0.0011892 0.0031869 -0.0016625"/>
-  <site name="br_T2_tarsus_T2_3_left_2160^tarsus_T2_3_left" class="bristle" pos="0.00082807 0.0035736 -0.0017375"/>
+  <site name="cs_T2_Ta3G^tarsus_T2_3_left%.003" class="camp_sens" pos="0.00087812 0.012321 0.00011636" quat="0.34016 0.22628 0.45698 0.7901" size="0.00023141 0.00019042 0.00019042"/>
+  <site name="cs_T2_Ta3G^tarsus_T2_3_left%.004" class="camp_sens" pos="-0.0009578 0.012099 0.00012764" quat="0.17017 0.85199 0.48223 0.11227" size="0.00022838 0.00017834 0.00017834"/>
+  <site name="mu_T2_ltm_A,mu_T2_ltm_B^p4^tarsus_T2_3_left" class="muscle" pos="4.7413e-05 0.011232 -0.00087704"/>
+  <site name="br_T2_tarsus_T2_3_left_2108^tarsus_T2_3_left" class="bristle" pos="-0.0010849 0.0078864 0.0007963"/>
+  <site name="br_T2_tarsus_T2_3_left_2110^tarsus_T2_3_left" class="bristle" pos="-0.0016779 0.0094965 -0.000956"/>
+  <site name="br_T2_tarsus_T2_3_left_2112^tarsus_T2_3_left" class="bristle" pos="-0.0016064 0.005088 -0.00074831"/>
+  <site name="br_T2_tarsus_T2_3_left_2114^tarsus_T2_3_left" class="bristle" pos="0.0015417 0.0095786 -0.00091363"/>
+  <site name="br_T2_tarsus_T2_3_left_2116^tarsus_T2_3_left" class="bristle" pos="0.000835 0.0058076 -0.0018506"/>
+  <site name="br_T2_tarsus_T2_3_left_2118^tarsus_T2_3_left" class="bristle" pos="0.00089715 0.0096664 -0.001919"/>
+  <site name="br_T2_tarsus_T2_3_left_2120^tarsus_T2_3_left" class="bristle" pos="0.00082868 0.007808 -0.0019281"/>
+  <site name="br_T2_tarsus_T2_3_left_2122^tarsus_T2_3_left" class="bristle" pos="-0.0011743 0.0095163 -0.0019145"/>
+  <site name="br_T2_tarsus_T2_3_left_2124^tarsus_T2_3_left" class="bristle" pos="-0.0013166 0.0098283 0.00028513"/>
+  <site name="br_T2_tarsus_T2_3_left_2126^tarsus_T2_3_left" class="bristle" pos="-0.0014872 0.0067792 7.4118e-05"/>
+  <site name="br_T2_tarsus_T2_3_left_2128^tarsus_T2_3_left" class="bristle" pos="-0.0011848 0.0071596 -0.0018982"/>
+  <site name="br_T2_tarsus_T2_3_left_2130^tarsus_T2_3_left" class="bristle" pos="-0.0011265 0.0051192 -0.0018429"/>
+  <site name="br_T2_tarsus_T2_3_left_2132^tarsus_T2_3_left" class="bristle" pos="0.0013028 0.0043318 -0.00057842"/>
+  <site name="br_T2_tarsus_T2_3_left_2134^tarsus_T2_3_left" class="bristle" pos="-0.0011074 0.011588 -0.0019407"/>
+  <site name="br_T2_tarsus_T2_3_left_2136^tarsus_T2_3_left" class="bristle" pos="0.0010309 0.012027 -0.0019314"/>
+  <site name="br_T2_tarsus_T2_3_left_2138^tarsus_T2_3_left" class="bristle" pos="-0.0012722 0.0036069 0.00032746"/>
+  <site name="br_T2_tarsus_T2_3_left_2140^tarsus_T2_3_left" class="bristle" pos="0.00031739 0.0097409 0.00099353"/>
+  <site name="br_T2_tarsus_T2_3_left_2142^tarsus_T2_3_left" class="bristle" pos="0.0012729 0.0094563 0.00019618"/>
+  <site name="br_T2_tarsus_T2_3_left_2144^tarsus_T2_3_left" class="bristle" pos="0.00092226 0.0041854 0.00039515"/>
+  <site name="br_T2_tarsus_T2_3_left_2146^tarsus_T2_3_left" class="bristle" pos="0.00021593 0.0043988 0.00098621"/>
+  <site name="br_T2_tarsus_T2_3_left_2148^tarsus_T2_3_left" class="bristle" pos="-0.0011892 0.003187 -0.0016625"/>
+  <site name="br_T2_tarsus_T2_3_left_2150^tarsus_T2_3_left" class="bristle" pos="0.00082809 0.0035737 -0.0017375"/>
 </mujoco>
