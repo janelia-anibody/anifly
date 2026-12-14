@@ -1,0 +1,5 @@
+<mujoco>
+  <site name="chs_labellum^labrum_right" class="gustatory" pos="-0.0032378 0.0040794 -0.0052625" size="0.001"/>
+  <site name="mu_prob_7_right^ins^labrum_right" class="muscle" pos="-0.0031663 0.003087 -0.0011067"/>
+  <site name="mu_prob_6_right^ins^labrum_right" class="muscle" pos="-0.013579 -0.0010634 -0.0059956"/>
+</mujoco>

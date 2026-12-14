@@ -1,0 +1,138 @@
+<mujoco>
+  <site name="cs_T2_FeS^femur_T2_right%" class="camp_sens" pos="0.0027903 -0.00027358 -0.002045" quat="-0.0085143 -0.48425 -0.45933 -0.74461" size="0.00035578 0.00029776 0.00029776"/>
+  <site name="cs_T2_FeF^femur_T2_right%.002" class="camp_sens" pos="-0.0032014 -0.0055774 4.3425e-05" quat="0.0063558 -0.43139 -0.77279 0.46547" size="0.00023068 0.00021056 0.00021056"/>
+  <site name="cs_T2_FeF^femur_T2_right%.003" class="camp_sens" pos="-0.0034936 -0.0053021 0.0010165" quat="0.15144 -0.59621 -0.47347 -0.63042" size="0.0002783 0.00020415 0.00020415"/>
+  <site name="cs_T2_FeF^femur_T2_right%.004" class="camp_sens" pos="-0.0037332 -0.0047579 0.0012958" quat="0.77037 -0.015513 -0.47929 0.42021" size="0.00030503 0.00024439 0.00024439"/>
+  <site name="cs_T2_FeF^femur_T2_right%.005" class="camp_sens" pos="-0.0040441 -0.0044848 -0.00013917" quat="0.47684 -0.36118 -0.081679 0.79718" size="0.00027813 0.00019535 0.00019535"/>
+  <site name="cs_T2_FeF^femur_T2_right%.006" class="camp_sens" pos="-0.0036933 -0.0049878 -0.00040265" quat="-0.86435 -0.22072 0.2736 0.35962" size="0.0002736 0.00018101 0.00018101"/>
+  <site name="cs_T2_FeF^femur_T2_right%.007" class="camp_sens" pos="-0.0030696 -0.005723 0.00081371" quat="0.088115 -0.34994 -0.63585 0.68225" size="0.00024913 0.00021401 0.00021401"/>
+  <site name="cs_T2_FeF^femur_T2_right%.008" class="camp_sens" pos="-0.003589 -0.0051939 0.00022889" quat="0.25947 -0.35024 -0.58537 0.68362" size="0.00027286 0.00025306 0.00025306"/>
+  <site name="cs_T2_FeF^femur_T2_right%.009" class="camp_sens" pos="-0.0038881 -0.0047716 0.00051386" quat="0.25609 -0.44259 -0.53308 0.67406" size="0.00029428 0.00027101 0.00027101"/>
+  <site name="cs_T2_FeF^femur_T2_right%.010" class="camp_sens" pos="-0.0038236 -0.0041565 0.0015784" quat="0.018031 -0.73731 -0.43867 -0.51343" size="0.00035125 0.00028679 0.00028679"/>
+  <site name="cs_T2_FeF^femur_T2_right%.011" class="camp_sens" pos="-0.0042172 -0.0039063 -4.2543e-05" quat="0.41132 -0.37634 -0.1651 0.81358" size="0.00024952 0.00018301 0.00018301"/>
+  <site name="cs_T2_FeF^femur_T2_right%.012" class="camp_sens" pos="-0.0040041 -0.0041291 0.00070715" quat="-0.38847 -0.58841 0.14314 0.69453" size="0.00025921 0.00020066 0.00020066"/>
+  <site name="mu_T2_atif_A^org^femur_T2_right" class="muscle" pos="0.028858 -0.036512 -0.012835"/>
+  <site name="mu_T2_atif_B^org^femur_T2_right" class="muscle" pos="0.028549 -0.040548 -0.02114"/>
+  <site name="mu_T2_frr^ins^femur_T2_right" class="muscle" pos="-0.0032417 -0.0002182 0.0020822"/>
+  <site name="mu_T2_ltm_A^org^femur_T2_right" class="muscle" pos="0.00018964 -0.0025822 0.002321"/>
+  <site name="mu_T2_tie^org^femur_T2_right" class="muscle" pos="0.0049292 -0.0019314 -0.0016953"/>
+  <site name="mu_T2_tif^org^femur_T2_right" class="muscle" pos="-0.0023325 -0.0040628 -0.0032467"/>
+  <site name="br_T2_femur_right_1350^femur_T2_right" class="bristle" pos="0.0044783 0.0015491 0.00023774"/>
+  <site name="br_T2_femur_right_1352^femur_T2_right" class="bristle" pos="0.0017279 -0.0094874 -0.006857"/>
+  <site name="br_T2_femur_right_1354^femur_T2_right" class="bristle" pos="-0.00036104 -0.0083104 -0.0048457"/>
+  <site name="br_T2_femur_right_1356^femur_T2_right" class="bristle" pos="-0.0019499 -0.0063541 -0.0032569"/>
+  <site name="br_T2_femur_right_1358^femur_T2_right" class="bristle" pos="-7.4663e-05 -0.0052052 -0.0051585"/>
+  <site name="br_T2_femur_right_1360^femur_T2_right" class="bristle" pos="0.0016038 -0.0052301 -0.0061593"/>
+  <site name="br_T2_femur_right_1362^femur_T2_right" class="bristle" pos="0.0064707 -0.0074921 -0.0083438"/>
+  <site name="br_T2_femur_right_1364^femur_T2_right" class="bristle" pos="0.0030255 -0.0053562 -0.0067426"/>
+  <site name="br_T2_femur_right_1366^femur_T2_right" class="bristle" pos="0.0047166 -0.0039544 -0.0061594"/>
+  <site name="br_T2_femur_right_1368^femur_T2_right" class="bristle" pos="0.0085476 -0.0049993 -0.0054001"/>
+  <site name="br_T2_femur_right_1370^femur_T2_right" class="bristle" pos="0.004799 -0.0013229 -0.0034147"/>
+  <site name="br_T2_femur_right_1372^femur_T2_right" class="bristle" pos="0.011346 -0.0079945 -0.0021581"/>
+  <site name="br_T2_femur_right_1374^femur_T2_right" class="bristle" pos="0.0094154 -0.0052152 -0.0012925"/>
+  <site name="br_T2_femur_right_1376^femur_T2_right" class="bristle" pos="0.011066 -0.0095786 -0.00058036"/>
+  <site name="br_T2_femur_right_1378^femur_T2_right" class="bristle" pos="-0.00096027 -0.0083945 0.00046729"/>
+  <site name="br_T2_femur_right_1380^femur_T2_right" class="bristle" pos="0.0003666 -0.010906 -0.00047079"/>
+  <site name="br_T2_femur_right_1382^femur_T2_right" class="bristle" pos="0.0026642 -0.013855 -0.0020195"/>
+  <site name="br_T2_femur_right_1384^femur_T2_right" class="bristle" pos="0.019347 -0.034773 -0.010486"/>
+  <site name="br_T2_femur_right_1386^femur_T2_right" class="bristle" pos="0.0053499 -0.011229 -0.010011"/>
+  <site name="br_T2_femur_right_1388^femur_T2_right" class="bristle" pos="0.0026566 -0.0077537 -0.0076861"/>
+  <site name="br_T2_femur_right_1390^femur_T2_right" class="bristle" pos="0.039125 -0.048989 -0.014861"/>
+  <site name="br_T2_femur_right_1392^femur_T2_right" class="bristle" pos="0.036411 -0.049192 -0.014382"/>
+  <site name="br_T2_femur_right_1394^femur_T2_right" class="bristle" pos="0.032914 -0.048227 -0.014403"/>
+  <site name="br_T2_femur_right_1396^femur_T2_right" class="bristle" pos="0.040862 -0.048278 -0.016387"/>
+  <site name="br_T2_femur_right_1398^femur_T2_right" class="bristle" pos="0.041264 -0.046673 -0.018115"/>
+  <site name="br_T2_femur_right_1400^femur_T2_right" class="bristle" pos="0.04101 -0.046278 -0.019872"/>
+  <site name="br_T2_femur_right_1402^femur_T2_right" class="bristle" pos="0.039663 -0.045642 -0.021297"/>
+  <site name="br_T2_femur_right_1404^femur_T2_right" class="bristle" pos="0.035648 -0.047641 -0.023337"/>
+  <site name="br_T2_femur_right_1406^femur_T2_right" class="bristle" pos="0.037374 -0.045775 -0.022509"/>
+  <site name="br_T2_femur_right_1408^femur_T2_right" class="bristle" pos="0.031087 -0.045836 -0.022286"/>
+  <site name="br_T2_femur_right_1410^femur_T2_right" class="bristle" pos="0.027623 -0.041125 -0.020786"/>
+  <site name="br_T2_femur_right_1412^femur_T2_right" class="bristle" pos="0.033369 -0.041061 -0.021712"/>
+  <site name="br_T2_femur_right_1414^femur_T2_right" class="bristle" pos="0.036661 -0.041872 -0.021187"/>
+  <site name="br_T2_femur_right_1416^femur_T2_right" class="bristle" pos="0.038855 -0.042485 -0.019064"/>
+  <site name="br_T2_femur_right_1418^femur_T2_right" class="bristle" pos="0.039073 -0.04234 -0.016906"/>
+  <site name="br_T2_femur_right_1420^femur_T2_right" class="bristle" pos="0.038685 -0.044557 -0.014699"/>
+  <site name="br_T2_femur_right_1422^femur_T2_right" class="bristle" pos="0.036854 -0.044602 -0.013542"/>
+  <site name="br_T2_femur_right_1424^femur_T2_right" class="bristle" pos="0.035524 -0.041151 -0.012945"/>
+  <site name="br_T2_femur_right_1426^femur_T2_right" class="bristle" pos="0.039433 -0.043809 -0.01593"/>
+  <site name="br_T2_femur_right_1428^femur_T2_right" class="bristle" pos="0.037705 -0.042125 -0.014541"/>
+  <site name="br_T2_femur_right_1430^femur_T2_right" class="bristle" pos="0.035415 -0.038177 -0.014203"/>
+  <site name="br_T2_femur_right_1432^femur_T2_right" class="bristle" pos="0.037314 -0.039709 -0.015848"/>
+  <site name="br_T2_femur_right_1434^femur_T2_right" class="bristle" pos="0.034565 -0.036532 -0.014928"/>
+  <site name="br_T2_femur_right_1436^femur_T2_right" class="bristle" pos="0.03229 -0.034194 -0.013296"/>
+  <site name="br_T2_femur_right_1438^femur_T2_right" class="bristle" pos="0.033749 -0.038332 -0.012478"/>
+  <site name="br_T2_femur_right_1440^femur_T2_right" class="bristle" pos="0.031911 -0.036141 -0.011752"/>
+  <site name="br_T2_femur_right_1442^femur_T2_right" class="bristle" pos="0.029636 -0.033425 -0.010787"/>
+  <site name="br_T2_femur_right_1444^femur_T2_right" class="bristle" pos="0.027881 -0.031098 -0.010152"/>
+  <site name="br_T2_femur_right_1446^femur_T2_right" class="bristle" pos="0.025264 -0.028768 -0.0086326"/>
+  <site name="br_T2_femur_right_1448^femur_T2_right" class="bristle" pos="0.023492 -0.026133 -0.0078295"/>
+  <site name="br_T2_femur_right_1450^femur_T2_right" class="bristle" pos="0.020953 -0.023853 -0.0062689"/>
+  <site name="br_T2_femur_right_1452^femur_T2_right" class="bristle" pos="0.015296 -0.030573 -0.0091316"/>
+  <site name="br_T2_femur_right_1454^femur_T2_right" class="bristle" pos="0.012301 -0.027226 -0.0079345"/>
+  <site name="br_T2_femur_right_1456^femur_T2_right" class="bristle" pos="0.0097242 -0.02404 -0.0067875"/>
+  <site name="br_T2_femur_right_1458^femur_T2_right" class="bristle" pos="0.0045906 -0.016863 -0.0037063"/>
+  <site name="br_T2_femur_right_1460^femur_T2_right" class="bristle" pos="0.0072402 -0.020497 -0.005289"/>
+  <site name="br_T2_femur_right_1462^femur_T2_right" class="bristle" pos="0.018425 -0.020699 -0.0051173"/>
+  <site name="br_T2_femur_right_1464^femur_T2_right" class="bristle" pos="0.016182 -0.017791 -0.0036319"/>
+  <site name="br_T2_femur_right_1466^femur_T2_right" class="bristle" pos="0.014906 -0.015623 -0.0028162"/>
+  <site name="br_T2_femur_right_1468^femur_T2_right" class="bristle" pos="0.012938 -0.0129 -0.0016401"/>
+  <site name="br_T2_femur_right_1470^femur_T2_right" class="bristle" pos="0.013199 -0.01067 -0.0031676"/>
+  <site name="br_T2_femur_right_1472^femur_T2_right" class="bristle" pos="0.01493 -0.013132 -0.0041053"/>
+  <site name="br_T2_femur_right_1474^femur_T2_right" class="bristle" pos="0.016432 -0.015244 -0.0050061"/>
+  <site name="br_T2_femur_right_1476^femur_T2_right" class="bristle" pos="0.01839 -0.017519 -0.0064977"/>
+  <site name="br_T2_femur_right_1478^femur_T2_right" class="bristle" pos="0.019768 -0.020066 -0.0066123"/>
+  <site name="br_T2_femur_right_1480^femur_T2_right" class="bristle" pos="0.020889 -0.020361 -0.0083632"/>
+  <site name="br_T2_femur_right_1482^femur_T2_right" class="bristle" pos="0.022454 -0.022655 -0.0087334"/>
+  <site name="br_T2_femur_right_1484^femur_T2_right" class="bristle" pos="0.024561 -0.025064 -0.0097578"/>
+  <site name="br_T2_femur_right_1486^femur_T2_right" class="bristle" pos="0.027129 -0.02784 -0.011344"/>
+  <site name="br_T2_femur_right_1488^femur_T2_right" class="bristle" pos="0.02914 -0.030538 -0.012168"/>
+  <site name="br_T2_femur_right_1490^femur_T2_right" class="bristle" pos="0.031324 -0.032603 -0.014262"/>
+  <site name="br_T2_femur_right_1492^femur_T2_right" class="bristle" pos="0.02893 -0.029734 -0.014321"/>
+  <site name="br_T2_femur_right_1494^femur_T2_right" class="bristle" pos="0.013391 -0.010047 -0.0055731"/>
+  <site name="br_T2_femur_right_1496^femur_T2_right" class="bristle" pos="0.016076 -0.013671 -0.0068633"/>
+  <site name="br_T2_femur_right_1498^femur_T2_right" class="bristle" pos="0.018682 -0.017094 -0.0086994"/>
+  <site name="br_T2_femur_right_1500^femur_T2_right" class="bristle" pos="0.022656 -0.02228 -0.011676"/>
+  <site name="br_T2_femur_right_1502^femur_T2_right" class="bristle" pos="0.024999 -0.025025 -0.012782"/>
+  <site name="br_T2_femur_right_1504^femur_T2_right" class="bristle" pos="0.027095 -0.027556 -0.014288"/>
+  <site name="br_T2_femur_right_1506^femur_T2_right" class="bristle" pos="0.030837 -0.032194 -0.01618"/>
+  <site name="br_T2_femur_right_1508^femur_T2_right" class="bristle" pos="0.033199 -0.034829 -0.016519"/>
+  <site name="br_T2_femur_right_1510^femur_T2_right" class="bristle" pos="0.035436 -0.037603 -0.017627"/>
+  <site name="br_T2_femur_right_1512^femur_T2_right" class="bristle" pos="0.037398 -0.040038 -0.017854"/>
+  <site name="br_T2_femur_right_1514^femur_T2_right" class="bristle" pos="0.008294 -0.014416 -0.012126"/>
+  <site name="br_T2_femur_right_1516^femur_T2_right" class="bristle" pos="0.011452 -0.017551 -0.013978"/>
+  <site name="br_T2_femur_right_1518^femur_T2_right" class="bristle" pos="0.015551 -0.0209 -0.015423"/>
+  <site name="br_T2_femur_right_1520^femur_T2_right" class="bristle" pos="0.021024 -0.026682 -0.017521"/>
+  <site name="br_T2_femur_right_1522^femur_T2_right" class="bristle" pos="0.030001 -0.037528 -0.020695"/>
+  <site name="br_T2_femur_right_1524^femur_T2_right" class="bristle" pos="0.027236 -0.03349 -0.019462"/>
+  <site name="br_T2_femur_right_1526^femur_T2_right" class="bristle" pos="0.023836 -0.029781 -0.0183"/>
+  <site name="br_T2_femur_right_1528^femur_T2_right" class="bristle" pos="0.018502 -0.024389 -0.016639"/>
+  <site name="br_T2_femur_right_1530^femur_T2_right" class="bristle" pos="0.010613 -0.0077871 -0.0069131"/>
+  <site name="br_T2_femur_right_1532^femur_T2_right" class="bristle" pos="0.012743 -0.010055 -0.0078638"/>
+  <site name="br_T2_femur_right_1534^femur_T2_right" class="bristle" pos="0.014386 -0.012101 -0.0085939"/>
+  <site name="br_T2_femur_right_1536^femur_T2_right" class="bristle" pos="0.016052 -0.014473 -0.010033"/>
+  <site name="br_T2_femur_right_1538^femur_T2_right" class="bristle" pos="0.018443 -0.01715 -0.010425"/>
+  <site name="br_T2_femur_right_1540^femur_T2_right" class="bristle" pos="0.020899 -0.020379 -0.011903"/>
+  <site name="br_T2_femur_right_1542^femur_T2_right" class="bristle" pos="0.0088045 -0.0099051 -0.0098695"/>
+  <site name="br_T2_femur_right_1544^femur_T2_right" class="bristle" pos="0.011205 -0.011369 -0.010305"/>
+  <site name="br_T2_femur_right_1546^femur_T2_right" class="bristle" pos="0.013596 -0.013925 -0.01156"/>
+  <site name="br_T2_femur_right_1548^femur_T2_right" class="bristle" pos="0.0091533 -0.012147 -0.011203"/>
+  <site name="br_T2_femur_right_1550^femur_T2_right" class="bristle" pos="0.0035661 -0.012612 -0.0086781"/>
+  <site name="br_T2_femur_right_1552^femur_T2_right" class="bristle" pos="0.0050986 -0.015147 -0.0098735"/>
+  <site name="br_T2_femur_right_1554^femur_T2_right" class="bristle" pos="0.0073889 -0.017214 -0.011718"/>
+  <site name="br_T2_femur_right_1556^femur_T2_right" class="bristle" pos="0.0097325 -0.019579 -0.013139"/>
+  <site name="br_T2_femur_right_1558^femur_T2_right" class="bristle" pos="0.012198 -0.022982 -0.014496"/>
+  <site name="br_T2_femur_right_1560^femur_T2_right" class="bristle" pos="0.015264 -0.025082 -0.015795"/>
+  <site name="br_T2_femur_right_1562^femur_T2_right" class="bristle" pos="0.016621 -0.028842 -0.016334"/>
+  <site name="br_T2_femur_right_1564^femur_T2_right" class="bristle" pos="0.020014 -0.031896 -0.017981"/>
+  <site name="br_T2_femur_right_1566^femur_T2_right" class="bristle" pos="0.024269 -0.037111 -0.019744"/>
+  <site name="br_T2_femur_right_1568^femur_T2_right" class="bristle" pos="0.012716 -0.014733 -0.012572"/>
+  <site name="br_T2_femur_right_1570^femur_T2_right" class="bristle" pos="0.015292 -0.016488 -0.012788"/>
+  <site name="br_T2_femur_right_1572^femur_T2_right" class="bristle" pos="0.017402 -0.018683 -0.013639"/>
+  <site name="br_T2_femur_right_1574^femur_T2_right" class="bristle" pos="0.01924 -0.021268 -0.014615"/>
+  <site name="br_T2_femur_right_1576^femur_T2_right" class="bristle" pos="0.022789 -0.024568 -0.015477"/>
+  <site name="br_T2_femur_right_1578^femur_T2_right" class="bristle" pos="0.025648 -0.027675 -0.016593"/>
+  <site name="br_T2_femur_right_1580^femur_T2_right" class="bristle" pos="0.028533 -0.031441 -0.018174"/>
+  <site name="br_T2_femur_right_1582^femur_T2_right" class="bristle" pos="0.031464 -0.034819 -0.018974"/>
+  <site name="br_T2_femur_right_1584^femur_T2_right" class="bristle" pos="0.03428 -0.038326 -0.020053"/>
+</mujoco>

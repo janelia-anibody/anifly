@@ -1,0 +1,35 @@
+<mujoco>
+  <site name="cs_T1_Ta5G^tarsus_T1_1_left%.005" class="camp_sens" pos="-0.0012438 0.0076255 -0.00034093" quat="-0.60168 0.3757 0.63636 0.30312" size="8.4691e-05 8.3192e-05 8.3192e-05"/>
+  <site name="cs_T1_Ta5G^tarsus_T1_1_left%.006" class="camp_sens" pos="-0.0011448 0.0076115 -0.00053292" quat="0.14459 0.69444 -0.064511 0.70192" size="0.00012313 0.00012218 0.00012217"/>
+  <site name="cs_T1_Ta5G^tarsus_T1_1_left%.007" class="camp_sens" pos="0.0004176 0.0077329 -0.00091178" quat="0.16889 0.68894 -0.089115 0.69922" size="0.00012313 0.00012295 0.00012295"/>
+  <site name="cs_T1_Ta5G^tarsus_T1_1_left%.008" class="camp_sens" pos="0.00061143 0.0077493 -0.00077788" quat="0.1312 0.6971 -0.050978 0.70303" size="0.00010022 9.8888e-05 9.8886e-05"/>
+  <site name="chs_tarsal_tip^tarsal_claw_T1_left" class="gustatory" pos="0 0.0103 0.0006" size="0.001"/>
+  <site name="mu_T1_ltm_A,mu_T1_ltm_B^ins^tarsal_claw_T1_left" class="muscle" pos="-5.3588e-05 0.0066116 -0.00025921"/>
+  <site name="br_T1_tarsal_claw_left_1244^tarsal_claw_T1_left" class="bristle" pos="0.00035671 0.008552 0.0023951"/>
+  <site name="br_T1_tarsal_claw_left_1246^tarsal_claw_T1_left" class="bristle" pos="-0.0015145 0.0056733 0.0014804"/>
+  <site name="br_T1_tarsal_claw_left_1248^tarsal_claw_T1_left" class="bristle" pos="-0.0010769 0.0022918 0.0012222"/>
+  <site name="br_T1_tarsal_claw_left_1250^tarsal_claw_T1_left" class="bristle" pos="1.5337e-05 0.0049708 0.0025755"/>
+  <site name="br_T1_tarsal_claw_left_1252^tarsal_claw_T1_left" class="bristle" pos="-0.00063017 0.0077184 0.0022351"/>
+  <site name="br_T1_tarsal_claw_left_1254^tarsal_claw_T1_left" class="bristle" pos="0.0011642 0.0050687 0.002116"/>
+  <site name="br_T1_tarsal_claw_left_1256^tarsal_claw_T1_left" class="bristle" pos="0.0011962 0.0029845 -0.00063875"/>
+  <site name="br_T1_tarsal_claw_left_1258^tarsal_claw_T1_left" class="bristle" pos="0.0014298 0.0025592 0.00071409"/>
+  <site name="br_T1_tarsal_claw_left_1260^tarsal_claw_T1_left" class="bristle" pos="0.0016617 0.0058227 0.00069634"/>
+  <site name="br_T1_tarsal_claw_left_1262^tarsal_claw_T1_left" class="bristle" pos="0.0012696 0.0079045 0.0018673"/>
+  <site name="br_T1_tarsal_claw_left_1264^tarsal_claw_T1_left" class="bristle" pos="-0.0014996 0.0027005 -0.00014256"/>
+  <site name="br_T1_tarsal_claw_left_1266^tarsal_claw_T1_left" class="bristle" pos="0.00083283 0.0020658 0.0017803"/>
+  <site name="br_T1_tarsal_claw_left_1268^tarsal_claw_T1_left" class="bristle" pos="0.0012934 0.0065518 -0.00060225"/>
+  <site name="br_T1_tarsal_claw_left_1270^tarsal_claw_T1_left" class="bristle" pos="0.00053729 0.0033382 -0.0011521"/>
+  <site name="br_T1_tarsal_claw_left_1272^tarsal_claw_T1_left" class="bristle" pos="-0.001047 0.0030901 -0.00089417"/>
+  <site name="br_T1_tarsal_claw_left_1274^tarsal_claw_T1_left" class="bristle" pos="-0.00099935 0.0054055 -0.001001"/>
+  <site name="br_T1_tarsal_claw_left_1276^tarsal_claw_T1_left" class="bristle" pos="-0.0015151 0.0061455 -0.00057057"/>
+  <site name="br_T1_tarsal_claw_left_1278^tarsal_claw_T1_left" class="bristle" pos="-0.0017199 0.0064934 0.00011754"/>
+  <site name="br_T1_tarsal_claw_left_1280^tarsal_claw_T1_left" class="bristle" pos="0.00084232 0.0065737 -0.0011173"/>
+  <site name="br_T1_tarsal_claw_left_1282^tarsal_claw_T1_left" class="bristle" pos="0.00026957 0.005499 -0.0012203"/>
+  <site name="br_T1_tarsal_claw_left_1284^tarsal_claw_T1_left" class="bristle" pos="-0.0013027 0.0077696 -9.2615e-05"/>
+  <site name="br_T1_tarsal_claw_left_1286^tarsal_claw_T1_left" class="bristle" pos="-0.0007545 0.007668 -0.00084259"/>
+  <site name="br_T1_tarsal_claw_left_1288^tarsal_claw_T1_left" class="bristle" pos="-1.2509e-06 0.0077132 -0.0010329"/>
+  <site name="br_T1_tarsal_claw_left_1290^tarsal_claw_T1_left" class="bristle" pos="0.00079701 0.0078119 -0.00063104"/>
+  <site name="br_T1_tarsal_claw_left_1292^tarsal_claw_T1_left" class="bristle" pos="0.0015452 0.0085256 0.00099098"/>
+  <site name="br_T1_tarsal_claw_left_1294^tarsal_claw_T1_left" class="bristle" pos="-0.001128 0.008601 0.0017374"/>
+  <site name="br_T1_tarsal_claw_left_1296^tarsal_claw_T1_left" class="bristle" pos="-0.0001293 0.002373 0.0021154"/>
+</mujoco>

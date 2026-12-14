@@ -1,0 +1,6 @@
+<mujoco>
+  <site name="br_abdomen_2_3440^abdomen_2" class="bristle" pos="-0.0074997 0.020805 -0.041731"/>
+  <site name="br_abdomen_2_3441^abdomen_2" class="bristle" pos="0.0074991 0.020805 -0.041731"/>
+  <site name="br_abdomen_2_3442^abdomen_2" class="bristle" pos="-0.0030929 0.021173 -0.043095"/>
+  <site name="br_abdomen_2_3443^abdomen_2" class="bristle" pos="0.0030923 0.021173 -0.043095"/>
+</mujoco>

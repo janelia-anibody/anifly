@@ -1,4 +1,0 @@
-<mujoco>
-  <site name="mu_proboscis_muscle_7_right^ins^labrum_right" class="muscle" pos="-0.00317 0.00309 -0.00111"/>
-  <site name="mu_proboscis_muscle_6_right^ins^labrum_right" class="muscle" pos="-0.0136 -0.00106 -0.006"/>
-</mujoco>
