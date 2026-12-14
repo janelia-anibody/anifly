@@ -6,6 +6,8 @@
   <site name="ocellus_median^head" class="ocellus" pos="-1.1204e-05 0.01747 0.03037" size="0.001"/>
   <site name="ocellus_left^head" class="ocellus" pos="-0.0041214 0.01318 0.03117" size="0.001"/>
   <site name="ocellus_right^head" class="ocellus" pos="0.0040487 0.01318 0.03118" size="0.001"/>
+  <site name="eq_condyle_head_right" class="neck" pos="0.0043398 0.00016088 -9.4183e-05" quat="-0.99396 -0.10978 0.00059099 6.5427e-05"/>
+  <site name="eq_condyle_head_left" class="neck" pos="-0.0043395 0.00016314 -0.00010425" quat="-0.99396 -0.10978 0.00059099 6.5427e-05"/>
   <site name="mu_ant_4b^org^head_right" class="muscle" pos="0.010354 0.034588 0.014139"/>
   <site name="mu_ant_4b^org^head_left" class="muscle" pos="-0.010354 0.034588 0.014139"/>
   <site name="mu_ant_4a^org^head_right" class="muscle" pos="0.011446 0.033346 0.012134"/>

@@ -127,7 +127,9 @@ def main(argv: Sequence[str]):
     rng = np.random.default_rng(12)
     canonical_rgba = {}
     bundle_rgba = {}
-    for bundle in sorted(set(ins_bundles), key=len, reverse=True):
+    # Sort by size, then by name: a set's own order changes between runs,
+    # which would hand the same random colours to different bundles.
+    for bundle in sorted(set(ins_bundles), key=lambda b: (-len(b), b)):
         canonical_key = tuple(sorted(
             name.replace('_left', '').replace('_right', '')
             for name in bundle))
@@ -280,7 +282,8 @@ def main(argv: Sequence[str]):
                     'br_' not in site_name and
                     'cs_' not in site_name and
                     'hp_' not in site_name and
-                    not site_name.startswith(('chs_', 'jo_', 'ocellus_'))):
+                    not site_name.startswith(
+                        ('chs_', 'jo_', 'ocellus_', 'eq_'))):
                     continue
                 if parent_name not in bodies:
                     bodies[parent_name] = []
