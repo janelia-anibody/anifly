@@ -1,5 +1,6 @@
 """pytests for fruitfly."""
 
+import functools
 import os
 import numpy as np
 import pytest
@@ -18,6 +19,7 @@ _MASS = {
 }
 
 root_dir = os.path.dirname(os.path.dirname(__file__))
+BASE_XML_PATH = os.path.join(root_dir, 'fruitfly/assets/fruitfly.xml')
 XML_PATHS = [
     os.path.join(root_dir, 'fruitfly/assets/fruitfly.xml'),
     os.path.join(root_dir, 'fruitfly/assets/fruitfly-muscles.xml'),
@@ -319,3 +321,75 @@ def test_muscle_tendons_and_actuators_are_symmetrized(xml_path):
         )
     )
 
+
+
+# Per-site model fields compared by test_sites_match_base_model.
+_SITE_FIELDS = (
+    'site_pos', 'site_quat', 'site_size', 'site_type', 'site_group',
+    'site_rgba',
+)
+
+
+@functools.lru_cache(maxsize=None)
+def _load_sites(xml_path):
+    """Returns the ordered site names and per-site properties of a model."""
+    model = mujoco.MjModel.from_xml_path(str(xml_path))
+    names = [model.site(i).name for i in range(model.nsite)]
+    assert len(set(names)) == len(names), (
+        f'{os.path.basename(xml_path)}: site names are not unique.')
+    props = {}
+    for i, name in enumerate(names):
+        props[name] = {
+            field: getattr(model, field)[i].copy() for field in _SITE_FIELDS}
+        props[name]['body'] = model.body(model.site_bodyid[i]).name
+    return names, props
+
+
+def _preview(names, limit=10):
+    """Returns a short, sorted, comma-separated preview of `names`."""
+    names = sorted(names)
+    preview = ', '.join(f'"{name}"' for name in names[:limit])
+    if len(names) > limit:
+        preview += f', ... ({len(names) - limit} more)'
+    return preview
+
+
+@pytest.mark.parametrize('xml_path', MUSCLE_XML_PATHS, ids=os.path.basename)
+def test_sites_match_base_model(xml_path):
+    """Check a muscle model has exactly the same sites as fruitfly.xml.
+
+    The muscle models are built from fruitfly.xml and only add tendons and
+    actuators, so all three models should have identical sites: the same
+    names in the same order (i.e. the same site ids), on the same bodies,
+    with the same position, orientation, size, type, group and colour.
+    This catches e.g. a kind of site that one build script writes to the
+    shared "include" files and the other one keeps inline.
+    """
+    base_name = os.path.basename(BASE_XML_PATH)
+    base_names, base_props = _load_sites(BASE_XML_PATH)
+    names, props = _load_sites(xml_path)
+
+    missing = set(base_names) - set(names)
+    extra = set(names) - set(base_names)
+    assert not missing and not extra, (
+        f'Sites differ from {base_name}: '
+        f'{len(missing)} missing ({_preview(missing)}), '
+        f'{len(extra)} extra ({_preview(extra)}).')
+
+    reordered = [n for n, b in zip(names, base_names) if n != b]
+    assert not reordered, (
+        f'Same sites as {base_name} but in a different order, '
+        f'{len(reordered)} site id(s) differ, first at site '
+        f'"{reordered[0]}".')
+
+    mismatches = []
+    for name in base_names:
+        fields = [
+            field for field, value in base_props[name].items()
+            if not np.array_equal(value, props[name][field])]
+        if fields:
+            mismatches.append(f'"{name}" ({", ".join(fields)})')
+    assert not mismatches, (
+        f'{len(mismatches)} site(s) differ from {base_name}: '
+        + ', '.join(mismatches[:10])
+        + (', ...' if len(mismatches) > 10 else ''))

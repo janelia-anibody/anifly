@@ -471,4 +471,14 @@
   <site name="mu_ABD^p0^cervical_sclerite_left" class="muscle" pos="0.039129 0.011999 -0.0096636"/>
   <site name="mu_ABD^ins^cervical_sclerite_right" class="muscle" pos="0.045918 -0.0040522 -0.01449"/>
   <site name="mu_ABD^ins^cervical_sclerite_left" class="muscle" pos="0.045918 0.0040522 -0.01449"/>
+  <site name="eq_dorsal_process_lateral_strut_right" pos="0.03384 -0.015998 -0.013529" quat="0.70711 -1.153e-07 2.7262e-07 -0.70711" size="0.001"/>
+  <site name="eq_dorsal_process_lateral_strut_left" pos="0.03384 0.015998 -0.013529" quat="-0.70711 1.2665e-07 -2.9699e-07 0.70711" size="0.001"/>
+  <site name="eq_medial_process_medial_strut_right" pos="0.038329 -0.0037275 -0.019069" quat="-0.70711 2.4128e-07 0 0.70711" size="0.001"/>
+  <site name="eq_medial_process_medial_strut_left" pos="0.038329 0.0037276 -0.019069" quat="0.70711 -2.2924e-07 0 -0.70711" size="0.001"/>
+  <site name="eq_condyle_sclerite_right" pos="0.052579 -0.0043397 -0.012927" quat="0.70711 0 2.2435e-07 -0.70711" size="0.001"/>
+  <site name="eq_dorsal_process_sclerite_right" pos="0.03384 -0.015998 -0.013529" quat="0.70711 0 2.2435e-07 -0.70711" size="0.001"/>
+  <site name="eq_medial_process_sclerite_right" pos="0.038329 -0.0037276 -0.019069" quat="0.70711 0 2.2435e-07 -0.70711" size="0.001"/>
+  <site name="eq_condyle_sclerite_left" pos="0.052578 0.0043397 -0.012927" quat="-0.70711 4.2685e-07 5.7603e-07 0.70711" size="0.001"/>
+  <site name="eq_dorsal_process_sclerite_left" pos="0.03384 0.015998 -0.013529" quat="-0.70711 4.2685e-07 5.7603e-07 0.70711" size="0.001"/>
+  <site name="eq_medial_process_sclerite_left" pos="0.038329 0.0037276 -0.019069" quat="-0.70711 4.2685e-07 5.7603e-07 0.70711" size="0.001"/>
 </mujoco>
