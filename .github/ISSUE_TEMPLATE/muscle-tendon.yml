@@ -1,0 +1,42 @@
+name: Muscle / tendon parameter or path
+description: Missing or wrong muscle property, via-point, or tendon path
+labels: ["area:muscles"]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Model version
+      description: Folder or release, and commit SHA
+      placeholder: "fruitfly_v2.4, abc1234"
+    validations: {required: true}
+  - type: input
+    id: muscle
+    attributes:
+      label: "Muscle / tendon name"
+      placeholder: "as named in the model XML"
+    validations: {required: true}
+  - type: dropdown
+    id: region
+    attributes:
+      label: Region
+      description: Triage applies the matching region:* label.
+      multiple: true
+      options: [Leg T1, Leg T2, Leg T3, Thorax, Wing, Haltere, Abdomen, Head / neck, Eye / antenna, Whole body]
+  - type: checkboxes
+    id: fields
+    attributes:
+      label: Affected field(s)
+      options:
+        - label: Origin / insertion
+        - label: Via points / wrapping
+        - label: Joints crossed
+        - label: Tendon path
+        - label: Force / gain / range parameters
+        - label: Other (explain below)
+  - type: textarea
+    id: value
+    attributes: {label: "Current value → proposed value"}
+  - type: textarea
+    id: source
+    attributes: {label: "Source (citation, measurement, or assumption)"}
+    validations: {required: true}

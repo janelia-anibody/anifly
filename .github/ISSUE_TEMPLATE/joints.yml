@@ -1,0 +1,44 @@
+name: Joint / DoF / limits
+description: Wrong or missing joint, degree of freedom, axis, range, or limit
+labels: ["area:joints"]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Model version
+      description: Folder or release, and commit SHA
+      placeholder: "fruitfly_v2.4, abc1234"
+    validations: {required: true}
+  - type: input
+    id: joint
+    attributes:
+      label: "Joint name(s)"
+      placeholder: "coxa_T1_L, femur_T1_L"
+    validations: {required: true}
+  - type: dropdown
+    id: region
+    attributes:
+      label: Region
+      description: Triage applies the matching region:* label.
+      multiple: true
+      options: [Leg T1, Leg T2, Leg T3, Thorax, Wing, Haltere, Abdomen, Head / neck, Eye / antenna, Whole body]
+  - type: dropdown
+    id: topic
+    attributes:
+      label: What is wrong?
+      multiple: true
+      options: [Missing DoF, Extra DoF, Axis / orientation, Range / limits, Joint order, Naming, Other]
+    validations: {required: true}
+  - type: textarea
+    id: values
+    attributes: {label: "Current → proposed", placeholder: "range -0.5 0.5 → -0.8 0.3"}
+  - type: textarea
+    id: source
+    attributes: {label: "Source (citation, measurement, or assumption)"}
+    validations: {required: true}
+  - type: checkboxes
+    id: breaking
+    attributes:
+      label: Downstream impact
+      options:
+        - label: Fix changes joint names, order, or structure (breaking change)
