@@ -754,7 +754,7 @@ def main(argv: Sequence[str]):
         num_eye_bristles += 1
     print(f'  {num_eye_bristles} geoms.')
 
-    print('Link neck mechanism geoms to defaults.')
+    print('Link neck mechanism geoms and sites to defaults.')
     neck_keys = ('cervical_sclerite', 'BRIDGE', 'strut')
     num_neck = 0
     for geom in model.find_all('geom'):
@@ -763,6 +763,15 @@ def main(argv: Sequence[str]):
         geom.dclass = 'neck'
         num_neck += 1
     print(f'  {num_neck} geoms.')
+    # Neck mechanism "eq_" sites: group and size come from the class.
+    num_neck_sites = 0
+    for site in model.find_all('site'):
+        if not site.name.startswith('eq_'):
+            continue
+        site.dclass = 'neck'
+        site.size = None
+        num_neck_sites += 1
+    print(f'  {num_neck_sites} sites.')
 
     print('Clean up HPs, prepare contact pairs, link to defaults.')
     for geom in model.find_all('geom'):

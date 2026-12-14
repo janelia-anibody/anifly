@@ -22,7 +22,7 @@
       </default>
       <default class="neck">
         <geom group="0"/>
-        <site group="0"/>
+        <site group="0" size="0.001" rgba="1 0 0 1"/>
       </default>
       <default class="adhesion">
         <general dyntype="none" dynprm="1"/>
@@ -1006,16 +1006,16 @@
       <site name="mu_ABD^p0^cervical_sclerite_left" class="muscle" pos="0.039129 0.011999 -0.0096636"/>
       <site name="mu_ABD^ins^cervical_sclerite_right" class="muscle" pos="0.045918 -0.0040522 -0.01449"/>
       <site name="mu_ABD^ins^cervical_sclerite_left" class="muscle" pos="0.045918 0.0040522 -0.01449"/>
-      <site name="eq_dorsal_process_lateral_strut_right" pos="0.03384 -0.015998 -0.013529" quat="0.70711 -1.153e-07 2.7262e-07 -0.70711" size="0.001"/>
-      <site name="eq_dorsal_process_lateral_strut_left" pos="0.03384 0.015998 -0.013529" quat="-0.70711 1.2665e-07 -2.9699e-07 0.70711" size="0.001"/>
-      <site name="eq_medial_process_medial_strut_right" pos="0.038329 -0.0037275 -0.019069" quat="-0.70711 2.4128e-07 0 0.70711" size="0.001"/>
-      <site name="eq_medial_process_medial_strut_left" pos="0.038329 0.0037276 -0.019069" quat="0.70711 -2.2924e-07 0 -0.70711" size="0.001"/>
-      <site name="eq_condyle_sclerite_right" pos="0.052579 -0.0043397 -0.012927" quat="0.70711 0 2.2435e-07 -0.70711" size="0.001"/>
-      <site name="eq_dorsal_process_sclerite_right" pos="0.03384 -0.015998 -0.013529" quat="0.70711 0 2.2435e-07 -0.70711" size="0.001"/>
-      <site name="eq_medial_process_sclerite_right" pos="0.038329 -0.0037276 -0.019069" quat="0.70711 0 2.2435e-07 -0.70711" size="0.001"/>
-      <site name="eq_condyle_sclerite_left" pos="0.052578 0.0043397 -0.012927" quat="-0.70711 4.2685e-07 5.7603e-07 0.70711" size="0.001"/>
-      <site name="eq_dorsal_process_sclerite_left" pos="0.03384 0.015998 -0.013529" quat="-0.70711 4.2685e-07 5.7603e-07 0.70711" size="0.001"/>
-      <site name="eq_medial_process_sclerite_left" pos="0.038329 0.0037276 -0.019069" quat="-0.70711 4.2685e-07 5.7603e-07 0.70711" size="0.001"/>
+      <site name="eq_dorsal_process_lateral_strut_right" class="neck" pos="0.03384 -0.015998 -0.013529" quat="0.70711 -1.153e-07 2.7262e-07 -0.70711"/>
+      <site name="eq_dorsal_process_lateral_strut_left" class="neck" pos="0.03384 0.015998 -0.013529" quat="-0.70711 1.2665e-07 -2.9699e-07 0.70711"/>
+      <site name="eq_medial_process_medial_strut_right" class="neck" pos="0.038329 -0.0037275 -0.019069" quat="-0.70711 2.4128e-07 0 0.70711"/>
+      <site name="eq_medial_process_medial_strut_left" class="neck" pos="0.038329 0.0037276 -0.019069" quat="0.70711 -2.2924e-07 0 -0.70711"/>
+      <site name="eq_condyle_sclerite_right" class="neck" pos="0.052579 -0.0043397 -0.012927" quat="0.70711 0 2.2435e-07 -0.70711"/>
+      <site name="eq_dorsal_process_sclerite_right" class="neck" pos="0.03384 -0.015998 -0.013529" quat="0.70711 0 2.2435e-07 -0.70711"/>
+      <site name="eq_medial_process_sclerite_right" class="neck" pos="0.038329 -0.0037276 -0.019069" quat="0.70711 0 2.2435e-07 -0.70711"/>
+      <site name="eq_condyle_sclerite_left" class="neck" pos="0.052578 0.0043397 -0.012927" quat="-0.70711 4.2685e-07 5.7603e-07 0.70711"/>
+      <site name="eq_dorsal_process_sclerite_left" class="neck" pos="0.03384 0.015998 -0.013529" quat="-0.70711 4.2685e-07 5.7603e-07 0.70711"/>
+      <site name="eq_medial_process_sclerite_left" class="neck" pos="0.038329 0.0037276 -0.019069" quat="-0.70711 4.2685e-07 5.7603e-07 0.70711"/>
       <freejoint name="free"/>
       <light name="right" pos="0 -1 1" dir="0 1 -1" diffuse="0.3 0.3 0.3" mode="trackcom"/>
       <camera name="track1" pos="0.6 0.6 0.22" quat="0.31246 0.22094 0.5334 0.75434" mode="trackcom"/>
@@ -1068,8 +1068,8 @@
         <site name="ocellus_median^head" class="ocellus" pos="-1.1204e-05 0.01747 0.03037" size="0.001"/>
         <site name="ocellus_left^head" class="ocellus" pos="-0.0041214 0.01318 0.03117" size="0.001"/>
         <site name="ocellus_right^head" class="ocellus" pos="0.0040487 0.01318 0.03118" size="0.001"/>
-        <site name="eq_condyle_head_right" pos="0.0043398 0.00016088 -9.4183e-05" quat="-0.99396 -0.10978 0.00059099 6.5427e-05" size="0.001"/>
-        <site name="eq_condyle_head_left" pos="-0.0043395 0.00016314 -0.00010425" quat="-0.99396 -0.10978 0.00059099 6.5427e-05" size="0.001"/>
+        <site name="eq_condyle_head_right" class="neck" pos="0.0043398 0.00016088 -9.4183e-05" quat="-0.99396 -0.10978 0.00059099 6.5427e-05"/>
+        <site name="eq_condyle_head_left" class="neck" pos="-0.0043395 0.00016314 -0.00010425" quat="-0.99396 -0.10978 0.00059099 6.5427e-05"/>
         <site name="mu_ant_4b^org^head_right" class="muscle" pos="0.010354 0.034588 0.014139"/>
         <site name="mu_ant_4b^org^head_left" class="muscle" pos="-0.010354 0.034588 0.014139"/>
         <site name="mu_ant_4a^org^head_right" class="muscle" pos="0.011446 0.033346 0.012134"/>

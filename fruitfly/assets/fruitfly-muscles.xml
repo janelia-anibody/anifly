@@ -22,7 +22,7 @@
       </default>
       <default class="neck">
         <geom group="0"/>
-        <site group="0"/>
+        <site group="0" size="0.001" rgba="1 0 0 1"/>
       </default>
       <default class="adhesion">
         <general dyntype="none" dynprm="1"/>
