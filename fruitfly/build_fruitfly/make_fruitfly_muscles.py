@@ -280,7 +280,8 @@ def main(argv: Sequence[str]):
                     'br_' not in site_name and
                     'cs_' not in site_name and
                     'hp_' not in site_name and
-                    not site_name.startswith(('chs_', 'jo_', 'ocellus_'))):
+                    not site_name.startswith(
+                        ('chs_', 'jo_', 'ocellus_', 'eq_'))):
                     continue
                 if parent_name not in bodies:
                     bodies[parent_name] = []
