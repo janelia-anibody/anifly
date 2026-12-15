@@ -378,7 +378,7 @@ def test_sites_match_base_model(xml_path):
     """
     Check that the full and simple models have the same sites.
 
-    The full model is built from the simple model and only add tendons and
+    The full model is built from the simple model and only adds tendons and
     actuators, so both models should have identical sites: the same names in the
     same order (i.e. the same site ids), on the same bodies, with the same
     position, orientation, size, type, group and colour. This catches e.g. a
