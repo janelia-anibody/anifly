@@ -11,7 +11,7 @@ Drosophila muscle actuation and sensory transduction_.
 
 Drag a model from the `assets` directory into [MuJoCo
 Studio](https://mujoco.readthedocs.io/en/stable/studio/index.html), or import it
-programmatically with MuJoCo 4.1+ using `MjModel.from_xml_path` or
+programmatically with MuJoCo 4.0+ using `MjModel.from_xml_path` or
 `MjSpec.from_file`.
 
 ## Model variants
