@@ -14,13 +14,13 @@ from mujoco import MjData, MjModel  # type: ignore
 _MASS = {"head": 0.15, "thorax": 0.34, "abdomen": 0.38, "leg": 0.0162, "wing": 0.008}
 
 root_dir = os.path.dirname(os.path.dirname(__file__))
-BASE_XML_PATH = os.path.join(root_dir, "assets/fruitfly.xml")
+BASE_XML_PATH = os.path.join(root_dir, "assets/female-simple.xml")
 XML_PATHS = [
-    os.path.join(root_dir, "assets/fruitfly.xml"),
-    os.path.join(root_dir, "assets/fruitfly-muscles.xml"),
+    os.path.join(root_dir, "assets/female-simple.xml"),
+    os.path.join(root_dir, "assets/female-full.xml"),
 ]
 MUSCLE_XML_PATHS = [
-    os.path.join(root_dir, "assets/fruitfly-muscles.xml"),
+    os.path.join(root_dir, "assets/female-full.xml"),
 ]
 
 
@@ -376,14 +376,14 @@ def _preview(names, limit=10):
 @pytest.mark.parametrize("xml_path", MUSCLE_XML_PATHS, ids=os.path.basename)
 def test_sites_match_base_model(xml_path):
     """
-    Check a muscle model has exactly the same sites as fruitfly.xml.
+    Check that the full and simple models have the same sites.
 
-    The muscle models are built from fruitfly.xml and only add tendons and
-    actuators, so all three models should have identical sites: the same
-    names in the same order (i.e. the same site ids), on the same bodies,
-    with the same position, orientation, size, type, group and colour.
-    This catches e.g. a kind of site that one build script writes to the
-    shared "include" files and the other one keeps inline.
+    The full model is built from the simple model and only add tendons and
+    actuators, so both models should have identical sites: the same names in the
+    same order (i.e. the same site ids), on the same bodies, with the same
+    position, orientation, size, type, group and colour. This catches e.g. a
+    kind of site that one build script writes to the shared "include" files and
+    the other one keeps inline.
     """
     base_name = os.path.basename(BASE_XML_PATH)
     base_names, base_props = _load_sites(BASE_XML_PATH)
