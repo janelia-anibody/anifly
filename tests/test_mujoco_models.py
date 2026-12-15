@@ -14,18 +14,18 @@ from mujoco import MjData, MjModel  # type: ignore
 _MASS = {"head": 0.15, "thorax": 0.34, "abdomen": 0.38, "leg": 0.0162, "wing": 0.008}
 
 root_dir = os.path.dirname(os.path.dirname(__file__))
-BASE_XML_PATH = os.path.join(root_dir, "fruitfly/assets/fruitfly.xml")
+BASE_XML_PATH = os.path.join(root_dir, "assets/fruitfly.xml")
 XML_PATHS = [
-    os.path.join(root_dir, "fruitfly/assets/fruitfly.xml"),
-    os.path.join(root_dir, "fruitfly/assets/fruitfly-muscles.xml"),
-    os.path.join(root_dir, "fruitfly/assets/fruitfly-muscles-no-includes.xml"),
+    os.path.join(root_dir, "assets/fruitfly.xml"),
+    os.path.join(root_dir, "assets/fruitfly-muscles.xml"),
+    os.path.join(root_dir, "assets/fruitfly-muscles-no-includes.xml"),
 ]
 MUSCLE_XML_PATHS = [
-    os.path.join(root_dir, "fruitfly/assets/fruitfly-muscles.xml"),
-    os.path.join(root_dir, "fruitfly/assets/fruitfly-muscles-no-includes.xml"),
+    os.path.join(root_dir, "assets/fruitfly-muscles.xml"),
+    os.path.join(root_dir, "assets/fruitfly-muscles-no-includes.xml"),
 ]
 JOINT_XML_PATHS = XML_PATHS + [
-    os.path.join(root_dir, "fruitfly/assets/fruitfly-simple.xml"),
+    os.path.join(root_dir, "assets/fruitfly-simple.xml"),
 ]
 
 

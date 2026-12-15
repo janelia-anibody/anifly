@@ -7,7 +7,7 @@ from pathlib import Path
 import numpy as np
 import pytest
 
-MESH_DIR = Path(__file__).parent.parent / "fruitfly" / "assets" / "meshes"
+MESH_DIR = Path(__file__).parent.parent / "assets" / "meshes"
 MESH_PATHS = sorted(MESH_DIR.glob("*.obj"))
 
 
