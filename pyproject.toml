@@ -1,0 +1,20 @@
+[project]
+name = "anifly"
+version = "0.1.0"
+description = "A biomechanical model of Drosophila melanogaster"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "mujoco>=4.1.0",
+    "mujoco-warp>=4.1.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "ruff>=0.17.7",
+    "ty>=1.4.0",
+]
+
+[tool.ruff]
+preview = true
