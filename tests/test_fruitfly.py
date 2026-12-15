@@ -6,7 +6,6 @@ import numpy as np
 import pytest
 
 import mujoco
-from dm_control import mjcf
 
 
 # Empirical masses, milligrams.
@@ -51,18 +50,18 @@ def test_compiles_and_steps(xml_path):
 def test_masses_close_to_real(xml_path):
     """Check model body part masses are within 2% of empirical fly masses."""
 
-    physics = mjcf.Physics.from_xml_path(xml_path)
+    model = mujoco.MjModel.from_xml_path(str(xml_path))
 
     model_mass = {}
-    model_mass['thorax'] = physics.named.model.body_mass['thorax']
-    model_mass['head'] = physics.named.model.body_subtreemass['head']
-    model_mass['abdomen'] = physics.named.model.body_subtreemass['abdomen']
+    model_mass['thorax'] = model.body('thorax').mass[0]
+    model_mass['head'] = model.body('head').subtreemass[0]
+    model_mass['abdomen'] = model.body('abdomen').subtreemass[0]
     model_mass['wing'] = 0
     for wing in ['wing_left', 'wing_right']:
-        model_mass['wing'] += physics.named.model.body_subtreemass[wing] / 2
+        model_mass['wing'] += model.body(wing).subtreemass[0] / 2
     model_mass['leg'] = 0
     for leg in [f'coxa_T{n}_{s}' for n in [1, 2, 3] for s in ['left', 'right']]:
-        model_mass['leg'] += physics.named.model.body_subtreemass[leg] / 6
+        model_mass['leg'] += model.body(leg).subtreemass[0] / 6
 
     for k in _MASS.keys():
         assert is_rel_close(_MASS[k] * 1e-3, model_mass[k], rel_tol=0.02)
