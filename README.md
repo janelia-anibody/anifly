@@ -17,9 +17,10 @@ programmatically with MuJoCo 4.0+ using `MjModel.from_xml_path` or
 ## Model variants
 
 `assets/female-full.xml` is our most detailed model of an adult female fruit
-fly, extending the _Drosophila_ whole-body physics model presented in
-[Vaxenburg et al. (2025)](https://doi.org/10.1038/s41586-025-09029-4) with
-body-wide mechanosensation, proprioception, and musculature.
+fly, extending the [_Drosophila_ whole-body physics
+model](https://github.com/TuragaLab/flybody) presented in [Vaxenburg et al.
+(2025)](https://doi.org/10.1038/s41586-025-09029-4) with body-wide
+mechanosensation, proprioception, and musculature.
 
 `assets/female-simple.xml` is a simplified version of the full model, controlled
 via actuators that apply torque at individual joints rather than muscles.
