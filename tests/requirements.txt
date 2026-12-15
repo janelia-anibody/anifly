@@ -1,6 +1,0 @@
-mujoco==3.3.2
-mujoco-mjx==3.3.2
-dm_control
-numpy
-jax
-pytest
