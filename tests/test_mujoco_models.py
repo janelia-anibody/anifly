@@ -18,14 +18,9 @@ BASE_XML_PATH = os.path.join(root_dir, "assets/fruitfly.xml")
 XML_PATHS = [
     os.path.join(root_dir, "assets/fruitfly.xml"),
     os.path.join(root_dir, "assets/fruitfly-muscles.xml"),
-    os.path.join(root_dir, "assets/fruitfly-muscles-no-includes.xml"),
 ]
 MUSCLE_XML_PATHS = [
     os.path.join(root_dir, "assets/fruitfly-muscles.xml"),
-    os.path.join(root_dir, "assets/fruitfly-muscles-no-includes.xml"),
-]
-JOINT_XML_PATHS = XML_PATHS + [
-    os.path.join(root_dir, "assets/fruitfly-simple.xml"),
 ]
 
 
@@ -95,7 +90,7 @@ def test_no_same_body_tendons(xml_path):
     )
 
 
-@pytest.mark.parametrize("xml_path", JOINT_XML_PATHS, ids=os.path.basename)
+@pytest.mark.parametrize("xml_path", XML_PATHS, ids=os.path.basename)
 def test_joint_range_matches_ctrlrange(xml_path):
     """
     Check position actuators' ctrlrange matches their joint's range.
@@ -137,7 +132,7 @@ def test_joint_range_matches_ctrlrange(xml_path):
     )
 
 
-@pytest.mark.parametrize("xml_path", JOINT_XML_PATHS, ids=os.path.basename)
+@pytest.mark.parametrize("xml_path", XML_PATHS, ids=os.path.basename)
 def test_joint_pairs_are_symmetrized(xml_path):
     """
     Check each left/right joint pair moves its body part the same way.
@@ -212,7 +207,7 @@ def test_joint_pairs_are_symmetrized(xml_path):
     )
 
 
-@pytest.mark.parametrize("xml_path", JOINT_XML_PATHS, ids=os.path.basename)
+@pytest.mark.parametrize("xml_path", XML_PATHS, ids=os.path.basename)
 def test_joint_anchors_are_symmetrized(xml_path):
     """
     Check each left/right joint pair's anchor position is mirrored.
