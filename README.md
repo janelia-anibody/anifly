@@ -2,8 +2,8 @@
 
 Fruit fly body models for the
 [MuJoCo](https://github.com/google-deepmind/mujoco) physics engine, to be
-described in the upcoming bioRxiv paper _Body-wide physics simulation of_
-Drosophila _muscle actuation and sensory transduction_.
+described in the upcoming bioRxiv paper _Body-wide physics simulation of
+Drosophila muscle actuation and sensory transduction_.
 
 ![](assets/header.png)
 
