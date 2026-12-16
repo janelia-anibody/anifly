@@ -32,7 +32,7 @@ are convenience models that include both a fly and a floor for it to stand on.
 
 If you use AniFly for published research, please cite:
 
-```
+```bibtex
 @unpublished{ellisjoyce2026bodywide,
   title={
     Body-wide physics simulation of \textit{Drosophila} muscle actuation and
