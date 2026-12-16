@@ -33,7 +33,7 @@ are convenience models that include both a fly and a floor for it to stand on.
 If you use AniFly for published research, please cite:
 
 ```
-@article{ellisjoyce2026bodywide,
+@unpublished{ellisjoyce2026bodywide,
   title={
     Body-wide physics simulation of \textit{Drosophila} muscle actuation and
     sensory transduction
@@ -46,11 +46,9 @@ If you use AniFly for published research, please cite:
     Brunton, B. and Macke, J. H. and Korff, W. and Johnson, R. and
     Turaga, S. C. and {the AniBody Project Team}
   },
-  journal={bioRxiv},
-  year={2026},
   note={
-    J. Ellis-Joyce, G. Both, M. Eberle, M. McGill, I. Siwanowicz, R. Vaxenburg,
-    and S. Tata Ramalingasetty contributed equally
+    In prep. J. Ellis-Joyce, G. Both, M. Eberle, M. McGill, I. Siwanowicz, R.
+    Vaxenburg, and S. Tata Ramalingasetty contributed equally
   }
 }
 ```
