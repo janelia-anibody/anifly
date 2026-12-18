@@ -1,7 +1,6 @@
 <mujoco>
   <site name="cs_T1_Ta3G^tarsus_T1_3_right%.001" class="camp_sens" pos="-0.00075917 -0.0094802 -0.00045559" quat="0.3886 0.094142 -0.045031 0.91548" size="0.00023768 0.00019055 0.00019055"/>
   <site name="cs_T1_Ta3G^tarsus_T1_3_right%.002" class="camp_sens" pos="0.00054746 -0.0094958 -0.00067275" quat="-0.23503 0.41862 -0.59662 0.64309" size="0.00023689 0.00018178 0.00018178"/>
-  <site name="mu_T1_ltm_A,mu_T1_ltm_B^p5^tarsus_T1_3_right" class="muscle" pos="0.00020197 -0.0089237 0.00093378"/>
   <site name="br_T1_tarsus_3_right_1146^tarsus_T1_3_right" class="bristle" pos="1.1612e-05 -0.007499 -0.0013228"/>
   <site name="br_T1_tarsus_3_right_1148^tarsus_T1_3_right" class="bristle" pos="-0.00074248 -0.0077705 -0.0011726"/>
   <site name="br_T1_tarsus_3_right_1150^tarsus_T1_3_right" class="bristle" pos="-0.0014639 -0.0081401 -0.00026259"/>

@@ -1,5 +1,4 @@
 <mujoco>
-  <site name="mu_T1_ltm_A,mu_T1_ltm_B^p6^tarsus_T1_4_left" class="muscle" pos="3.4176e-05 0.0075109 -0.00056003"/>
   <site name="br_T1_tarsus_4_left_1196^tarsus_T1_4_left" class="bristle" pos="0.00093146 0.006323 0.0015356"/>
   <site name="br_T1_tarsus_4_left_1198^tarsus_T1_4_left" class="bristle" pos="-0.0013348 0.0026592 0.00048877"/>
   <site name="br_T1_tarsus_4_left_1200^tarsus_T1_4_left" class="bristle" pos="-0.0016743 0.0045088 -0.00012981"/>

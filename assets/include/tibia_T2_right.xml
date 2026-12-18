@@ -4,13 +4,6 @@
   <site name="cs_T2_TiGV^tibia_T2_right%.003" class="camp_sens" pos="0.00050199 -0.013309 -0.0012852" quat="-0.91639 -0.36329 0.14956 -0.076682" size="0.00024798 0.0002063 0.00020631"/>
   <site name="cs_T2_TiGD^tibia_T2_right%.004" class="camp_sens" pos="0.0014692 -0.0082857 -0.00562" quat="0.062362 -0.027317 -0.9899 -0.12438" size="0.00025602 0.00021511 0.00021511"/>
   <site name="cs_T2_TiGD^tibia_T2_right%.005" class="camp_sens" pos="0.0021354 -0.0075978 -0.0055098" quat="-0.092615 -0.041758 -0.98961 -0.10179" size="0.00026123 0.00021511 0.00021511"/>
-  <site name="mu_T2_tae^org^tibia_T2_right" class="muscle" pos="-0.0013642 -0.035 -0.0029606"/>
-  <site name="mu_T2_taf^org^tibia_T2_right" class="muscle" pos="4.8181e-05 -0.040187 -0.0052957"/>
-  <site name="mu_T2_ltm_A^p0^tibia_T2_right" class="muscle" pos="0.0014001 -0.0011074 -0.0011998"/>
-  <site name="mu_T2_tie^ins^tibia_T2_right" class="muscle" pos="0.00023306 0.0018329 0.00041533"/>
-  <site name="mu_T2_tif,mu_T2_atif_A,mu_T2_atif_B^ins^tibia_T2_right" class="muscle" pos="0.0028957 -0.0024177 -0.00090405"/>
-  <site name="mu_T2_ltm_B^p0^tibia_T2_right" class="muscle" pos="0.00037698 -0.04096 -0.0026304"/>
-  <site name="mu_T2_ltm_B^org^tibia_T2_right" class="muscle" pos="-0.00041659 -0.016769 -0.0013998"/>
   <site name="br_T2_tibia_right_1586^tibia_T2_right" class="bristle" pos="-0.00072891 -0.061598 -0.0035216"/>
   <site name="br_T2_tibia_right_1588^tibia_T2_right" class="bristle" pos="0.0018102 -0.053368 -0.0045873"/>
   <site name="br_T2_tibia_right_1590^tibia_T2_right" class="bristle" pos="0.0014568 -0.062801 -0.0037086"/>

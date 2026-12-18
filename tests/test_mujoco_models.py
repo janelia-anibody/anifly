@@ -4,6 +4,7 @@ Tests for the MuJoCo models.
 
 import os
 from functools import cache
+from xml.etree import ElementTree
 
 import mujoco as mj
 import numpy as np
@@ -22,6 +23,7 @@ XML_PATHS = [
 MUSCLE_XML_PATHS = [
     os.path.join(root_dir, "assets/female-full.xml"),
 ]
+INCLUDE_DIR = os.path.join(root_dir, "assets/include")
 
 
 def is_rel_close(a, b, rel_tol):
@@ -376,31 +378,41 @@ def _preview(names, limit=10):
 @pytest.mark.parametrize("xml_path", MUSCLE_XML_PATHS, ids=os.path.basename)
 def test_sites_match_base_model(xml_path):
     """
-    Check that the full and simple models have the same sites.
+    Check that the full model has the sites of the simple model plus muscle sites.
 
-    The full model is built from the simple model and only adds tendons and
-    actuators, so both models should have identical sites: the same names in the
-    same order (i.e. the same site ids), on the same bodies, with the same
-    position, orientation, size, type, group and colour. This catches e.g. a
-    kind of site that one build script writes to the shared "include" files and
-    the other one keeps inline.
+    The full model differs from the simple model only by the muscle marker
+    ("mu_") sites, tendons and actuators. So the simple model should have no
+    "mu_" sites, and the other sites of the full model should be exactly those
+    of the simple model: the same names in the same order, on the same bodies,
+    with the same position, orientation, size, type, group and colour. This
+    catches e.g. a kind of site that one build script writes to the shared
+    "include" files and the other one keeps inline.
     """
     base_name = os.path.basename(BASE_XML_PATH)
     base_names, base_props = _load_sites(BASE_XML_PATH)
     names, props = _load_sites(xml_path)
 
+    base_mu_sites = [n for n in base_names if n.startswith("mu_")]
+    assert not base_mu_sites, (
+        f"{base_name} has {len(base_mu_sites)} muscle site(s): "
+        f"{_preview(base_mu_sites)}."
+    )
+
+    # Set the muscle sites aside: only the full model has them.
+    names = [n for n in names if not n.startswith("mu_")]
+
     missing = set(base_names) - set(names)
     extra = set(names) - set(base_names)
     assert not missing and not extra, (
-        f"Sites differ from {base_name}: "
+        f"Non-muscle sites differ from {base_name}: "
         f"{len(missing)} missing ({_preview(missing)}), "
         f"{len(extra)} extra ({_preview(extra)})."
     )
 
     reordered = [n for n, b in zip(names, base_names) if n != b]
     assert not reordered, (
-        f"Same sites as {base_name} but in a different order, "
-        f"{len(reordered)} site id(s) differ, first at site "
+        f"Same non-muscle sites as {base_name} but in a different order, "
+        f"{len(reordered)} position(s) differ, first at site "
         f'"{reordered[0]}".'
     )
 
@@ -417,4 +429,32 @@ def test_sites_match_base_model(xml_path):
         f"{len(mismatches)} site(s) differ from {base_name}: "
         + ", ".join(mismatches[:10])
         + (", ..." if len(mismatches) > 10 else "")
+    )
+
+
+def test_no_stray_include_files():
+    """
+    Check every "include" XML file is referenced by a model.
+
+    A file in the "include" directory that no model `<include>`s is left over
+    from an earlier build, e.g. for a body that no longer has any sites kept in
+    "include" files.
+    """
+    referenced = set()
+    for xml_path in XML_PATHS:
+        model_dir = os.path.dirname(xml_path)
+        for include in ElementTree.parse(xml_path).iter("include"):
+            referenced.add(
+                os.path.normpath(os.path.join(model_dir, include.attrib["file"]))
+            )
+
+    on_disk = {
+        os.path.normpath(os.path.join(INCLUDE_DIR, fname))
+        for fname in os.listdir(INCLUDE_DIR)
+        if fname.endswith(".xml")
+    }
+    stray = {os.path.basename(path) for path in on_disk - referenced}
+    assert not stray, (
+        f'{len(stray)} stray "include" file(s), not referenced by any model: '
+        f"{_preview(stray)}."
     )
