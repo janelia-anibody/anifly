@@ -643,7 +643,6 @@
           <geom name="rostrum_collision_left" class="collision" size="0.0028" fromto="-0.006125 0.03381 0 -0.01138 0.02515 -0.020412"/>
           <geom name="rostrum_collision" class="collision" type="ellipsoid" size="0.011812 0.019688 0.0105" pos="0 0.01925 0.00105" euler="0.1 0 0"/>
           <body name="haustellum" pos="0 0.035642 0" quat="0 0 -0.347 0.938">
-            <include file="include/haustellum.xml"/>
             <joint name="haustellum_abduct" range="-0.087266 0.087266"/>
             <joint name="haustellum" axis="1 0 0" range="-1.5935 0.7" springref="0.1"/>
             <geom name="haustellum_lower" material="lower" pos="-5.5412e-05 -0.00068831 -0.11444" quat="0.95103 0.3095 0.00029586 0.00012412" mesh="haustellum_lower"/>

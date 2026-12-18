@@ -5,7 +5,7 @@ Fruit fly body models for the
 described in the upcoming bioRxiv paper _Body-wide physics simulation of
 Drosophila muscle actuation and sensory transduction_.
 
-![](assets/header.png)
+![](header.png)
 
 ## Using AniFly
 

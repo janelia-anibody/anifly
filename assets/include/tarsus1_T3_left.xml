@@ -2,10 +2,6 @@
   <site name="cs_T3_Ta1S^tarsus_T3_1_left%.001" class="camp_sens" pos="0.0013579 0.007314 -0.0028464" quat="0.24486 0.62686 0.70172 0.23382" size="0.00025327 0.00019373 0.00019372"/>
   <site name="cs_T3_Ta1G^tarsus_T3_1_left%.001" class="camp_sens" pos="0.0012243 0.032444 0.00073384" quat="0.82067 0.030512 -0.56928 -0.038641" size="0.00019382 0.0001927 0.0001927"/>
   <site name="cs_T3_Ta1G^tarsus_T3_1_left%.004" class="camp_sens" pos="-0.00086298 0.032867 0.00031732" quat="0.82114 0.012611 -0.5683 -0.051042" size="0.00019382 0.00019343 0.00019342"/>
-  <site name="mu_T3_ltm_A,mu_T3_ltm_B^p3^tarsus_T3_1_left" class="muscle" pos="0.0003934 0.031075 -0.00089232"/>
-  <site name="mu_T3_ltm_A,mu_T3_ltm_B^p2^tarsus_T3_1_left" class="muscle" pos="0.00014225 -0.00027624 -0.0010632"/>
-  <site name="mu_T3_taf^ins^tarsus_T3_1_left" class="muscle" pos="9.5034e-05 0.0019703 0.00090984"/>
-  <site name="mu_T3_tae^ins^tarsus_T3_1_left" class="muscle" pos="0.00015285 -9.1682e-05 -0.002404"/>
   <site name="br_T3_tarsus_1_left_2880^tarsus_T3_1_left" class="bristle" pos="0.0018231 0.014358 0.00018431"/>
   <site name="br_T3_tarsus_1_left_2882^tarsus_T3_1_left" class="bristle" pos="0.0025536 0.0052443 -0.0021683"/>
   <site name="br_T3_tarsus_1_left_2884^tarsus_T3_1_left" class="bristle" pos="0.0023927 0.0082319 -0.0021033"/>

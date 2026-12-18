@@ -1,19 +1,4 @@
 <mujoco>
-  <site name="mu_T2_tf_A^org^coxa_T2_left" class="muscle" pos="0.019294 -0.0014866 -0.0025652"/>
-  <site name="mu_T2_tf_B^org^coxa_T2_left" class="muscle" pos="0.021877 0.00077413 0.0023323"/>
-  <site name="mu_T2_tf_C^org^coxa_T2_left" class="muscle" pos="0.020227 0.00039244 0.0037934"/>
-  <site name="mu_T2_tf_D^org^coxa_T2_left" class="muscle" pos="0.018601 -0.0007375 0.0055224"/>
-  <site name="mu_T2_atf_B^org^coxa_T2_left" class="muscle" pos="0.00036551 0.006524 0.0082848"/>
-  <site name="mu_T2_atf_B^p0^coxa_T2_left" class="muscle" pos="0.0045448 0.0076035 0.0029624"/>
-  <site name="mu_T2_atf_A^org^coxa_T2_left" class="muscle" pos="-0.00050465 0.00052321 0.0041243"/>
-  <site name="mu_T2_atf_C^org^coxa_T2_left" class="muscle" pos="-0.00056384 0.0020983 0.0063288"/>
-  <site name="mu_T2_atf_D^org^coxa_T2_left" class="muscle" pos="0.0085865 0.0023923 0.0072911"/>
-  <site name="mu_T2_spr_A^ins^coxa_T2_left" class="muscle" pos="0.0049585 0.00050832 0.0065751"/>
-  <site name="mu_T2_spr_B^ins^coxa_T2_left" class="muscle" pos="0.0050109 0.00056936 0.0080688"/>
-  <site name="mu_T2_sar^ins^coxa_T2_left" class="muscle" pos="0.0044182 -0.004431 -0.0041192"/>
-  <site name="mu_T2_spr_C^ins^coxa_T2_left" class="muscle" pos="0.0029391 -0.00062663 0.0064246"/>
-  <site name="mu_T2_sa_A^ins^coxa_T2_left" class="muscle" pos="-0.00052959 0.00052441 -0.0054743"/>
-  <site name="mu_T2_sa_B^ins^coxa_T2_left" class="muscle" pos="8.3974e-05 -0.00055945 -0.005366"/>
   <site name="br_T2_coxa_left_1298^coxa_T2_left" class="bristle" pos="-0.00018909 0.0088983 0.006589"/>
   <site name="br_T2_coxa_left_1300^coxa_T2_left" class="bristle" pos="0.0020447 0.0023085 -0.0078936"/>
   <site name="br_T2_coxa_left_1302^coxa_T2_left" class="bristle" pos="-0.0036521 0.0028216 -0.0064334"/>
@@ -25,12 +10,6 @@
   <site name="br_T2_coxa_left_1314^coxa_T2_left" class="bristle" pos="0.00021695 0.0044092 -0.0082071"/>
   <site name="br_T2_coxa_left_1316^coxa_T2_left" class="bristle" pos="-0.0023042 0.0043943 -0.0069672"/>
   <site name="br_T2_coxa_left_1318^coxa_T2_left" class="bristle" pos="0.0030922 0.0048586 -0.0075531"/>
-  <site name="mu_T2_te_D^org^coxa_T2_left" class="muscle" pos="0.0040207 -0.0029071 -0.004513"/>
-  <site name="mu_T2_te_C^org^coxa_T2_left" class="muscle" pos="0.0069593 -0.0023412 -0.0052008"/>
-  <site name="mu_T2_te_B^org^coxa_T2_left" class="muscle" pos="0.011727 -0.0032613 -0.0044106"/>
-  <site name="mu_T2_te_A^org^coxa_T2_left" class="muscle" pos="0.019427 -0.003139 -0.0014583"/>
-  <site name="mu_T2_te_A,mu_T2_te_B,mu_T2_te_C,mu_T2_te_D^p0^coxa_T2_left" class="muscle" pos="0.0014772 0.0055069 -0.0050133"/>
-  <site name="mu_T2_ste_B,mu_T2_ste_C,mu_T2_ste_D^p0^T2_coxa_left" class="muscle" pos="0.00040241 0.0055736 -0.0043085"/>
   <site name="hp_T2_CxHP4a_coxa_left^coxa_T2_left" class="hairplate" pos="0.001668 -0.00095929 0.0032936" quat="0.045683 -0.54911 -0.33681 -0.76351" size="0.00015065 0.00070859"/>
   <site name="hp_T2_CxHP4b_coxa_left^coxa_T2_left" class="hairplate" pos="0.0015095 -0.00096499 0.0036596" quat="-0.076793 -0.6183 -0.40169 0.67116" size="0.00015325 0.00070657"/>
   <site name="hp_T2_CxHP4c_coxa_left^coxa_T2_left" class="hairplate" pos="0.0012193 -0.0005633 0.0041339" quat="-0.18742 -0.47135 -0.51388 -0.69183" size="0.00015683 0.00070352"/>
