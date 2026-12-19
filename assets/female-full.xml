@@ -254,8 +254,7 @@
           </default>
         </default>
         <default class="bristle">
-          <geom size="0.0005"/>
-          <site group="5" size="0.0005" rgba="1 1 1 1"/>
+          <site group="5" size="0.0012" rgba="1 1 1 1"/>
         </default>
         <default class="eye_bristles">
           <geom material="eye_bristles"/>
