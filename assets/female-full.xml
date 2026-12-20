@@ -3215,6 +3215,7 @@
     <touch name="touch_tarsal_claw_T2_right" site="tarsal_claw_T2_right"/>
     <touch name="touch_tarsal_claw_T3_left" site="tarsal_claw_T3_left"/>
     <touch name="touch_tarsal_claw_T3_right" site="tarsal_claw_T3_right"/>
+    <include file="include/hair_plate_sensors.xml"/>
   </sensor>
 
 </mujoco>
