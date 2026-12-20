@@ -1,0 +1,8 @@
+<mujoco>
+  <jointpos joint="tibia_T1_left" name="feco_pos_tibia_T1_left"/>
+  <jointpos joint="tibia_T1_right" name="feco_pos_tibia_T1_right"/>
+  <jointpos joint="tibia_T2_left" name="feco_pos_tibia_T2_left"/>
+  <jointpos joint="tibia_T2_right" name="feco_pos_tibia_T2_right"/>
+  <jointpos joint="tibia_T3_left" name="feco_pos_tibia_T3_left"/>
+  <jointpos joint="tibia_T3_right" name="feco_pos_tibia_T3_right"/>
+</mujoco>
