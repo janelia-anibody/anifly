@@ -1,0 +1,290 @@
+<mujoco>
+  <force site="cscapanchor_trochanter_T1_left" name="cscf_trochanter_T1_left"/>
+  <torque site="cscapanchor_trochanter_T1_left" name="csct_trochanter_T1_left"/>
+  <user objtype="site" objname="cs_T1_TrG^trochanter_T1_left%.004" dim="1" needstage="acc" datatype="real" name="csc_cs_T1_TrG^trochanter_T1_left%.004"/>
+  <user objtype="site" objname="cs_T1_TrG^trochanter_T1_left%.005" dim="1" needstage="acc" datatype="real" name="csc_cs_T1_TrG^trochanter_T1_left%.005"/>
+  <user objtype="site" objname="cs_T1_TrG^trochanter_T1_left%.006" dim="1" needstage="acc" datatype="real" name="csc_cs_T1_TrG^trochanter_T1_left%.006"/>
+  <user objtype="site" objname="cs_T1_TrFP^trochanter_T1_left%.001" dim="1" needstage="acc" datatype="real" name="csc_cs_T1_TrFP^trochanter_T1_left%.001"/>
+  <user objtype="site" objname="cs_T1_TrFP^trochanter_T1_left%.002" dim="1" needstage="acc" datatype="real" name="csc_cs_T1_TrFP^trochanter_T1_left%.002"/>
+  <user objtype="site" objname="cs_T1_TrFP^trochanter_T1_left%.003" dim="1" needstage="acc" datatype="real" name="csc_cs_T1_TrFP^trochanter_T1_left%.003"/>
+  <user objtype="site" objname="cs_T1_TrFP^trochanter_T1_left%.012" dim="1" needstage="acc" datatype="real" name="csc_cs_T1_TrFP^trochanter_T1_left%.012"/>
+  <user objtype="site" objname="cs_T1_TrFP^trochanter_T1_left%.013" dim="1" needstage="acc" datatype="real" name="csc_cs_T1_TrFP^trochanter_T1_left%.013"/>
+  <user objtype="site" objname="cs_T1_TrFP^trochanter_T1_left%.014" dim="1" needstage="acc" datatype="real" name="csc_cs_T1_TrFP^trochanter_T1_left%.014"/>
+  <user objtype="site" objname="cs_T1_TrFP^trochanter_T1_left%.015" dim="1" needstage="acc" datatype="real" name="csc_cs_T1_TrFP^trochanter_T1_left%.015"/>
+  <user objtype="site" objname="cs_T1_TrFP^trochanter_T1_left%.016" dim="1" needstage="acc" datatype="real" name="csc_cs_T1_TrFP^trochanter_T1_left%.016"/>
+  <user objtype="site" objname="cs_T1_TrFA^trochanter_T1_left%.001" dim="1" needstage="acc" datatype="real" name="csc_cs_T1_TrFA^trochanter_T1_left%.001"/>
+  <user objtype="site" objname="cs_T1_TrFA^trochanter_T1_left%.002" dim="1" needstage="acc" datatype="real" name="csc_cs_T1_TrFA^trochanter_T1_left%.002"/>
+  <user objtype="site" objname="cs_T1_TrFA^trochanter_T1_left%.003" dim="1" needstage="acc" datatype="real" name="csc_cs_T1_TrFA^trochanter_T1_left%.003"/>
+  <user objtype="site" objname="cs_T1_TrFA^trochanter_T1_left%.004" dim="1" needstage="acc" datatype="real" name="csc_cs_T1_TrFA^trochanter_T1_left%.004"/>
+  <user objtype="site" objname="cs_T1_TrFA^trochanter_T1_left%.005" dim="1" needstage="acc" datatype="real" name="csc_cs_T1_TrFA^trochanter_T1_left%.005"/>
+  <force site="cscapanchor_trochanter_T1_right" name="cscf_trochanter_T1_right"/>
+  <torque site="cscapanchor_trochanter_T1_right" name="csct_trochanter_T1_right"/>
+  <user objtype="site" objname="cs_T1_TrG^trochanter_T1_right%.001" dim="1" needstage="acc" datatype="real" name="csc_cs_T1_TrG^trochanter_T1_right%.001"/>
+  <user objtype="site" objname="cs_T1_TrG^trochanter_T1_right%.002" dim="1" needstage="acc" datatype="real" name="csc_cs_T1_TrG^trochanter_T1_right%.002"/>
+  <user objtype="site" objname="cs_T1_TrG^trochanter_T1_right%.003" dim="1" needstage="acc" datatype="real" name="csc_cs_T1_TrG^trochanter_T1_right%.003"/>
+  <user objtype="site" objname="cs_T1_TrFP^trochanter_T1_right%.004" dim="1" needstage="acc" datatype="real" name="csc_cs_T1_TrFP^trochanter_T1_right%.004"/>
+  <user objtype="site" objname="cs_T1_TrFP^trochanter_T1_right%.005" dim="1" needstage="acc" datatype="real" name="csc_cs_T1_TrFP^trochanter_T1_right%.005"/>
+  <user objtype="site" objname="cs_T1_TrFP^trochanter_T1_right%.006" dim="1" needstage="acc" datatype="real" name="csc_cs_T1_TrFP^trochanter_T1_right%.006"/>
+  <user objtype="site" objname="cs_T1_TrFP^trochanter_T1_right%.007" dim="1" needstage="acc" datatype="real" name="csc_cs_T1_TrFP^trochanter_T1_right%.007"/>
+  <user objtype="site" objname="cs_T1_TrFP^trochanter_T1_right%.008" dim="1" needstage="acc" datatype="real" name="csc_cs_T1_TrFP^trochanter_T1_right%.008"/>
+  <user objtype="site" objname="cs_T1_TrFP^trochanter_T1_right%.009" dim="1" needstage="acc" datatype="real" name="csc_cs_T1_TrFP^trochanter_T1_right%.009"/>
+  <user objtype="site" objname="cs_T1_TrFP^trochanter_T1_right%.010" dim="1" needstage="acc" datatype="real" name="csc_cs_T1_TrFP^trochanter_T1_right%.010"/>
+  <user objtype="site" objname="cs_T1_TrFP^trochanter_T1_right%.011" dim="1" needstage="acc" datatype="real" name="csc_cs_T1_TrFP^trochanter_T1_right%.011"/>
+  <user objtype="site" objname="cs_T1_TrFA^trochanter_T1_right%.012" dim="1" needstage="acc" datatype="real" name="csc_cs_T1_TrFA^trochanter_T1_right%.012"/>
+  <user objtype="site" objname="cs_T1_TrFA^trochanter_T1_right%.013" dim="1" needstage="acc" datatype="real" name="csc_cs_T1_TrFA^trochanter_T1_right%.013"/>
+  <user objtype="site" objname="cs_T1_TrFA^trochanter_T1_right%.014" dim="1" needstage="acc" datatype="real" name="csc_cs_T1_TrFA^trochanter_T1_right%.014"/>
+  <user objtype="site" objname="cs_T1_TrFA^trochanter_T1_right%.015" dim="1" needstage="acc" datatype="real" name="csc_cs_T1_TrFA^trochanter_T1_right%.015"/>
+  <user objtype="site" objname="cs_T1_TrFA^trochanter_T1_right%.016" dim="1" needstage="acc" datatype="real" name="csc_cs_T1_TrFA^trochanter_T1_right%.016"/>
+  <force site="cscapanchor_trochanter_T2_left" name="cscf_trochanter_T2_left"/>
+  <torque site="cscapanchor_trochanter_T2_left" name="csct_trochanter_T2_left"/>
+  <user objtype="site" objname="cs_T2_TrG^trochanter_T2_left%.001" dim="1" needstage="acc" datatype="real" name="csc_cs_T2_TrG^trochanter_T2_left%.001"/>
+  <user objtype="site" objname="cs_T2_TrG^trochanter_T2_left%.005" dim="1" needstage="acc" datatype="real" name="csc_cs_T2_TrG^trochanter_T2_left%.005"/>
+  <user objtype="site" objname="cs_T2_TrG^trochanter_T2_left%.006" dim="1" needstage="acc" datatype="real" name="csc_cs_T2_TrG^trochanter_T2_left%.006"/>
+  <user objtype="site" objname="cs_T2_TrFP^trochanter_T2_left%.002" dim="1" needstage="acc" datatype="real" name="csc_cs_T2_TrFP^trochanter_T2_left%.002"/>
+  <user objtype="site" objname="cs_T2_TrFP^trochanter_T2_left%.003" dim="1" needstage="acc" datatype="real" name="csc_cs_T2_TrFP^trochanter_T2_left%.003"/>
+  <user objtype="site" objname="cs_T2_TrFP^trochanter_T2_left%.004" dim="1" needstage="acc" datatype="real" name="csc_cs_T2_TrFP^trochanter_T2_left%.004"/>
+  <user objtype="site" objname="cs_T2_TrFP^trochanter_T2_left%.011" dim="1" needstage="acc" datatype="real" name="csc_cs_T2_TrFP^trochanter_T2_left%.011"/>
+  <user objtype="site" objname="cs_T2_TrFP^trochanter_T2_left%.013" dim="1" needstage="acc" datatype="real" name="csc_cs_T2_TrFP^trochanter_T2_left%.013"/>
+  <user objtype="site" objname="cs_T2_TrFP^trochanter_T2_left%.014" dim="1" needstage="acc" datatype="real" name="csc_cs_T2_TrFP^trochanter_T2_left%.014"/>
+  <user objtype="site" objname="cs_T2_TrFP^trochanter_T2_left%.015" dim="1" needstage="acc" datatype="real" name="csc_cs_T2_TrFP^trochanter_T2_left%.015"/>
+  <user objtype="site" objname="cs_T2_TrFA^trochanter_T2_left%.001" dim="1" needstage="acc" datatype="real" name="csc_cs_T2_TrFA^trochanter_T2_left%.001"/>
+  <user objtype="site" objname="cs_T2_TrFA^trochanter_T2_left%.002" dim="1" needstage="acc" datatype="real" name="csc_cs_T2_TrFA^trochanter_T2_left%.002"/>
+  <user objtype="site" objname="cs_T2_TrFA^trochanter_T2_left%.003" dim="1" needstage="acc" datatype="real" name="csc_cs_T2_TrFA^trochanter_T2_left%.003"/>
+  <user objtype="site" objname="cs_T2_TrFA^trochanter_T2_left%.004" dim="1" needstage="acc" datatype="real" name="csc_cs_T2_TrFA^trochanter_T2_left%.004"/>
+  <user objtype="site" objname="cs_T2_TrFA^trochanter_T2_left%.005" dim="1" needstage="acc" datatype="real" name="csc_cs_T2_TrFA^trochanter_T2_left%.005"/>
+  <user objtype="site" objname="cs_T2_TrFP^trochanter_T2_left%.016" dim="1" needstage="acc" datatype="real" name="csc_cs_T2_TrFP^trochanter_T2_left%.016"/>
+  <force site="cscapanchor_trochanter_T2_right" name="cscf_trochanter_T2_right"/>
+  <torque site="cscapanchor_trochanter_T2_right" name="csct_trochanter_T2_right"/>
+  <user objtype="site" objname="cs_T2_TrG^trochanter_T2_right%.002" dim="1" needstage="acc" datatype="real" name="csc_cs_T2_TrG^trochanter_T2_right%.002"/>
+  <user objtype="site" objname="cs_T2_TrG^trochanter_T2_right%.003" dim="1" needstage="acc" datatype="real" name="csc_cs_T2_TrG^trochanter_T2_right%.003"/>
+  <user objtype="site" objname="cs_T2_TrG^trochanter_T2_right%.004" dim="1" needstage="acc" datatype="real" name="csc_cs_T2_TrG^trochanter_T2_right%.004"/>
+  <user objtype="site" objname="cs_T2_TrFP^trochanter_T2_right%.005" dim="1" needstage="acc" datatype="real" name="csc_cs_T2_TrFP^trochanter_T2_right%.005"/>
+  <user objtype="site" objname="cs_T2_TrFP^trochanter_T2_right%.006" dim="1" needstage="acc" datatype="real" name="csc_cs_T2_TrFP^trochanter_T2_right%.006"/>
+  <user objtype="site" objname="cs_T2_TrFP^trochanter_T2_right%.007" dim="1" needstage="acc" datatype="real" name="csc_cs_T2_TrFP^trochanter_T2_right%.007"/>
+  <user objtype="site" objname="cs_T2_TrFP^trochanter_T2_right%.008" dim="1" needstage="acc" datatype="real" name="csc_cs_T2_TrFP^trochanter_T2_right%.008"/>
+  <user objtype="site" objname="cs_T2_TrFP^trochanter_T2_right%.009" dim="1" needstage="acc" datatype="real" name="csc_cs_T2_TrFP^trochanter_T2_right%.009"/>
+  <user objtype="site" objname="cs_T2_TrFP^trochanter_T2_right%.010" dim="1" needstage="acc" datatype="real" name="csc_cs_T2_TrFP^trochanter_T2_right%.010"/>
+  <user objtype="site" objname="cs_T2_TrFP^trochanter_T2_right%.012" dim="1" needstage="acc" datatype="real" name="csc_cs_T2_TrFP^trochanter_T2_right%.012"/>
+  <user objtype="site" objname="cs_T2_TrFA^trochanter_T2_right%.013" dim="1" needstage="acc" datatype="real" name="csc_cs_T2_TrFA^trochanter_T2_right%.013"/>
+  <user objtype="site" objname="cs_T2_TrFA^trochanter_T2_right%.014" dim="1" needstage="acc" datatype="real" name="csc_cs_T2_TrFA^trochanter_T2_right%.014"/>
+  <user objtype="site" objname="cs_T2_TrFA^trochanter_T2_right%.015" dim="1" needstage="acc" datatype="real" name="csc_cs_T2_TrFA^trochanter_T2_right%.015"/>
+  <user objtype="site" objname="cs_T2_TrFA^trochanter_T2_right%.016" dim="1" needstage="acc" datatype="real" name="csc_cs_T2_TrFA^trochanter_T2_right%.016"/>
+  <user objtype="site" objname="cs_T2_TrFA^trochanter_T2_right%.017" dim="1" needstage="acc" datatype="real" name="csc_cs_T2_TrFA^trochanter_T2_right%.017"/>
+  <user objtype="site" objname="cs_T2_TrFP^trochanter_T2_right%.001" dim="1" needstage="acc" datatype="real" name="csc_cs_T2_TrFP^trochanter_T2_right%.001"/>
+  <force site="cscapanchor_trochanter_T3_left" name="cscf_trochanter_T3_left"/>
+  <torque site="cscapanchor_trochanter_T3_left" name="csct_trochanter_T3_left"/>
+  <user objtype="site" objname="cs_T3_TrG^trochanter_T3_left%.004" dim="1" needstage="acc" datatype="real" name="csc_cs_T3_TrG^trochanter_T3_left%.004"/>
+  <user objtype="site" objname="cs_T3_TrG^trochanter_T3_left%.005" dim="1" needstage="acc" datatype="real" name="csc_cs_T3_TrG^trochanter_T3_left%.005"/>
+  <user objtype="site" objname="cs_T3_TrG^trochanter_T3_left%.006" dim="1" needstage="acc" datatype="real" name="csc_cs_T3_TrG^trochanter_T3_left%.006"/>
+  <user objtype="site" objname="cs_T3_TrFP^trochanter_T3_left%.001" dim="1" needstage="acc" datatype="real" name="csc_cs_T3_TrFP^trochanter_T3_left%.001"/>
+  <user objtype="site" objname="cs_T3_TrFP^trochanter_T3_left%.002" dim="1" needstage="acc" datatype="real" name="csc_cs_T3_TrFP^trochanter_T3_left%.002"/>
+  <user objtype="site" objname="cs_T3_TrFP^trochanter_T3_left%.003" dim="1" needstage="acc" datatype="real" name="csc_cs_T3_TrFP^trochanter_T3_left%.003"/>
+  <user objtype="site" objname="cs_T3_TrFP^trochanter_T3_left%.012" dim="1" needstage="acc" datatype="real" name="csc_cs_T3_TrFP^trochanter_T3_left%.012"/>
+  <user objtype="site" objname="cs_T3_TrFP^trochanter_T3_left%.013" dim="1" needstage="acc" datatype="real" name="csc_cs_T3_TrFP^trochanter_T3_left%.013"/>
+  <user objtype="site" objname="cs_T3_TrFP^trochanter_T3_left%.014" dim="1" needstage="acc" datatype="real" name="csc_cs_T3_TrFP^trochanter_T3_left%.014"/>
+  <user objtype="site" objname="cs_T3_TrFP^trochanter_T3_left%.015" dim="1" needstage="acc" datatype="real" name="csc_cs_T3_TrFP^trochanter_T3_left%.015"/>
+  <user objtype="site" objname="cs_T3_TrFP^trochanter_T3_left%.016" dim="1" needstage="acc" datatype="real" name="csc_cs_T3_TrFP^trochanter_T3_left%.016"/>
+  <user objtype="site" objname="cs_T3_TrFA^trochanter_T3_left%.002" dim="1" needstage="acc" datatype="real" name="csc_cs_T3_TrFA^trochanter_T3_left%.002"/>
+  <user objtype="site" objname="cs_T3_TrFA^trochanter_T3_left%.003" dim="1" needstage="acc" datatype="real" name="csc_cs_T3_TrFA^trochanter_T3_left%.003"/>
+  <user objtype="site" objname="cs_T3_TrFA^trochanter_T3_left%.004" dim="1" needstage="acc" datatype="real" name="csc_cs_T3_TrFA^trochanter_T3_left%.004"/>
+  <user objtype="site" objname="cs_T3_TrFA^trochanter_T3_left%.005" dim="1" needstage="acc" datatype="real" name="csc_cs_T3_TrFA^trochanter_T3_left%.005"/>
+  <user objtype="site" objname="cs_T3_TrFA^trochanter_T3_left%.006" dim="1" needstage="acc" datatype="real" name="csc_cs_T3_TrFA^trochanter_T3_left%.006"/>
+  <force site="cscapanchor_trochanter_T3_right" name="cscf_trochanter_T3_right"/>
+  <torque site="cscapanchor_trochanter_T3_right" name="csct_trochanter_T3_right"/>
+  <user objtype="site" objname="cs_T3_TrG^trochanter_T3_right%.001" dim="1" needstage="acc" datatype="real" name="csc_cs_T3_TrG^trochanter_T3_right%.001"/>
+  <user objtype="site" objname="cs_T3_TrG^trochanter_T3_right%.002" dim="1" needstage="acc" datatype="real" name="csc_cs_T3_TrG^trochanter_T3_right%.002"/>
+  <user objtype="site" objname="cs_T3_TrG^trochanter_T3_right%.003" dim="1" needstage="acc" datatype="real" name="csc_cs_T3_TrG^trochanter_T3_right%.003"/>
+  <user objtype="site" objname="cs_T3_TrFP^trochanter_T3_right%.004" dim="1" needstage="acc" datatype="real" name="csc_cs_T3_TrFP^trochanter_T3_right%.004"/>
+  <user objtype="site" objname="cs_T3_TrFP^trochanter_T3_right%.005" dim="1" needstage="acc" datatype="real" name="csc_cs_T3_TrFP^trochanter_T3_right%.005"/>
+  <user objtype="site" objname="cs_T3_TrFP^trochanter_T3_right%.006" dim="1" needstage="acc" datatype="real" name="csc_cs_T3_TrFP^trochanter_T3_right%.006"/>
+  <user objtype="site" objname="cs_T3_TrFP^trochanter_T3_right%.007" dim="1" needstage="acc" datatype="real" name="csc_cs_T3_TrFP^trochanter_T3_right%.007"/>
+  <user objtype="site" objname="cs_T3_TrFP^trochanter_T3_right%.008" dim="1" needstage="acc" datatype="real" name="csc_cs_T3_TrFP^trochanter_T3_right%.008"/>
+  <user objtype="site" objname="cs_T3_TrFP^trochanter_T3_right%.009" dim="1" needstage="acc" datatype="real" name="csc_cs_T3_TrFP^trochanter_T3_right%.009"/>
+  <user objtype="site" objname="cs_T3_TrFP^trochanter_T3_right%.010" dim="1" needstage="acc" datatype="real" name="csc_cs_T3_TrFP^trochanter_T3_right%.010"/>
+  <user objtype="site" objname="cs_T3_TrFP^trochanter_T3_right%.011" dim="1" needstage="acc" datatype="real" name="csc_cs_T3_TrFP^trochanter_T3_right%.011"/>
+  <user objtype="site" objname="cs_T3_TrFA^trochanter_T3_right%.013" dim="1" needstage="acc" datatype="real" name="csc_cs_T3_TrFA^trochanter_T3_right%.013"/>
+  <user objtype="site" objname="cs_T3_TrFA^trochanter_T3_right%.014" dim="1" needstage="acc" datatype="real" name="csc_cs_T3_TrFA^trochanter_T3_right%.014"/>
+  <user objtype="site" objname="cs_T3_TrFA^trochanter_T3_right%.015" dim="1" needstage="acc" datatype="real" name="csc_cs_T3_TrFA^trochanter_T3_right%.015"/>
+  <user objtype="site" objname="cs_T3_TrFA^trochanter_T3_right%.016" dim="1" needstage="acc" datatype="real" name="csc_cs_T3_TrFA^trochanter_T3_right%.016"/>
+  <user objtype="site" objname="cs_T3_TrFA^trochanter_T3_right%.001" dim="1" needstage="acc" datatype="real" name="csc_cs_T3_TrFA^trochanter_T3_right%.001"/>
+  <force site="cscapanchor_femur_T1_left" name="cscf_femur_T1_left"/>
+  <torque site="cscapanchor_femur_T1_left" name="csct_femur_T1_left"/>
+  <user objtype="site" objname="cs_T1_FeS^femur_T1_left%.001" dim="1" needstage="acc" datatype="real" name="csc_cs_T1_FeS^femur_T1_left%.001"/>
+  <user objtype="site" objname="cs_T1_FeF^femur_T1_left%.001" dim="1" needstage="acc" datatype="real" name="csc_cs_T1_FeF^femur_T1_left%.001"/>
+  <user objtype="site" objname="cs_T1_FeF^femur_T1_left%.013" dim="1" needstage="acc" datatype="real" name="csc_cs_T1_FeF^femur_T1_left%.013"/>
+  <user objtype="site" objname="cs_T1_FeF^femur_T1_left%.014" dim="1" needstage="acc" datatype="real" name="csc_cs_T1_FeF^femur_T1_left%.014"/>
+  <user objtype="site" objname="cs_T1_FeF^femur_T1_left%.015" dim="1" needstage="acc" datatype="real" name="csc_cs_T1_FeF^femur_T1_left%.015"/>
+  <user objtype="site" objname="cs_T1_FeF^femur_T1_left%.016" dim="1" needstage="acc" datatype="real" name="csc_cs_T1_FeF^femur_T1_left%.016"/>
+  <user objtype="site" objname="cs_T1_FeF^femur_T1_left%.017" dim="1" needstage="acc" datatype="real" name="csc_cs_T1_FeF^femur_T1_left%.017"/>
+  <user objtype="site" objname="cs_T1_FeF^femur_T1_left%.018" dim="1" needstage="acc" datatype="real" name="csc_cs_T1_FeF^femur_T1_left%.018"/>
+  <user objtype="site" objname="cs_T1_FeF^femur_T1_left%.019" dim="1" needstage="acc" datatype="real" name="csc_cs_T1_FeF^femur_T1_left%.019"/>
+  <user objtype="site" objname="cs_T1_FeF^femur_T1_left%.020" dim="1" needstage="acc" datatype="real" name="csc_cs_T1_FeF^femur_T1_left%.020"/>
+  <user objtype="site" objname="cs_T1_FeF^femur_T1_left%.021" dim="1" needstage="acc" datatype="real" name="csc_cs_T1_FeF^femur_T1_left%.021"/>
+  <user objtype="site" objname="cs_T1_FeF^femur_T1_left%.022" dim="1" needstage="acc" datatype="real" name="csc_cs_T1_FeF^femur_T1_left%.022"/>
+  <force site="cscapanchor_femur_T1_right" name="cscf_femur_T1_right"/>
+  <torque site="cscapanchor_femur_T1_right" name="csct_femur_T1_right"/>
+  <user objtype="site" objname="cs_T1_FeS^femur_T1_right%" dim="1" needstage="acc" datatype="real" name="csc_cs_T1_FeS^femur_T1_right%"/>
+  <user objtype="site" objname="cs_T1_FeF^femur_T1_right%.002" dim="1" needstage="acc" datatype="real" name="csc_cs_T1_FeF^femur_T1_right%.002"/>
+  <user objtype="site" objname="cs_T1_FeF^femur_T1_right%.003" dim="1" needstage="acc" datatype="real" name="csc_cs_T1_FeF^femur_T1_right%.003"/>
+  <user objtype="site" objname="cs_T1_FeF^femur_T1_right%.004" dim="1" needstage="acc" datatype="real" name="csc_cs_T1_FeF^femur_T1_right%.004"/>
+  <user objtype="site" objname="cs_T1_FeF^femur_T1_right%.005" dim="1" needstage="acc" datatype="real" name="csc_cs_T1_FeF^femur_T1_right%.005"/>
+  <user objtype="site" objname="cs_T1_FeF^femur_T1_right%.006" dim="1" needstage="acc" datatype="real" name="csc_cs_T1_FeF^femur_T1_right%.006"/>
+  <user objtype="site" objname="cs_T1_FeF^femur_T1_right%.007" dim="1" needstage="acc" datatype="real" name="csc_cs_T1_FeF^femur_T1_right%.007"/>
+  <user objtype="site" objname="cs_T1_FeF^femur_T1_right%.008" dim="1" needstage="acc" datatype="real" name="csc_cs_T1_FeF^femur_T1_right%.008"/>
+  <user objtype="site" objname="cs_T1_FeF^femur_T1_right%.009" dim="1" needstage="acc" datatype="real" name="csc_cs_T1_FeF^femur_T1_right%.009"/>
+  <user objtype="site" objname="cs_T1_FeF^femur_T1_right%.010" dim="1" needstage="acc" datatype="real" name="csc_cs_T1_FeF^femur_T1_right%.010"/>
+  <user objtype="site" objname="cs_T1_FeF^femur_T1_right%.011" dim="1" needstage="acc" datatype="real" name="csc_cs_T1_FeF^femur_T1_right%.011"/>
+  <user objtype="site" objname="cs_T1_FeF^femur_T1_right%.012" dim="1" needstage="acc" datatype="real" name="csc_cs_T1_FeF^femur_T1_right%.012"/>
+  <force site="cscapanchor_femur_T2_left" name="cscf_femur_T2_left"/>
+  <torque site="cscapanchor_femur_T2_left" name="csct_femur_T2_left"/>
+  <user objtype="site" objname="cs_T2_FeS^femur_T2_left%.001" dim="1" needstage="acc" datatype="real" name="csc_cs_T2_FeS^femur_T2_left%.001"/>
+  <user objtype="site" objname="cs_T2_FeF^femur_T2_left%.001" dim="1" needstage="acc" datatype="real" name="csc_cs_T2_FeF^femur_T2_left%.001"/>
+  <user objtype="site" objname="cs_T2_FeF^femur_T2_left%.013" dim="1" needstage="acc" datatype="real" name="csc_cs_T2_FeF^femur_T2_left%.013"/>
+  <user objtype="site" objname="cs_T2_FeF^femur_T2_left%.014" dim="1" needstage="acc" datatype="real" name="csc_cs_T2_FeF^femur_T2_left%.014"/>
+  <user objtype="site" objname="cs_T2_FeF^femur_T2_left%.015" dim="1" needstage="acc" datatype="real" name="csc_cs_T2_FeF^femur_T2_left%.015"/>
+  <user objtype="site" objname="cs_T2_FeF^femur_T2_left%.016" dim="1" needstage="acc" datatype="real" name="csc_cs_T2_FeF^femur_T2_left%.016"/>
+  <user objtype="site" objname="cs_T2_FeF^femur_T2_left%.017" dim="1" needstage="acc" datatype="real" name="csc_cs_T2_FeF^femur_T2_left%.017"/>
+  <user objtype="site" objname="cs_T2_FeF^femur_T2_left%.018" dim="1" needstage="acc" datatype="real" name="csc_cs_T2_FeF^femur_T2_left%.018"/>
+  <user objtype="site" objname="cs_T2_FeF^femur_T2_left%.019" dim="1" needstage="acc" datatype="real" name="csc_cs_T2_FeF^femur_T2_left%.019"/>
+  <user objtype="site" objname="cs_T2_FeF^femur_T2_left%.020" dim="1" needstage="acc" datatype="real" name="csc_cs_T2_FeF^femur_T2_left%.020"/>
+  <user objtype="site" objname="cs_T2_FeF^femur_T2_left%.021" dim="1" needstage="acc" datatype="real" name="csc_cs_T2_FeF^femur_T2_left%.021"/>
+  <user objtype="site" objname="cs_T2_FeF^femur_T2_left%.022" dim="1" needstage="acc" datatype="real" name="csc_cs_T2_FeF^femur_T2_left%.022"/>
+  <force site="cscapanchor_femur_T2_right" name="cscf_femur_T2_right"/>
+  <torque site="cscapanchor_femur_T2_right" name="csct_femur_T2_right"/>
+  <user objtype="site" objname="cs_T2_FeS^femur_T2_right%" dim="1" needstage="acc" datatype="real" name="csc_cs_T2_FeS^femur_T2_right%"/>
+  <user objtype="site" objname="cs_T2_FeF^femur_T2_right%.002" dim="1" needstage="acc" datatype="real" name="csc_cs_T2_FeF^femur_T2_right%.002"/>
+  <user objtype="site" objname="cs_T2_FeF^femur_T2_right%.003" dim="1" needstage="acc" datatype="real" name="csc_cs_T2_FeF^femur_T2_right%.003"/>
+  <user objtype="site" objname="cs_T2_FeF^femur_T2_right%.004" dim="1" needstage="acc" datatype="real" name="csc_cs_T2_FeF^femur_T2_right%.004"/>
+  <user objtype="site" objname="cs_T2_FeF^femur_T2_right%.005" dim="1" needstage="acc" datatype="real" name="csc_cs_T2_FeF^femur_T2_right%.005"/>
+  <user objtype="site" objname="cs_T2_FeF^femur_T2_right%.006" dim="1" needstage="acc" datatype="real" name="csc_cs_T2_FeF^femur_T2_right%.006"/>
+  <user objtype="site" objname="cs_T2_FeF^femur_T2_right%.007" dim="1" needstage="acc" datatype="real" name="csc_cs_T2_FeF^femur_T2_right%.007"/>
+  <user objtype="site" objname="cs_T2_FeF^femur_T2_right%.008" dim="1" needstage="acc" datatype="real" name="csc_cs_T2_FeF^femur_T2_right%.008"/>
+  <user objtype="site" objname="cs_T2_FeF^femur_T2_right%.009" dim="1" needstage="acc" datatype="real" name="csc_cs_T2_FeF^femur_T2_right%.009"/>
+  <user objtype="site" objname="cs_T2_FeF^femur_T2_right%.010" dim="1" needstage="acc" datatype="real" name="csc_cs_T2_FeF^femur_T2_right%.010"/>
+  <user objtype="site" objname="cs_T2_FeF^femur_T2_right%.011" dim="1" needstage="acc" datatype="real" name="csc_cs_T2_FeF^femur_T2_right%.011"/>
+  <user objtype="site" objname="cs_T2_FeF^femur_T2_right%.012" dim="1" needstage="acc" datatype="real" name="csc_cs_T2_FeF^femur_T2_right%.012"/>
+  <force site="cscapanchor_femur_T3_left" name="cscf_femur_T3_left"/>
+  <torque site="cscapanchor_femur_T3_left" name="csct_femur_T3_left"/>
+  <user objtype="site" objname="cs_T3_FeS^femur_T3_left%.001" dim="1" needstage="acc" datatype="real" name="csc_cs_T3_FeS^femur_T3_left%.001"/>
+  <user objtype="site" objname="cs_T3_FeF^femur_T3_left%.001" dim="1" needstage="acc" datatype="real" name="csc_cs_T3_FeF^femur_T3_left%.001"/>
+  <user objtype="site" objname="cs_T3_FeF^femur_T3_left%.013" dim="1" needstage="acc" datatype="real" name="csc_cs_T3_FeF^femur_T3_left%.013"/>
+  <user objtype="site" objname="cs_T3_FeF^femur_T3_left%.014" dim="1" needstage="acc" datatype="real" name="csc_cs_T3_FeF^femur_T3_left%.014"/>
+  <user objtype="site" objname="cs_T3_FeF^femur_T3_left%.015" dim="1" needstage="acc" datatype="real" name="csc_cs_T3_FeF^femur_T3_left%.015"/>
+  <user objtype="site" objname="cs_T3_FeF^femur_T3_left%.016" dim="1" needstage="acc" datatype="real" name="csc_cs_T3_FeF^femur_T3_left%.016"/>
+  <user objtype="site" objname="cs_T3_FeF^femur_T3_left%.017" dim="1" needstage="acc" datatype="real" name="csc_cs_T3_FeF^femur_T3_left%.017"/>
+  <user objtype="site" objname="cs_T3_FeF^femur_T3_left%.018" dim="1" needstage="acc" datatype="real" name="csc_cs_T3_FeF^femur_T3_left%.018"/>
+  <user objtype="site" objname="cs_T3_FeF^femur_T3_left%.019" dim="1" needstage="acc" datatype="real" name="csc_cs_T3_FeF^femur_T3_left%.019"/>
+  <user objtype="site" objname="cs_T3_FeF^femur_T3_left%.020" dim="1" needstage="acc" datatype="real" name="csc_cs_T3_FeF^femur_T3_left%.020"/>
+  <user objtype="site" objname="cs_T3_FeF^femur_T3_left%.021" dim="1" needstage="acc" datatype="real" name="csc_cs_T3_FeF^femur_T3_left%.021"/>
+  <user objtype="site" objname="cs_T3_FeF^femur_T3_left%.022" dim="1" needstage="acc" datatype="real" name="csc_cs_T3_FeF^femur_T3_left%.022"/>
+  <force site="cscapanchor_femur_T3_right" name="cscf_femur_T3_right"/>
+  <torque site="cscapanchor_femur_T3_right" name="csct_femur_T3_right"/>
+  <user objtype="site" objname="cs_T3_FeS^femur_T3_right%" dim="1" needstage="acc" datatype="real" name="csc_cs_T3_FeS^femur_T3_right%"/>
+  <user objtype="site" objname="cs_T3_FeF^femur_T3_right%.002" dim="1" needstage="acc" datatype="real" name="csc_cs_T3_FeF^femur_T3_right%.002"/>
+  <user objtype="site" objname="cs_T3_FeF^femur_T3_right%.003" dim="1" needstage="acc" datatype="real" name="csc_cs_T3_FeF^femur_T3_right%.003"/>
+  <user objtype="site" objname="cs_T3_FeF^femur_T3_right%.004" dim="1" needstage="acc" datatype="real" name="csc_cs_T3_FeF^femur_T3_right%.004"/>
+  <user objtype="site" objname="cs_T3_FeF^femur_T3_right%.005" dim="1" needstage="acc" datatype="real" name="csc_cs_T3_FeF^femur_T3_right%.005"/>
+  <user objtype="site" objname="cs_T3_FeF^femur_T3_right%.006" dim="1" needstage="acc" datatype="real" name="csc_cs_T3_FeF^femur_T3_right%.006"/>
+  <user objtype="site" objname="cs_T3_FeF^femur_T3_right%.007" dim="1" needstage="acc" datatype="real" name="csc_cs_T3_FeF^femur_T3_right%.007"/>
+  <user objtype="site" objname="cs_T3_FeF^femur_T3_right%.008" dim="1" needstage="acc" datatype="real" name="csc_cs_T3_FeF^femur_T3_right%.008"/>
+  <user objtype="site" objname="cs_T3_FeF^femur_T3_right%.009" dim="1" needstage="acc" datatype="real" name="csc_cs_T3_FeF^femur_T3_right%.009"/>
+  <user objtype="site" objname="cs_T3_FeF^femur_T3_right%.010" dim="1" needstage="acc" datatype="real" name="csc_cs_T3_FeF^femur_T3_right%.010"/>
+  <user objtype="site" objname="cs_T3_FeF^femur_T3_right%.011" dim="1" needstage="acc" datatype="real" name="csc_cs_T3_FeF^femur_T3_right%.011"/>
+  <user objtype="site" objname="cs_T3_FeF^femur_T3_right%.012" dim="1" needstage="acc" datatype="real" name="csc_cs_T3_FeF^femur_T3_right%.012"/>
+  <force site="cscapanchor_tibia_T1_left" name="cscf_tibia_T1_left"/>
+  <torque site="cscapanchor_tibia_T1_left" name="csct_tibia_T1_left"/>
+  <user objtype="site" objname="cs_T1_TiGV^tibia_T1_left%.004" dim="1" needstage="acc" datatype="real" name="csc_cs_T1_TiGV^tibia_T1_left%.004"/>
+  <user objtype="site" objname="cs_T1_TiGV^tibia_T1_left%.005" dim="1" needstage="acc" datatype="real" name="csc_cs_T1_TiGV^tibia_T1_left%.005"/>
+  <user objtype="site" objname="cs_T1_TiGV^tibia_T1_left%.006" dim="1" needstage="acc" datatype="real" name="csc_cs_T1_TiGV^tibia_T1_left%.006"/>
+  <user objtype="site" objname="cs_T1_TiGD^tibia_T1_left%.001" dim="1" needstage="acc" datatype="real" name="csc_cs_T1_TiGD^tibia_T1_left%.001"/>
+  <user objtype="site" objname="cs_T1_TiGD^tibia_T1_left%.002" dim="1" needstage="acc" datatype="real" name="csc_cs_T1_TiGD^tibia_T1_left%.002"/>
+  <force site="cscapanchor_tibia_T1_right" name="cscf_tibia_T1_right"/>
+  <torque site="cscapanchor_tibia_T1_right" name="csct_tibia_T1_right"/>
+  <user objtype="site" objname="cs_T1_TiGV^tibia_T1_right%.001" dim="1" needstage="acc" datatype="real" name="csc_cs_T1_TiGV^tibia_T1_right%.001"/>
+  <user objtype="site" objname="cs_T1_TiGV^tibia_T1_right%.002" dim="1" needstage="acc" datatype="real" name="csc_cs_T1_TiGV^tibia_T1_right%.002"/>
+  <user objtype="site" objname="cs_T1_TiGV^tibia_T1_right%.003" dim="1" needstage="acc" datatype="real" name="csc_cs_T1_TiGV^tibia_T1_right%.003"/>
+  <user objtype="site" objname="cs_T1_TiGD^tibia_T1_right%.004" dim="1" needstage="acc" datatype="real" name="csc_cs_T1_TiGD^tibia_T1_right%.004"/>
+  <user objtype="site" objname="cs_T1_TiGD^tibia_T1_right%.005" dim="1" needstage="acc" datatype="real" name="csc_cs_T1_TiGD^tibia_T1_right%.005"/>
+  <force site="cscapanchor_tibia_T2_left" name="cscf_tibia_T2_left"/>
+  <torque site="cscapanchor_tibia_T2_left" name="csct_tibia_T2_left"/>
+  <user objtype="site" objname="cs_T2_TiGV^tibia_T2_left%.004" dim="1" needstage="acc" datatype="real" name="csc_cs_T2_TiGV^tibia_T2_left%.004"/>
+  <user objtype="site" objname="cs_T2_TiGV^tibia_T2_left%.005" dim="1" needstage="acc" datatype="real" name="csc_cs_T2_TiGV^tibia_T2_left%.005"/>
+  <user objtype="site" objname="cs_T2_TiGV^tibia_T2_left%.006" dim="1" needstage="acc" datatype="real" name="csc_cs_T2_TiGV^tibia_T2_left%.006"/>
+  <user objtype="site" objname="cs_T2_TiGD^tibia_T2_left%.001" dim="1" needstage="acc" datatype="real" name="csc_cs_T2_TiGD^tibia_T2_left%.001"/>
+  <user objtype="site" objname="cs_T2_TiGD^tibia_T2_left%.002" dim="1" needstage="acc" datatype="real" name="csc_cs_T2_TiGD^tibia_T2_left%.002"/>
+  <force site="cscapanchor_tibia_T2_right" name="cscf_tibia_T2_right"/>
+  <torque site="cscapanchor_tibia_T2_right" name="csct_tibia_T2_right"/>
+  <user objtype="site" objname="cs_T2_TiGV^tibia_T2_right%.001" dim="1" needstage="acc" datatype="real" name="csc_cs_T2_TiGV^tibia_T2_right%.001"/>
+  <user objtype="site" objname="cs_T2_TiGV^tibia_T2_right%.002" dim="1" needstage="acc" datatype="real" name="csc_cs_T2_TiGV^tibia_T2_right%.002"/>
+  <user objtype="site" objname="cs_T2_TiGV^tibia_T2_right%.003" dim="1" needstage="acc" datatype="real" name="csc_cs_T2_TiGV^tibia_T2_right%.003"/>
+  <user objtype="site" objname="cs_T2_TiGD^tibia_T2_right%.004" dim="1" needstage="acc" datatype="real" name="csc_cs_T2_TiGD^tibia_T2_right%.004"/>
+  <user objtype="site" objname="cs_T2_TiGD^tibia_T2_right%.005" dim="1" needstage="acc" datatype="real" name="csc_cs_T2_TiGD^tibia_T2_right%.005"/>
+  <force site="cscapanchor_tibia_T3_left" name="cscf_tibia_T3_left"/>
+  <torque site="cscapanchor_tibia_T3_left" name="csct_tibia_T3_left"/>
+  <user objtype="site" objname="cs_T3_TiGV^tibia_T3_left%.002" dim="1" needstage="acc" datatype="real" name="csc_cs_T3_TiGV^tibia_T3_left%.002"/>
+  <user objtype="site" objname="cs_T3_TiGD^tibia_T3_left%.001" dim="1" needstage="acc" datatype="real" name="csc_cs_T3_TiGD^tibia_T3_left%.001"/>
+  <user objtype="site" objname="cs_T3_TiGD^tibia_T3_left%.004" dim="1" needstage="acc" datatype="real" name="csc_cs_T3_TiGD^tibia_T3_left%.004"/>
+  <user objtype="site" objname="cs_T3_TiGV^tibia_T3_left%.003" dim="1" needstage="acc" datatype="real" name="csc_cs_T3_TiGV^tibia_T3_left%.003"/>
+  <user objtype="site" objname="cs_T3_TiGV^tibia_T3_left%.006" dim="1" needstage="acc" datatype="real" name="csc_cs_T3_TiGV^tibia_T3_left%.006"/>
+  <force site="cscapanchor_tibia_T3_right" name="cscf_tibia_T3_right"/>
+  <torque site="cscapanchor_tibia_T3_right" name="csct_tibia_T3_right"/>
+  <user objtype="site" objname="cs_T3_TiGV^tibia_T3_right%.001" dim="1" needstage="acc" datatype="real" name="csc_cs_T3_TiGV^tibia_T3_right%.001"/>
+  <user objtype="site" objname="cs_T3_TiGD^tibia_T3_right%.002" dim="1" needstage="acc" datatype="real" name="csc_cs_T3_TiGD^tibia_T3_right%.002"/>
+  <user objtype="site" objname="cs_T3_TiGD^tibia_T3_right%.003" dim="1" needstage="acc" datatype="real" name="csc_cs_T3_TiGD^tibia_T3_right%.003"/>
+  <user objtype="site" objname="cs_T3_TiGV^tibia_T3_right%.004" dim="1" needstage="acc" datatype="real" name="csc_cs_T3_TiGV^tibia_T3_right%.004"/>
+  <user objtype="site" objname="cs_T3_TiGV^tibia_T3_right%.005" dim="1" needstage="acc" datatype="real" name="csc_cs_T3_TiGV^tibia_T3_right%.005"/>
+  <force site="cscapanchor_tarsus1_T1_left" name="cscf_tarsus1_T1_left"/>
+  <torque site="cscapanchor_tarsus1_T1_left" name="csct_tarsus1_T1_left"/>
+  <user objtype="site" objname="cs_T1_Ta1G^tarsus_T1_1_left%.003" dim="1" needstage="acc" datatype="real" name="csc_cs_T1_Ta1G^tarsus_T1_1_left%.003"/>
+  <user objtype="site" objname="cs_T1_Ta1G^tarsus_T1_1_left%.004" dim="1" needstage="acc" datatype="real" name="csc_cs_T1_Ta1G^tarsus_T1_1_left%.004"/>
+  <user objtype="site" objname="cs_T1_Ta1S^tarsus_T1_1_left%.001" dim="1" needstage="acc" datatype="real" name="csc_cs_T1_Ta1S^tarsus_T1_1_left%.001"/>
+  <force site="cscapanchor_tarsus1_T1_right" name="cscf_tarsus1_T1_right"/>
+  <torque site="cscapanchor_tarsus1_T1_right" name="csct_tarsus1_T1_right"/>
+  <user objtype="site" objname="cs_T1_Ta1G^tarsus_T1_1_right%.001" dim="1" needstage="acc" datatype="real" name="csc_cs_T1_Ta1G^tarsus_T1_1_right%.001"/>
+  <user objtype="site" objname="cs_T1_Ta1G^tarsus_T1_1_right%.002" dim="1" needstage="acc" datatype="real" name="csc_cs_T1_Ta1G^tarsus_T1_1_right%.002"/>
+  <user objtype="site" objname="cs_T1_Ta1S^tarsus_T1_1_right%" dim="1" needstage="acc" datatype="real" name="csc_cs_T1_Ta1S^tarsus_T1_1_right%"/>
+  <force site="cscapanchor_tarsus1_T2_left" name="cscf_tarsus1_T2_left"/>
+  <torque site="cscapanchor_tarsus1_T2_left" name="csct_tarsus1_T2_left"/>
+  <user objtype="site" objname="cs_T2_Ta1S^tarsus_T2_1_left%.001" dim="1" needstage="acc" datatype="real" name="csc_cs_T2_Ta1S^tarsus_T2_1_left%.001"/>
+  <user objtype="site" objname="cs_T2_Ta1G^tarsus_T2_1_left%.001" dim="1" needstage="acc" datatype="real" name="csc_cs_T2_Ta1G^tarsus_T2_1_left%.001"/>
+  <user objtype="site" objname="cs_T2_Ta1G^tarsus_T2_1_left%.004" dim="1" needstage="acc" datatype="real" name="csc_cs_T2_Ta1G^tarsus_T2_1_left%.004"/>
+  <force site="cscapanchor_tarsus1_T2_right" name="cscf_tarsus1_T2_right"/>
+  <torque site="cscapanchor_tarsus1_T2_right" name="csct_tarsus1_T2_right"/>
+  <user objtype="site" objname="cs_T2_Ta1S^tarsus_T2_1_right%" dim="1" needstage="acc" datatype="real" name="csc_cs_T2_Ta1S^tarsus_T2_1_right%"/>
+  <user objtype="site" objname="cs_T2_Ta1G^tarsus_T2_1_right%.002" dim="1" needstage="acc" datatype="real" name="csc_cs_T2_Ta1G^tarsus_T2_1_right%.002"/>
+  <user objtype="site" objname="cs_T2_Ta1G^tarsus_T2_1_right%.003" dim="1" needstage="acc" datatype="real" name="csc_cs_T2_Ta1G^tarsus_T2_1_right%.003"/>
+  <force site="cscapanchor_tarsus1_T3_left" name="cscf_tarsus1_T3_left"/>
+  <torque site="cscapanchor_tarsus1_T3_left" name="csct_tarsus1_T3_left"/>
+  <user objtype="site" objname="cs_T3_Ta1S^tarsus_T3_1_left%.001" dim="1" needstage="acc" datatype="real" name="csc_cs_T3_Ta1S^tarsus_T3_1_left%.001"/>
+  <user objtype="site" objname="cs_T3_Ta1G^tarsus_T3_1_left%.001" dim="1" needstage="acc" datatype="real" name="csc_cs_T3_Ta1G^tarsus_T3_1_left%.001"/>
+  <user objtype="site" objname="cs_T3_Ta1G^tarsus_T3_1_left%.004" dim="1" needstage="acc" datatype="real" name="csc_cs_T3_Ta1G^tarsus_T3_1_left%.004"/>
+  <force site="cscapanchor_tarsus1_T3_right" name="cscf_tarsus1_T3_right"/>
+  <torque site="cscapanchor_tarsus1_T3_right" name="csct_tarsus1_T3_right"/>
+  <user objtype="site" objname="cs_T3_Ta1S^tarsus_T3_1_right%" dim="1" needstage="acc" datatype="real" name="csc_cs_T3_Ta1S^tarsus_T3_1_right%"/>
+  <user objtype="site" objname="cs_T3_Ta1G^tarsus_T3_1_right%.002" dim="1" needstage="acc" datatype="real" name="csc_cs_T3_Ta1G^tarsus_T3_1_right%.002"/>
+  <user objtype="site" objname="cs_T3_Ta1G^tarsus_T3_1_right%.003" dim="1" needstage="acc" datatype="real" name="csc_cs_T3_Ta1G^tarsus_T3_1_right%.003"/>
+  <force site="cscapanchor_tarsus3_T1_left" name="cscf_tarsus3_T1_left"/>
+  <torque site="cscapanchor_tarsus3_T1_left" name="csct_tarsus3_T1_left"/>
+  <user objtype="site" objname="cs_T1_Ta3G^tarsus_T1_3_left%.003" dim="1" needstage="acc" datatype="real" name="csc_cs_T1_Ta3G^tarsus_T1_3_left%.003"/>
+  <user objtype="site" objname="cs_T1_Ta3G^tarsus_T1_3_left%.004" dim="1" needstage="acc" datatype="real" name="csc_cs_T1_Ta3G^tarsus_T1_3_left%.004"/>
+  <force site="cscapanchor_tarsus3_T1_right" name="cscf_tarsus3_T1_right"/>
+  <torque site="cscapanchor_tarsus3_T1_right" name="csct_tarsus3_T1_right"/>
+  <user objtype="site" objname="cs_T1_Ta3G^tarsus_T1_3_right%.001" dim="1" needstage="acc" datatype="real" name="csc_cs_T1_Ta3G^tarsus_T1_3_right%.001"/>
+  <user objtype="site" objname="cs_T1_Ta3G^tarsus_T1_3_right%.002" dim="1" needstage="acc" datatype="real" name="csc_cs_T1_Ta3G^tarsus_T1_3_right%.002"/>
+  <force site="cscapanchor_tarsus3_T2_left" name="cscf_tarsus3_T2_left"/>
+  <torque site="cscapanchor_tarsus3_T2_left" name="csct_tarsus3_T2_left"/>
+  <user objtype="site" objname="cs_T2_Ta3G^tarsus_T2_3_left%.003" dim="1" needstage="acc" datatype="real" name="csc_cs_T2_Ta3G^tarsus_T2_3_left%.003"/>
+  <user objtype="site" objname="cs_T2_Ta3G^tarsus_T2_3_left%.004" dim="1" needstage="acc" datatype="real" name="csc_cs_T2_Ta3G^tarsus_T2_3_left%.004"/>
+  <force site="cscapanchor_tarsus3_T2_right" name="cscf_tarsus3_T2_right"/>
+  <torque site="cscapanchor_tarsus3_T2_right" name="csct_tarsus3_T2_right"/>
+  <user objtype="site" objname="cs_T2_Ta3G^tarsus_T2_3_right%.001" dim="1" needstage="acc" datatype="real" name="csc_cs_T2_Ta3G^tarsus_T2_3_right%.001"/>
+  <user objtype="site" objname="cs_T2_Ta3G^tarsus_T2_3_right%.002" dim="1" needstage="acc" datatype="real" name="csc_cs_T2_Ta3G^tarsus_T2_3_right%.002"/>
+  <force site="cscapanchor_tarsus3_T3_left" name="cscf_tarsus3_T3_left"/>
+  <torque site="cscapanchor_tarsus3_T3_left" name="csct_tarsus3_T3_left"/>
+  <user objtype="site" objname="cs_T3_Ta3G^tarsus_T3_3_left%.003" dim="1" needstage="acc" datatype="real" name="csc_cs_T3_Ta3G^tarsus_T3_3_left%.003"/>
+  <user objtype="site" objname="cs_T3_Ta3G^tarsus_T3_3_left%.004" dim="1" needstage="acc" datatype="real" name="csc_cs_T3_Ta3G^tarsus_T3_3_left%.004"/>
+  <force site="cscapanchor_tarsus3_T3_right" name="cscf_tarsus3_T3_right"/>
+  <torque site="cscapanchor_tarsus3_T3_right" name="csct_tarsus3_T3_right"/>
+  <user objtype="site" objname="cs_T3_Ta3G^tarsus_T3_3_right%.2" dim="1" needstage="acc" datatype="real" name="csc_cs_T3_Ta3G^tarsus_T3_3_right%.2"/>
+  <user objtype="site" objname="cs_T3_Ta3G^tarsus_T3_3_right%.1" dim="1" needstage="acc" datatype="real" name="csc_cs_T3_Ta3G^tarsus_T3_3_right%.1"/>
+</mujoco>
