@@ -4,7 +4,6 @@
   <site name="cs_T1_Ta5G^tarsus_T1_1_right%.003" class="camp_sens" pos="-0.00041749 -0.0077326 0.00091176" quat="0.69237 -0.15422 -0.70094 -0.074248" size="0.00012313 0.00012255 0.00012255"/>
   <site name="cs_T1_Ta5G^tarsus_T1_1_right%.004" class="camp_sens" pos="-0.00061131 -0.007749 0.00077786" quat="0.69765 -0.12827 -0.70323 -0.048017" size="0.00010022 9.8748e-05 9.8746e-05"/>
   <site name="chs_tarsal_tip^tarsal_claw_T1_right" class="gustatory" pos="0 -0.0103 -0.0006" size="0.001"/>
-  <site name="mu_T1_ltm_A,mu_T1_ltm_B^ins^tarsal_claw_T1_right" class="muscle" pos="5.3588e-05 -0.0066116 0.00025921"/>
   <site name="br_T1_tarsal_claw_right_1244^tarsal_claw_T1_right" class="bristle" pos="-0.00035671 -0.008552 -0.0023951"/>
   <site name="br_T1_tarsal_claw_right_1246^tarsal_claw_T1_right" class="bristle" pos="0.0015145 -0.0056733 -0.0014804"/>
   <site name="br_T1_tarsal_claw_right_1248^tarsal_claw_T1_right" class="bristle" pos="0.0010768 -0.0022918 -0.0012222"/>

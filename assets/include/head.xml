@@ -8,42 +8,6 @@
   <site name="ocellus_right^head" class="ocellus" pos="0.0040487 0.01318 0.03118" size="0.001"/>
   <site name="eq_condyle_head_right" class="neck" pos="0.0043398 0.00016088 -9.4183e-05" quat="-0.99396 -0.10978 0.00059099 6.5427e-05"/>
   <site name="eq_condyle_head_left" class="neck" pos="-0.0043395 0.00016314 -0.00010425" quat="-0.99396 -0.10978 0.00059099 6.5427e-05"/>
-  <site name="mu_ant_4b^org^head_right" class="muscle" pos="0.010354 0.034588 0.014139"/>
-  <site name="mu_ant_4b^org^head_left" class="muscle" pos="-0.010354 0.034588 0.014139"/>
-  <site name="mu_ant_4a^org^head_right" class="muscle" pos="0.011446 0.033346 0.012134"/>
-  <site name="mu_ant_4a^org^head_left" class="muscle" pos="-0.011446 0.033346 0.012134"/>
-  <site name="mu_ant_3c^org^head_right" class="muscle" pos="0.0097527 0.03158 0.006095"/>
-  <site name="mu_ant_3c^org^head_left" class="muscle" pos="-0.0097527 0.03158 0.006095"/>
-  <site name="mu_ant_3b^org^head_right" class="muscle" pos="0.0072188 0.033659 0.0049392"/>
-  <site name="mu_ant_3b^org^head_left" class="muscle" pos="-0.0072188 0.033659 0.0049392"/>
-  <site name="mu_ant_3a^org^head_right" class="muscle" pos="0.0048664 0.036068 0.005403"/>
-  <site name="mu_ant_3a^org^head_left" class="muscle" pos="-0.0048664 0.036068 0.005403"/>
-  <site name="mu_ant_2^org^head_right" class="muscle" pos="0.0036417 0.036854 0.0075029"/>
-  <site name="mu_ant_2^org^head_left" class="muscle" pos="-0.0036417 0.036854 0.0075029"/>
-  <site name="mu_ant_1^org^head_right" class="muscle" pos="0.0031961 0.03825 0.0092152"/>
-  <site name="mu_ant_1^org^head_left" class="muscle" pos="-0.0031961 0.03825 0.0092152"/>
-  <site name="mu_prob_2V_right^org^head" class="muscle" pos="0.014408 -0.00050012 -0.0061355"/>
-  <site name="mu_prob_2V_left^org^head" class="muscle" pos="-0.014408 -0.00050012 -0.0061355"/>
-  <site name="mu_prob_2D_right^org^head" class="muscle" pos="0.012885 -0.0006178 -0.0046276"/>
-  <site name="mu_prob_2D_left^org^head" class="muscle" pos="-0.012885 -0.0006178 -0.0046276"/>
-  <site name="mu_prob_1_right^p0^head" class="muscle" pos="0.0074052 0.0033351 -0.0070557"/>
-  <site name="mu_prob_1_left^p0^head" class="muscle" pos="-0.0074052 0.0033351 -0.0070557"/>
-  <site name="mu_prob_1_right^org^head" class="muscle" pos="0.018388 0.0043175 0.027853"/>
-  <site name="mu_prob_1_left^org^head" class="muscle" pos="-0.018388 0.0043175 0.027853"/>
-  <site name="mu_prob_9_right^org^head" class="muscle" pos="0.019983 0.031418 -0.024596"/>
-  <site name="mu_prob_9_left^org^head" class="muscle" pos="-0.019983 0.031418 -0.024596"/>
-  <site name="mu_VL2^ins^head_right" class="muscle" pos="0.001803 0.00094103 -0.00815"/>
-  <site name="mu_VL2^ins^head_left" class="muscle" pos="-0.001803 0.00094103 -0.00815"/>
-  <site name="mu_VL1^ins^head_right" class="muscle" pos="0.0035414 0.0030595 -0.0073248"/>
-  <site name="mu_VL1^ins^head_left" class="muscle" pos="-0.0035414 0.0030595 -0.0073248"/>
-  <site name="mu_TH1,mu_TH2,mu_OH1,mu_OH2,mu_OH3^ins^head_right" class="muscle" pos="0.0078558 -0.00043889 0.001708"/>
-  <site name="mu_TH1,mu_TH2,mu_OH1,mu_OH2,mu_OH3^ins^head_left" class="muscle" pos="-0.0078558 -0.00043889 0.001708"/>
-  <site name="mu_SC_CO_DV3^ins^head_right" class="muscle" pos="0.0072202 -0.0004572 0.00060409"/>
-  <site name="mu_SC_CO_DV3^ins^head_left" class="muscle" pos="-0.0072202 -0.0004572 0.00060409"/>
-  <site name="mu_SC_CO_DV2^ins^head_right" class="muscle" pos="0.0042443 -0.0028057 0.005736"/>
-  <site name="mu_SC_CO_DV2^ins^head_left" class="muscle" pos="-0.0042443 -0.0028057 0.005736"/>
-  <site name="mu_SC_CO_DV1^ins^head_right" class="muscle" pos="0.004222 -0.0027312 0.0054621"/>
-  <site name="mu_SC_CO_DV1^ins^head_left" class="muscle" pos="-0.004222 -0.0027312 0.0054621"/>
   <site name="br_head_3846^head" class="bristle" pos="0.027684 0.0019588 0.025227"/>
   <site name="br_head_3847^head" class="bristle" pos="-0.027684 0.0019588 0.025227"/>
   <site name="br_head_3848^head" class="bristle" pos="0.039654 -0.0014523 0.010103"/>

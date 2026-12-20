@@ -11,12 +11,6 @@
   <site name="cs_T2_FeF^femur_T2_right%.010" class="camp_sens" pos="-0.0038236 -0.0041565 0.0015784" quat="0.018031 -0.73731 -0.43867 -0.51343" size="0.00035125 0.00028679 0.00028679"/>
   <site name="cs_T2_FeF^femur_T2_right%.011" class="camp_sens" pos="-0.0042172 -0.0039063 -4.2543e-05" quat="0.41132 -0.37634 -0.1651 0.81358" size="0.00024952 0.00018301 0.00018301"/>
   <site name="cs_T2_FeF^femur_T2_right%.012" class="camp_sens" pos="-0.0040041 -0.0041291 0.00070715" quat="-0.38847 -0.58841 0.14314 0.69453" size="0.00025921 0.00020066 0.00020066"/>
-  <site name="mu_T2_atif_A^org^femur_T2_right" class="muscle" pos="0.028858 -0.036512 -0.012835"/>
-  <site name="mu_T2_atif_B^org^femur_T2_right" class="muscle" pos="0.028549 -0.040548 -0.02114"/>
-  <site name="mu_T2_frr^ins^femur_T2_right" class="muscle" pos="-0.0032417 -0.0002182 0.0020822"/>
-  <site name="mu_T2_ltm_A^org^femur_T2_right" class="muscle" pos="0.00018964 -0.0025822 0.002321"/>
-  <site name="mu_T2_tie^org^femur_T2_right" class="muscle" pos="0.0049292 -0.0019314 -0.0016953"/>
-  <site name="mu_T2_tif^org^femur_T2_right" class="muscle" pos="-0.0023325 -0.0040628 -0.0032467"/>
   <site name="br_T2_femur_right_1350^femur_T2_right" class="bristle" pos="0.0044783 0.0015491 0.00023774"/>
   <site name="br_T2_femur_right_1352^femur_T2_right" class="bristle" pos="0.0017279 -0.0094874 -0.006857"/>
   <site name="br_T2_femur_right_1354^femur_T2_right" class="bristle" pos="-0.00036104 -0.0083104 -0.0048457"/>
