@@ -5,13 +5,6 @@
   <site name="jo_pedicel^antenna_left" class="johnston" pos="-0.0039003 0.00399 -0.0041498" size="0.001"/>
   <site name="jo_arista^antenna_left" class="johnston" pos="-0.0063803 0.01372 -0.010399" size="0.001"/>
   <site name="jo_segment3^antenna_left" class="johnston" pos="-0.0049103 0.0049501 -0.0057098" size="0.001"/>
-  <site name="mu_ant_4b^ins^antenna_left" class="muscle" pos="-0.00018708 -0.0026178 -0.00084559"/>
-  <site name="mu_ant_4a^ins^antenna_left" class="muscle" pos="-0.00012608 -0.0025562 -0.00077752"/>
-  <site name="mu_ant_3c^ins^antenna_left" class="muscle" pos="0.00025174 0.00044302 -0.0032177"/>
-  <site name="mu_ant_3b^ins^antenna_left" class="muscle" pos="0.0002237 0.00077281 -0.0029632"/>
-  <site name="mu_ant_3a^ins^antenna_left" class="muscle" pos="0.00026065 0.0011613 -0.002637"/>
-  <site name="mu_ant_2^ins^antenna_left" class="muscle" pos="2.6325e-05 0.0022058 -0.00066357"/>
-  <site name="mu_ant_1^ins^antenna_left" class="muscle" pos="-0.00018601 -0.0025917 -0.00061416"/>
   <site name="br_antenna_5400^antenna_left" class="bristle" pos="-0.0050684 0.0013457 -0.0080117"/>
   <site name="br_antenna_5402^antenna_left" class="bristle" pos="-0.0066685 0.0074385 0.001018"/>
   <site name="br_antenna_5404^antenna_left" class="bristle" pos="-0.0088032 0.0056527 -0.0065974"/>
