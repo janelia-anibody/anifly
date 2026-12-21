@@ -828,6 +828,7 @@
             <geom name="femur_T1_left_body" pos="-0.023558 -0.077085 -0.022411" quat="0.61403 -0.24579 -0.44178 -0.60613" mesh="femur_T1_left_body"/>
             <geom name="femur_T1_left_body_collision" class="collision" size="0.0046828" fromto="0.0022 0.0035 -0.0025 0.021778 0.052042 -0.0055775"/>
             <geom name="femur_T1_left_black" class="weightless" material="black" pos="-0.023558 -0.077085 -0.022411" quat="0.61403 -0.24579 -0.44178 -0.60613" mesh="femur_T1_left_black"/>
+            <site name="cscapanchor_trochanter_T1_left" group="5"/>
             <body name="tibia_T1_left" pos="0.022924 0.054781 -0.0058711" quat="0.26292 -0.6607 -0.23027 -0.66432">
               <include file="include/tibia_T1_left.xml"/>
               <joint name="tibia_T1_left" class="extend_tibia"/>
@@ -839,6 +840,7 @@
               <geom name="hp_T1_TbHPb_tibia_left^tibia_T1_left" class="hairplate" size="7.3531e-05 0.00022252" material="TbHP" pos="-6.977e-05 0.0037245 0.00084533" quat="0.043675 0.28675 0.91915 0.26653"/>
               <geom name="hp_T1_TbHPc_tibia_left^tibia_T1_left" class="hairplate" size="9.31e-05 0.00043978" material="TbHP" pos="0.0029504 0.0087503 0.00069326" quat="-0.45107 0.59573 -0.58063 -0.3233"/>
               <geom name="hp_T1_TbHPd_tibia_left^tibia_T1_left" class="hairplate" size="7.912e-05 0.00037148" material="TbHP" pos="0.0011534 0.007895 0.00059117" quat="0.28138 -0.23416 -0.8648 -0.34368"/>
+              <site name="cscapanchor_femur_T1_left" group="5"/>
               <body name="tarsus1_T1_left" pos="0 0.049674 0" quat="0.98443 0.11783 0.054361 0.11856">
                 <include file="include/tarsus1_T1_left.xml"/>
                 <site name="tarsus1_T1_left"/>
@@ -846,12 +848,14 @@
                 <geom name="tarsus1_T1_left_body" pos="0.0038861 -0.0081979 -0.12352" quat="0.88949 0.42007 0.1562 -0.089149" mesh="tarsus_T1_1_left_body"/>
                 <geom name="tarsus1_T1_left_body_collision" class="collision" size="0.001696 0.0093579 0" fromto="0 0 0 0.0013824 0.020805 0.0017831"/>
                 <geom name="tarsus1_T1_left_black" class="weightless" material="black" pos="0.0038861 -0.0081979 -0.12352" quat="0.88949 0.42007 0.1562 -0.089149" mesh="tarsus_T1_1_left_black"/>
+                <site name="cscapanchor_tibia_T1_left" group="5"/>
                 <body name="tarsus2_T1_left" pos="0.0013824 0.020805 0.0017831" quat="0.98236 0.046475 -0.18112 0.0027418">
                   <include file="include/tarsus2_T1_left.xml"/>
                   <joint name="tarsus2_T1_left" class="extend_tarsal_segment"/>
                   <geom name="tarsus2_T1_left_body" pos="-0.04195 -0.04025 -0.11476" quat="0.86479 0.3556 0.30926 -0.17336" mesh="tarsus_T1_2_left_body"/>
                   <geom name="tarsus2_T1_left_body_collision" class="collision" size="0.00069782 0.0058565 0" fromto="0 0 0 0 0.014276 0"/>
                   <geom name="tarsus2_T1_left_black" class="weightless" material="black" pos="-0.04195 -0.04025 -0.11476" quat="0.86479 0.3556 0.30926 -0.17336" mesh="tarsus_T1_2_left_black"/>
+                  <site name="cscapanchor_tarsus1_T1_left" group="5"/>
                   <body name="tarsus3_T1_left" pos="0 0.014276 0" quat="0.99873 -0.024355 0.034472 -0.027412">
                     <include file="include/tarsus3_T1_left.xml"/>
                     <joint name="tarsus3_T1_left" class="extend_tarsal_segment"/>
@@ -864,6 +868,7 @@
                       <geom name="tarsus4_T1_left_body" pos="-0.011372 -0.048408 -0.12827" quat="0.87307 0.42843 0.20603 -0.10842" mesh="tarsus_T1_4_left_body"/>
                       <geom name="tarsus4_T1_left_body_collision" class="collision" size="0.00089392 0.002937 0" fromto="0 0 0 0 0.0081693 0"/>
                       <geom name="tarsus4_T1_left_black" class="weightless" material="black" pos="-0.011372 -0.048408 -0.12827" quat="0.87307 0.42843 0.20603 -0.10842" mesh="tarsus_T1_4_left_black"/>
+                      <site name="cscapanchor_tarsus3_T1_left" group="5"/>
                       <body name="tarsal_claw_T1_left" pos="0 0.0081693 0" quat="0.99535 0.023972 -0.093269 -0.002146">
                         <include file="include/tarsal_claw_T1_left.xml"/>
                         <joint name="tarsal_claw_T1_left" class="extend_tarsal_claw"/>
@@ -942,6 +947,7 @@
             <geom name="femur_T1_right_body" pos="0.023559 0.077085 0.022411" quat="0.24579 0.61403 -0.60613 0.44178" mesh="femur_T1_right_body"/>
             <geom name="femur_T1_right_body_collision" class="collision" size="0.0046829" fromto="-0.0022 -0.0035 0.0025 -0.021778 -0.052042 0.0055774"/>
             <geom name="femur_T1_right_black" class="weightless" material="black" pos="0.023559 0.077085 0.022411" quat="0.24579 0.61403 -0.60613 0.44178" mesh="femur_T1_right_black"/>
+            <site name="cscapanchor_trochanter_T1_right" group="5"/>
             <body name="tibia_T1_right" pos="-0.022924 -0.054781 0.0058709" quat="-0.26292 0.6607 0.23027 0.66432">
               <include file="include/tibia_T1_right.xml"/>
               <joint name="tibia_T1_right" class="extend_tibia"/>
@@ -953,6 +959,7 @@
               <geom name="hp_T1_TbHPb_tibia_right^tibia_T1_right" class="hairplate" size="7.3531e-05 0.00022252" material="TbHP" pos="6.9769e-05 -0.0037245 -0.00084533" quat="-0.28675 0.043675 0.26653 -0.91915"/>
               <geom name="hp_T1_TbHPc_tibia_right^tibia_T1_right" class="hairplate" size="9.31e-05 0.00043978" material="TbHP" pos="-0.0029504 -0.0087503 -0.00069326" quat="-0.59573 -0.45107 -0.3233 0.58063"/>
               <geom name="hp_T1_TbHPd_tibia_right^tibia_T1_right" class="hairplate" size="7.912e-05 0.00037148" material="TbHP" pos="-0.0011534 -0.0078949 -0.00059118" quat="0.23416 0.28138 -0.34367 0.8648"/>
+              <site name="cscapanchor_femur_T1_right" group="5"/>
               <body name="tarsus1_T1_right" pos="0 -0.049674 0" quat="-0.98443 -0.11783 -0.054361 -0.11855">
                 <include file="include/tarsus1_T1_right.xml"/>
                 <site name="tarsus1_T1_right"/>
@@ -960,12 +967,14 @@
                 <geom name="tarsus1_T1_right_body" pos="-0.0038876 0.0081983 0.12352" quat="-0.42007 0.88949 -0.089142 -0.1562" mesh="tarsus1_T1_right_body"/>
                 <geom name="tarsus1_T1_right_body_collision" class="collision" size="0.001696 0.0093581 0" fromto="0 0 0 -0.0013824 -0.020805 -0.0017831"/>
                 <geom name="tarsus1_T1_right_black" class="weightless" material="black" pos="-0.0038876 0.0081983 0.12352" quat="-0.42007 0.88949 -0.089142 -0.1562" mesh="tarsus1_T1_right_black"/>
+                <site name="cscapanchor_tibia_T1_right" group="5"/>
                 <body name="tarsus2_T1_right" pos="-0.0013824 -0.020805 -0.0017831" quat="-0.98236 -0.046475 0.18112 -0.0027414">
                   <include file="include/tarsus2_T1_right.xml"/>
                   <joint name="tarsus2_T1_right" class="extend_tarsal_segment"/>
                   <geom name="tarsus2_T1_right_body" pos="0.04195 0.04025 0.11476" quat="-0.3556 0.86479 -0.17335 -0.30926" mesh="tarsus_T1_2_right_body"/>
                   <geom name="tarsus2_T1_right_body_collision" class="collision" size="0.00069783 0.0058566 0" fromto="0 0 0 0 -0.014276 0"/>
                   <geom name="tarsus2_T1_right_black" class="weightless" material="black" pos="0.04195 0.04025 0.11476" quat="-0.3556 0.86479 -0.17335 -0.30926" mesh="tarsus_T1_2_right_black"/>
+                  <site name="cscapanchor_tarsus1_T1_right" group="5"/>
                   <body name="tarsus3_T1_right" pos="0 -0.014276 0" quat="-0.99873 0.024354 -0.034472 0.027411">
                     <include file="include/tarsus3_T1_right.xml"/>
                     <joint name="tarsus3_T1_right" class="extend_tarsal_segment"/>
@@ -978,6 +987,7 @@
                       <geom name="tarsus4_T1_right_body" pos="0.011372 0.048408 0.12827" quat="-0.42843 0.87307 -0.10842 -0.20603" mesh="tarsus_T1_4_right_body"/>
                       <geom name="tarsus4_T1_right_body_collision" class="collision" size="0.00089392 0.002937 0" fromto="0 0 0 0 -0.0081693 0"/>
                       <geom name="tarsus4_T1_right_black" class="weightless" material="black" pos="0.011372 0.048408 0.12827" quat="-0.42843 0.87307 -0.10842 -0.20603" mesh="tarsus_T1_4_right_black"/>
+                      <site name="cscapanchor_tarsus3_T1_right" group="5"/>
                       <body name="tarsal_claw_T1_right" pos="0 -0.0081693 0" quat="-0.99535 -0.023972 0.093269 0.0021461">
                         <include file="include/tarsal_claw_T1_right.xml"/>
                         <joint name="tarsal_claw_T1_right" class="extend_tarsal_claw"/>
@@ -1052,6 +1062,7 @@
             <geom name="femur_T2_left_body" pos="0.062226 -0.031835 -0.038754" quat="0.57142 0.2915 -0.34315 -0.68611" mesh="femur_T2_left_body"/>
             <geom name="femur_T2_left_body_collision" class="collision" size="0.0045898 0.028704 0" fromto="0 0 0 -0.038376 0.051298 0.020504"/>
             <geom name="femur_T2_left_black" class="weightless" material="black" pos="0.062226 -0.031835 -0.038754" quat="0.57142 0.2915 -0.34315 -0.68611" mesh="femur_T2_left_black"/>
+            <site name="cscapanchor_trochanter_T2_left" group="5"/>
             <body name="tibia_T2_left" pos="-0.039219 0.052426 0.020954" quat="0.55698 -0.49995 -0.3558 -0.55968">
               <include file="include/tibia_T2_left.xml"/>
               <joint name="tibia_T2_left" class="extend_tibia_T2"/>
@@ -1063,6 +1074,7 @@
               <geom name="hp_T2_TbHPb_tibia_left^tibia_T2_left" class="hairplate" size="5.0272e-05 0.00023752" material="TbHP" pos="-0.0032764 0.0033836 0.0011523" quat="-0.12948 0.69193 -0.71025 -0.004221"/>
               <geom name="hp_T2_TbHPc_tibia_left^tibia_T2_left" class="hairplate" size="4.9515e-05 0.00023905" material="TbHP" pos="-0.00088791 0.009554 0.00075241" quat="-0.43282 0.85223 -0.24962 -0.15513"/>
               <geom name="hp_T2_TbHPd_tibia_left^tibia_T2_left" class="hairplate" size="4.9181e-05 0.00023762" material="TbHP" pos="-0.0020538 0.0078291 0.0009312" quat="0.42151 -0.5757 -0.69575 -0.082697"/>
+              <site name="cscapanchor_femur_T2_left" group="5"/>
               <body name="tarsus1_T2_left" pos="0 0.068326 0" quat="0.91633 0.3923 -0.00055461 0.080222">
                 <include file="include/tarsus1_T2_left.xml"/>
                 <site name="tarsus1_T2_left"/>
@@ -1070,12 +1082,14 @@
                 <geom name="tarsus1_T2_left_body" pos="-0.019563 -0.018522 -0.092599" quat="0.74982 0.13803 0.31115 -0.56737" mesh="tarsus_T2_1_left_body"/>
                 <geom name="tarsus1_T2_left_body_collision" class="collision" size="0.0016455 0.015341 0" fromto="0 0 0 0 0.031419 0"/>
                 <geom name="tarsus1_T2_left_black" class="weightless" material="black" pos="-0.019563 -0.018522 -0.092599" quat="0.74982 0.13803 0.31115 -0.56737" mesh="tarsus_T2_1_left_black"/>
+                <site name="cscapanchor_tibia_T2_left" group="5"/>
                 <body name="tarsus2_T2_left" pos="0 0.031419 0" quat="0.99305 0.032903 -0.10564 0.040188">
                   <include file="include/tarsus2_T2_left.xml"/>
                   <joint name="tarsus2_T2_left" class="extend_tarsal_segment"/>
                   <geom name="tarsus2_T2_left_body" pos="-0.042375 -0.053239 -0.082591" quat="0.69348 0.064965 0.36398 -0.61838" mesh="tarsus_T2_2_left_body"/>
                   <geom name="tarsus2_T2_left_body_collision" class="collision" size="0.0014259 0.007987 0" fromto="0 0 0 0 0.018229 0"/>
                   <geom name="tarsus2_T2_left_black" class="weightless" material="black" pos="-0.042375 -0.053239 -0.082591" quat="0.69348 0.064965 0.36398 -0.61838" mesh="tarsus_T2_2_left_black"/>
+                  <site name="cscapanchor_tarsus1_T2_left" group="5"/>
                   <body name="tarsus3_T2_left" pos="0 0.018229 0" quat="0.99638 0.0048477 -0.084873 0.0018094">
                     <include file="include/tarsus3_T2_left.xml"/>
                     <joint name="tarsus3_T2_left" class="extend_tarsal_segment"/>
@@ -1088,6 +1102,7 @@
                       <geom name="tarsus4_T2_left_body" pos="-0.063642 -0.082855 -0.067872" quat="0.63433 -0.013792 0.44124 -0.63462" mesh="tarsus_T2_4_left_body"/>
                       <geom name="tarsus4_T2_left_body_collision" class="collision" size="0.00061205 0.0036847 0" fromto="0 0 0 0 0.0097462 0"/>
                       <geom name="tarsus4_T2_left_black" class="weightless" material="black" pos="-0.063642 -0.082855 -0.067872" quat="0.63433 -0.013792 0.44124 -0.63462" mesh="tarsus_T2_4_left_black"/>
+                      <site name="cscapanchor_tarsus3_T2_left" group="5"/>
                       <body name="tarsal_claw_T2_left" pos="0 0.0097462 0" quat="0.99654 0.063336 -0.016958 0.051078">
                         <include file="include/tarsal_claw_T2_left.xml"/>
                         <joint name="tarsal_claw_T2_left" class="extend_tarsal_claw"/>
@@ -1162,6 +1177,7 @@
             <geom name="femur_T2_right_body" pos="-0.062226 0.031835 0.038754" quat="-0.2915 0.57142 -0.68611 0.34316" mesh="femur_T2_right_body"/>
             <geom name="femur_T2_right_body_collision" class="collision" size="0.0045897 0.028698 0" fromto="0 0 0 0.038376 -0.051298 -0.020504"/>
             <geom name="femur_T2_right_black" class="weightless" material="black" pos="-0.062226 0.031835 0.038754" quat="-0.2915 0.57142 -0.68611 0.34316" mesh="femur_T2_right_black"/>
+            <site name="cscapanchor_trochanter_T2_right" group="5"/>
             <body name="tibia_T2_right" pos="0.039219 -0.052425 -0.020954" quat="-0.55698 0.49995 0.3558 0.55968">
               <include file="include/tibia_T2_right.xml"/>
               <joint name="tibia_T2_right" class="extend_tibia_T2"/>
@@ -1173,6 +1189,7 @@
               <geom name="hp_T2_TbHPb_tibia_right^tibia_T2_right" class="hairplate" size="5.0272e-05 0.00023752" material="TbHP" pos="0.0032764 -0.0033836 -0.0011523" quat="-0.69193 -0.12948 -0.004221 0.71025"/>
               <geom name="hp_T2_TbHPc_tibia_right^tibia_T2_right" class="hairplate" size="4.9515e-05 0.00023905" material="TbHP" pos="0.00088791 -0.009554 -0.00075241" quat="-0.85223 -0.43282 -0.15513 0.24962"/>
               <geom name="hp_T2_TbHPd_tibia_right^tibia_T2_right" class="hairplate" size="4.9181e-05 0.00023762" material="TbHP" pos="0.0020538 -0.0078291 -0.0009312" quat="0.5757 0.42151 -0.082698 0.69575"/>
+              <site name="cscapanchor_femur_T2_right" group="5"/>
               <body name="tarsus1_T2_right" pos="0 -0.068326 0" quat="-0.91633 -0.3923 0.00055319 -0.080223">
                 <include file="include/tarsus1_T2_right.xml"/>
                 <site name="tarsus1_T2_right"/>
@@ -1180,12 +1197,14 @@
                 <geom name="tarsus1_T2_right_body" pos="0.019563 0.018522 0.092599" quat="-0.13803 0.74982 -0.56737 -0.31115" mesh="tarsus_T2_1_right_body"/>
                 <geom name="tarsus1_T2_right_body_collision" class="collision" size="0.0016455 0.015341 0" fromto="0 0 0 0 -0.031419 0"/>
                 <geom name="tarsus1_T2_right_black" class="weightless" material="black" pos="0.019563 0.018522 0.092599" quat="-0.13803 0.74982 -0.56737 -0.31115" mesh="tarsus_T2_1_right_black"/>
+                <site name="cscapanchor_tibia_T2_right" group="5"/>
                 <body name="tarsus2_T2_right" pos="0 -0.031419 0" quat="-0.99305 -0.032903 0.10564 -0.040188">
                   <include file="include/tarsus2_T2_right.xml"/>
                   <joint name="tarsus2_T2_right" class="extend_tarsal_segment"/>
                   <geom name="tarsus2_T2_right_body" pos="0.042375 0.053238 0.082591" quat="-0.064965 0.69348 -0.61838 -0.36398" mesh="tarsus_T2_2_right_body"/>
                   <geom name="tarsus2_T2_right_body_collision" class="collision" size="0.0014259 0.0079869 0" fromto="0 0 0 0 -0.018229 0"/>
                   <geom name="tarsus2_T2_right_black" class="weightless" material="black" pos="0.042375 0.053238 0.082591" quat="-0.064965 0.69348 -0.61838 -0.36398" mesh="tarsus_T2_2_right_black"/>
+                  <site name="cscapanchor_tarsus1_T2_right" group="5"/>
                   <body name="tarsus3_T2_right" pos="0 -0.018229 0" quat="-0.99638 -0.0048469 0.084873 -0.0018091">
                     <include file="include/tarsus3_T2_right.xml"/>
                     <joint name="tarsus3_T2_right" class="extend_tarsal_segment"/>
@@ -1198,6 +1217,7 @@
                       <geom name="tarsus4_T2_right_body" pos="0.063642 0.082855 0.067873" quat="0.013791 0.63433 -0.63462 -0.44124" mesh="tarsus_T2_4_right_body"/>
                       <geom name="tarsus4_T2_right_body_collision" class="collision" size="0.00061205 0.0036848 0" fromto="0 0 0 0 -0.0097462 0"/>
                       <geom name="tarsus4_T2_right_black" class="weightless" material="black" pos="0.063642 0.082855 0.067873" quat="0.013791 0.63433 -0.63462 -0.44124" mesh="tarsus_T2_4_right_black"/>
+                      <site name="cscapanchor_tarsus3_T2_right" group="5"/>
                       <body name="tarsal_claw_T2_right" pos="0 -0.0097462 0" quat="-0.99654 -0.063336 0.016958 -0.051078">
                         <include file="include/tarsal_claw_T2_right.xml"/>
                         <joint name="tarsal_claw_T2_right" class="extend_tarsal_claw"/>
@@ -1272,6 +1292,7 @@
             <geom name="femur_T3_left_body" pos="0.073691 -0.026253 -0.035005" quat="0.81804 -0.16387 -0.36329 -0.4147" mesh="femur_T3_left_body"/>
             <geom name="femur_T3_left_body_collision" class="collision" size="0.004965" fromto="0.002 0.002 0.002 -0.059908 0.033447 -0.0033221"/>
             <geom name="femur_T3_left_black" class="weightless" material="black" pos="0.073691 -0.026253 -0.035005" quat="0.81804 -0.16387 -0.36329 -0.4147" mesh="femur_T3_left_black"/>
+            <site name="cscapanchor_trochanter_T3_left" group="5"/>
             <body name="tibia_T3_left" pos="-0.062575 0.033296 -0.0044643" quat="0.25022 -0.75479 -0.16919 0.58229">
               <include file="include/tibia_T3_left.xml"/>
               <joint name="tibia_T3_left" class="extend_tibia_T3"/>
@@ -1283,6 +1304,7 @@
               <geom name="hp_T3_TbHPb_tibia_left^tibia_T3_left" class="hairplate" size="6.8155e-05 0.00032392" material="TbHP" pos="-0.0043088 0.0043388 0.0013688" quat="0.8632 0.48516 -0.089282 0.10739"/>
               <geom name="hp_T3_TbHPc_tibia_left^tibia_T3_left" class="hairplate" size="7.8706e-05 0.00037635" material="TbHP" pos="-0.0028565 0.0086716 0.0019881" quat="0.53559 0.36186 -0.34821 0.67893"/>
               <geom name="hp_T3_TbHPd_tibia_left^tibia_T3_left" class="hairplate" size="7.7481e-05 0.00037683" material="TbHP" pos="-0.00089796 0.010142 0.002292" quat="0.76012 0.63641 0.056456 -0.1184"/>
+              <site name="cscapanchor_femur_T3_left" group="5"/>
               <body name="tarsus1_T3_left" pos="0 0.068553 0" quat="0.94029 0.33287 -0.050321 -0.050283">
                 <include file="include/tarsus1_T3_left.xml"/>
                 <site name="tarsus1_T3_left"/>
@@ -1290,12 +1312,14 @@
                 <geom name="tarsus1_T3_left_body" pos="0.020079 -0.089754 -0.1043" quat="0.25623 0.16324 0.17586 -0.93636" mesh="tarsus_T3_1_left_body"/>
                 <geom name="tarsus1_T3_left_body_collision" class="collision" size="0.0022093 0.014244 0" fromto="0 0 0 0 0.031785 0"/>
                 <geom name="tarsus1_T3_left_black" class="weightless" material="black" pos="0.020079 -0.089754 -0.1043" quat="0.25623 0.16324 0.17586 -0.93636" mesh="tarsus_T3_1_left_black"/>
+                <site name="cscapanchor_tibia_T3_left" group="5"/>
                 <body name="tarsus2_T3_left" pos="0 0.031785 0" quat="0.98955 0.0019576 -0.14187 -0.025512">
                   <include file="include/tarsus2_T3_left.xml"/>
                   <joint name="tarsus2_T3_left" class="extend_tarsal_segment"/>
                   <geom name="tarsus2_T3_left_body" pos="-0.0038263 -0.12154 -0.10615" quat="0.25281 0.023702 0.2127 -0.94355" mesh="tarsus_T3_2_left_body"/>
                   <geom name="tarsus2_T3_left_body_collision" class="collision" size="0.0015415 0.0080796 0" fromto="0 0 0 0 0.018472 0"/>
                   <geom name="tarsus2_T3_left_black" class="weightless" material="black" pos="-0.0038263 -0.12154 -0.10615" quat="0.25281 0.023702 0.2127 -0.94355" mesh="tarsus_T3_2_left_black"/>
+                  <site name="cscapanchor_tarsus1_T3_left" group="5"/>
                   <body name="tarsus3_T3_left" pos="0 0.018472 0" quat="0.98868 -0.026316 -0.14675 0.016737">
                     <include file="include/tarsus3_T3_left.xml"/>
                     <joint name="tarsus3_T3_left" class="extend_tarsal_segment"/>
@@ -1308,6 +1332,7 @@
                       <geom name="tarsus4_T3_left_body" pos="-0.04126 -0.13623 -0.119" quat="0.21624 -0.12447 0.3222 -0.9132" mesh="tarsus_T3_4_left_body"/>
                       <geom name="tarsus4_T3_left_body_collision" class="collision" size="0.00058914 0.0038283 0" fromto="0 0 0 0 0.0098315 0"/>
                       <geom name="tarsus4_T3_left_black" class="weightless" material="black" pos="-0.04126 -0.13623 -0.119" quat="0.21624 -0.12447 0.3222 -0.9132" mesh="tarsus_T3_4_left_black"/>
+                      <site name="cscapanchor_tarsus3_T3_left" group="5"/>
                       <body name="tarsal_claw_T3_left" pos="0 0.0098315 0" quat="0.99916 -0.0049726 0.040676 0.0011688">
                         <include file="include/tarsal_claw_T3_left.xml"/>
                         <joint name="tarsal_claw_T3_left" class="extend_tarsal_claw"/>
@@ -1382,6 +1407,7 @@
             <geom name="femur_T3_right_body" pos="-0.073691 0.026253 0.035004" quat="0.16387 0.81804 -0.41469 0.36329" mesh="femur_T3_right_body"/>
             <geom name="femur_T3_right_body_collision" class="collision" size="0.0049657" fromto="-0.002 -0.002 -0.002 0.059908 -0.033447 0.003322"/>
             <geom name="femur_T3_right_black" class="weightless" material="black" pos="-0.073691 0.026253 0.035004" quat="0.16387 0.81804 -0.41469 0.36329" mesh="femur_T3_right_black"/>
+            <site name="cscapanchor_trochanter_T3_right" group="5"/>
             <body name="tibia_T3_right" pos="0.062575 -0.033296 0.0044642" quat="-0.25021 0.75479 0.16919 -0.58229">
               <include file="include/tibia_T3_right.xml"/>
               <joint name="tibia_T3_right" class="extend_tibia_T3"/>
@@ -1393,6 +1419,7 @@
               <geom name="hp_T3_TbHPb_tibia_right^tibia_T3_right" class="hairplate" size="6.8155e-05 0.00032392" material="TbHP" pos="0.0043088 -0.0043388 -0.0013688" quat="-0.48516 0.8632 0.10739 0.089282"/>
               <geom name="hp_T3_TbHPc_tibia_right^tibia_T3_right" class="hairplate" size="7.8706e-05 0.00037635" material="TbHP" pos="0.0028565 -0.0086716 -0.0019881" quat="-0.36186 0.53559 0.67893 0.34821"/>
               <geom name="hp_T3_TbHPd_tibia_right^tibia_T3_right" class="hairplate" size="7.7481e-05 0.00037683" material="TbHP" pos="0.00089796 -0.010142 -0.002292" quat="-0.63641 0.76012 -0.1184 -0.056456"/>
+              <site name="cscapanchor_femur_T3_right" group="5"/>
               <body name="tarsus1_T3_right" pos="0 -0.068553 0" quat="-0.94029 -0.33287 0.050323 0.050281">
                 <include file="include/tarsus1_T3_right.xml"/>
                 <site name="tarsus1_T3_right"/>
@@ -1400,12 +1427,14 @@
                 <geom name="tarsus1_T3_right_body" pos="-0.020079 0.089754 0.1043" quat="-0.16324 0.25623 -0.93636 -0.17586" mesh="tarsus_T3_1_right_body"/>
                 <geom name="tarsus1_T3_right_body_collision" class="collision" size="0.0022097 0.014231 0" fromto="0 0 0 0 -0.031786 0"/>
                 <geom name="tarsus1_T3_right_black" class="weightless" material="black" pos="-0.020079 0.089754 0.1043" quat="-0.16324 0.25623 -0.93636 -0.17586" mesh="tarsus_T3_1_right_black"/>
+                <site name="cscapanchor_tibia_T3_right" group="5"/>
                 <body name="tarsus2_T3_right" pos="0 -0.031786 0" quat="-0.98955 -0.0019572 0.14187 0.025511">
                   <include file="include/tarsus2_T3_right.xml"/>
                   <joint name="tarsus2_T3_right" class="extend_tarsal_segment"/>
                   <geom name="tarsus2_T3_right_body" pos="0.0038266 0.12154 0.10615" quat="-0.023704 0.25281 -0.94355 -0.2127" mesh="tarsus_T3_2_right_body"/>
                   <geom name="tarsus2_T3_right_body_collision" class="collision" size="0.0015421 0.008075 0" fromto="0 0 0 0 -0.018472 0"/>
                   <geom name="tarsus2_T3_right_black" class="weightless" material="black" pos="0.0038266 0.12154 0.10615" quat="-0.023704 0.25281 -0.94355 -0.2127" mesh="tarsus_T3_2_right_black"/>
+                  <site name="cscapanchor_tarsus1_T3_right" group="5"/>
                   <body name="tarsus3_T3_right" pos="0 -0.018472 0" quat="-0.98868 0.026316 0.14675 -0.016736">
                     <include file="include/tarsus3_T3_right.xml"/>
                     <joint name="tarsus3_T3_right" class="extend_tarsal_segment"/>
@@ -1418,6 +1447,7 @@
                       <geom name="tarsus4_T3_right_body" pos="0.04126 0.13623 0.119" quat="0.12447 0.21624 -0.9132 -0.3222" mesh="tarsus_T3_4_right_body"/>
                       <geom name="tarsus4_T3_right_body_collision" class="collision" size="0.00058912 0.0038284 0" fromto="0 0 0 0 -0.0098315 0"/>
                       <geom name="tarsus4_T3_right_black" class="weightless" material="black" pos="0.04126 0.13623 0.119" quat="0.12447 0.21624 -0.9132 -0.3222" mesh="tarsus_T3_4_right_black"/>
+                      <site name="cscapanchor_tarsus3_T3_right" group="5"/>
                       <body name="tarsal_claw_T3_right" pos="0 -0.0098315 0" quat="-0.99916 0.004972 -0.040678 -0.0011703">
                         <include file="include/tarsal_claw_T3_right.xml"/>
                         <joint name="tarsal_claw_T3_right" class="extend_tarsal_claw"/>
@@ -1844,6 +1874,7 @@
     <touch name="touch_tarsal_claw_T3_left" site="tarsal_claw_T3_left"/>
     <touch name="touch_tarsal_claw_T3_right" site="tarsal_claw_T3_right"/>
     <include file="include/bristle_sensors.xml"/>
+    <include file="include/cs_sensors.xml"/>
     <include file="include/feco_sensors.xml"/>
     <include file="include/hair_plate_sensors.xml"/>
   </sensor>
