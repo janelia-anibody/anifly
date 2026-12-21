@@ -1845,6 +1845,7 @@
     <touch name="touch_tarsal_claw_T3_right" site="tarsal_claw_T3_right"/>
     <include file="include/bristle_sensors.xml"/>
     <include file="include/feco_sensors.xml"/>
+    <include file="include/hair_plate_sensors.xml"/>
   </sensor>
 
 </mujoco>
