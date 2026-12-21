@@ -254,8 +254,7 @@
           </default>
         </default>
         <default class="bristle">
-          <geom size="0.0005"/>
-          <site group="5" size="0.0005" rgba="1 1 1 1"/>
+          <site group="5" size="0.0012" rgba="1 1 1 1"/>
         </default>
         <default class="eye_bristles">
           <geom material="eye_bristles"/>
@@ -554,10 +553,168 @@
       <geom name="thorax_collision3" class="collision" type="ellipsoid" size="0.043989 0.02744 0.0087587" pos="-0.0085312 0 0.02231" quat="-0.98007 0 -0.19867 0"/>
       <geom name="thorax_collision4" class="collision" type="ellipsoid" size="0.037706 0.02352 0.0066885" pos="-0.0085312 0 0.017848" quat="-0.9922 0 -0.12467 0"/>
       <geom name="thorax_black" class="weightless" material="black" pos="-0.013811 -5.189e-07 -0.13386" quat="-0.70711 2.8965e-06 2.473e-06 0.70711" mesh="thorax_black"/>
+      <site name="mu_T1_se^org^thorax_right" class="muscle" pos="0.024571 -0.019903 -0.023858"/>
+      <site name="mu_T1_se^org^thorax_left" class="muscle" pos="0.024571 0.019903 -0.023858"/>
+      <site name="mu_T1_tte^p0^thorax_right" class="muscle" pos="0.025754 -0.017764 -0.024818"/>
+      <site name="mu_T1_tte^p0^thorax_left" class="muscle" pos="0.025754 0.017764 -0.024818"/>
+      <site name="mu_T1_tte^org^thorax_right" class="muscle" pos="0.041595 -0.032866 0.0060577"/>
+      <site name="mu_T1_tte^org^thorax_left" class="muscle" pos="0.041595 0.032866 0.0060577"/>
+      <site name="mu_T1_sa^org^thorax_right" class="muscle" pos="0.016524 -0.0048697 -0.029807"/>
+      <site name="mu_T1_sa^org^thorax_left" class="muscle" pos="0.016524 0.0048697 -0.029807"/>
+      <site name="mu_T1_spr_D^org^thorax_right" class="muscle" pos="0.025938 -0.026827 -0.015238"/>
+      <site name="mu_T1_spr_D^org^thorax_left" class="muscle" pos="0.025938 0.026827 -0.015238"/>
+      <site name="mu_T1_spr_C^org^thorax_right" class="muscle" pos="0.02327 -0.021527 -0.019822"/>
+      <site name="mu_T1_spr_C^org^thorax_left" class="muscle" pos="0.02327 0.021527 -0.019822"/>
+      <site name="mu_T1_spr_B^org^thorax_right" class="muscle" pos="0.020037 -0.017387 -0.023146"/>
+      <site name="mu_T1_spr_B^org^thorax_left" class="muscle" pos="0.020037 0.017387 -0.023146"/>
+      <site name="mu_T1_spr_A^org^thorax_right" class="muscle" pos="0.0167 -0.013886 -0.028973"/>
+      <site name="mu_T1_spr_A^org^thorax_left" class="muscle" pos="0.0167 0.013886 -0.028973"/>
+      <site name="mu_T1_sar_C^org^thorax_right" class="muscle" pos="0.021843 -0.00090659 -0.03278"/>
+      <site name="mu_T1_sar_C^org^thorax_left" class="muscle" pos="0.021843 0.00090659 -0.03278"/>
+      <site name="mu_T1_sar_B^org^thorax_right" class="muscle" pos="0.02828 -0.00065757 -0.029969"/>
+      <site name="mu_T1_sar_B^org^thorax_left" class="muscle" pos="0.02828 0.00065757 -0.029969"/>
+      <site name="mu_T1_sar_A^org^thorax_right" class="muscle" pos="0.023332 -0.00065758 -0.029969"/>
+      <site name="mu_T1_sar_A^org^thorax_left" class="muscle" pos="0.023332 0.00065758 -0.029969"/>
+      <site name="mu_T1_pra^org^thorax_right" class="muscle" pos="0.020001 -0.041453 -0.0066573"/>
+      <site name="mu_T1_pra^org^thorax_left" class="muscle" pos="0.020001 0.041453 -0.0066573"/>
+      <site name="mu_T1_tpp_E^org^thorax_right" class="muscle" pos="0.026713 -0.02522 -0.017049"/>
+      <site name="mu_T1_tpp_E^org^thorax_left" class="muscle" pos="0.026713 0.02522 -0.017049"/>
+      <site name="mu_T1_tpp_D^org^thorax_right" class="muscle" pos="0.028148 -0.029127 -0.014732"/>
+      <site name="mu_T1_tpp_D^org^thorax_left" class="muscle" pos="0.028148 0.029127 -0.014732"/>
+      <site name="mu_T1_tpp_C^org^thorax_right" class="muscle" pos="0.032617 -0.029887 -0.012206"/>
+      <site name="mu_T1_tpp_C^org^thorax_left" class="muscle" pos="0.032617 0.029887 -0.012206"/>
+      <site name="mu_T1_tpp_B^org^thorax_right" class="muscle" pos="0.045939 -0.021465 -0.00028428"/>
+      <site name="mu_T1_tpp_B^org^thorax_left" class="muscle" pos="0.045939 0.021465 -0.00028428"/>
+      <site name="mu_T1_tpp_B,mu_T1_tpp_C,mu_T1_tpp_D,mu_T1_tpp_E^p0^thorax_right" class="muscle" pos="0.034366 -0.023946 -0.019782"/>
+      <site name="mu_T1_tpp_B,mu_T1_tpp_C,mu_T1_tpp_D,mu_T1_tpp_E^p0^thorax_left" class="muscle" pos="0.034366 0.023946 -0.019782"/>
+      <site name="mu_T1_tpp_A^org^thorax_right" class="muscle" pos="0.041307 -0.018527 -0.011842"/>
+      <site name="mu_T1_tpp_A^org^thorax_left" class="muscle" pos="0.041307 0.018527 -0.011842"/>
+      <site name="mu_T2_sa_B^org^thorax_right" class="muscle" pos="-0.0053552 -0.0013336 -0.04363"/>
+      <site name="mu_T2_sa_B^org^thorax_left" class="muscle" pos="-0.0053552 0.0013336 -0.04363"/>
+      <site name="mu_T2_sa_A^org^thorax_right" class="muscle" pos="-0.010798 -0.0013791 -0.044592"/>
+      <site name="mu_T2_sa_A^org^thorax_left" class="muscle" pos="-0.010798 0.0013791 -0.044592"/>
+      <site name="mu_T2_spr_C^org^thorax_right" class="muscle" pos="-0.0086489 -0.0010079 -0.037318"/>
+      <site name="mu_T2_spr_C^org^thorax_left" class="muscle" pos="-0.0086489 0.0010079 -0.037318"/>
+      <site name="mu_T2_sar^org^thorax_right" class="muscle" pos="0.0038552 -0.00099119 -0.034089"/>
+      <site name="mu_T2_sar^org^thorax_left" class="muscle" pos="0.0038552 0.00099119 -0.034089"/>
+      <site name="mu_T2_spr_B^org^thorax_right" class="muscle" pos="-0.0059069 -0.0043616 -0.028876"/>
+      <site name="mu_T2_spr_B^org^thorax_left" class="muscle" pos="-0.0059069 0.0043616 -0.028876"/>
+      <site name="mu_T2_spr_A^org^thorax_right" class="muscle" pos="-0.0027552 -0.0033013 -0.028744"/>
+      <site name="mu_T2_spr_A^org^thorax_left" class="muscle" pos="-0.0027552 0.0033013 -0.028744"/>
+      <site name="mu_T2_ste_A^org^thorax_right" class="muscle" pos="-0.014976 -0.016872 -0.027218"/>
+      <site name="mu_T2_ste_A^org^thorax_left" class="muscle" pos="-0.014976 0.016872 -0.027218"/>
+      <site name="mu_T2_tte^p0^thorax_right" class="muscle" pos="-0.016943 -0.0097386 -0.045888"/>
+      <site name="mu_T2_tte^p0^thorax_left" class="muscle" pos="-0.016943 0.0097386 -0.045888"/>
+      <site name="mu_T2_tte^org^thorax_right" class="muscle" pos="0.0091613 -0.029929 0.032299"/>
+      <site name="mu_T2_tte^org^thorax_left" class="muscle" pos="0.0091613 0.029929 0.032299"/>
+      <site name="mu_T2_ptf^p0^thorax_right" class="muscle" pos="-0.01821 -0.020885 -0.041201"/>
+      <site name="mu_T2_ptf^p0^thorax_left" class="muscle" pos="-0.01821 0.020885 -0.041201"/>
+      <site name="mu_T2_ptf^org^thorax_right" class="muscle" pos="-0.0089635 -0.035011 -0.019641"/>
+      <site name="mu_T2_ptf^org^thorax_left" class="muscle" pos="-0.0089635 0.035011 -0.019641"/>
+      <site name="mu_T3_tte^p1^thorax_right" class="muscle" pos="-0.035652 -0.010234 -0.025794"/>
+      <site name="mu_T3_tte^p1^thorax_left" class="muscle" pos="-0.035652 0.010234 -0.025794"/>
+      <site name="mu_T3_tte^p0^thorax_right" class="muscle" pos="-0.046122 -0.018735 -0.010727"/>
+      <site name="mu_T3_tte^p0^thorax_left" class="muscle" pos="-0.046122 0.018735 -0.010727"/>
+      <site name="mu_T3_tte^org^thorax_right" class="muscle" pos="-0.049055 -0.018325 0.0019602"/>
+      <site name="mu_T3_tte^org^thorax_left" class="muscle" pos="-0.049055 0.018325 0.0019602"/>
+      <site name="mu_T3_ste^org^thorax_right" class="muscle" pos="-0.021663 -0.008807 -0.020609"/>
+      <site name="mu_T3_ste^org^thorax_left" class="muscle" pos="-0.021663 0.008807 -0.020609"/>
+      <site name="mu_T3_ptf_B^org^thorax_right" class="muscle" pos="-0.037786 -0.016513 -0.029683"/>
+      <site name="mu_T3_ptf_B^org^thorax_left" class="muscle" pos="-0.037786 0.016513 -0.029683"/>
+      <site name="mu_T3_ptf_A^org^thorax_right" class="muscle" pos="-0.039048 -0.015354 -0.023863"/>
+      <site name="mu_T3_ptf_A^org^thorax_left" class="muscle" pos="-0.039048 0.015354 -0.023863"/>
+      <site name="mu_T3_sa_B^org^thorax_right" class="muscle" pos="-0.037368 -0.0008823 -0.045718"/>
+      <site name="mu_T3_sa_B^org^thorax_left" class="muscle" pos="-0.037368 0.0008823 -0.045718"/>
+      <site name="mu_T3_sa_A^org^thorax_right" class="muscle" pos="-0.035213 -0.00057663 -0.043321"/>
+      <site name="mu_T3_sa_A^org^thorax_left" class="muscle" pos="-0.035213 0.00057663 -0.043321"/>
+      <site name="mu_T3_spr_B^org^thorax_right" class="muscle" pos="-0.036964 -0.0018793 -0.04274"/>
+      <site name="mu_T3_spr_B^org^thorax_left" class="muscle" pos="-0.036964 0.0018793 -0.04274"/>
+      <site name="mu_T3_spr_A^org^thorax_right" class="muscle" pos="-0.029319 -0.0031449 -0.029093"/>
+      <site name="mu_T3_spr_A^org^thorax_left" class="muscle" pos="-0.029319 0.0031449 -0.029093"/>
+      <site name="mu_T3_sar_C^org^thorax_right" class="muscle" pos="-0.026254 -0.0010793 -0.039499"/>
+      <site name="mu_T3_sar_C^org^thorax_left" class="muscle" pos="-0.026254 0.0010793 -0.039499"/>
+      <site name="mu_T3_sar_B^org^thorax_right" class="muscle" pos="-0.025975 -0.003464 -0.039435"/>
+      <site name="mu_T3_sar_B^org^thorax_left" class="muscle" pos="-0.025975 0.003464 -0.039435"/>
+      <site name="mu_T3_sar_A^org^thorax_right" class="muscle" pos="-0.025927 -0.0066153 -0.0394"/>
+      <site name="mu_T3_sar_A^org^thorax_left" class="muscle" pos="-0.025927 0.0066153 -0.0394"/>
+      <site name="mu_T3_pra^org^thorax_right" class="muscle" pos="-0.038456 -0.018584 -0.020666"/>
+      <site name="mu_T3_pra^org^thorax_left" class="muscle" pos="-0.038456 0.018584 -0.020666"/>
+      <site name="mu_VL2^org^thorax_right" class="muscle" pos="0.024884 -0.019882 -0.015618"/>
+      <site name="mu_VL2^org^thorax_left" class="muscle" pos="0.024884 0.019882 -0.015618"/>
+      <site name="mu_VL1^org^thorax_right" class="muscle" pos="0.025906 -0.021235 -0.013759"/>
+      <site name="mu_VL1^org^thorax_left" class="muscle" pos="0.025906 0.021235 -0.013759"/>
+      <site name="mu_TH2^org^thorax_right" class="muscle" pos="0.032838 -0.038667 0.0033545"/>
+      <site name="mu_TH2^org^thorax_left" class="muscle" pos="0.032838 0.038667 0.0033545"/>
+      <site name="mu_TH1^org^thorax_right" class="muscle" pos="0.031128 -0.038248 0.0090212"/>
+      <site name="mu_TH1^org^thorax_left" class="muscle" pos="0.031128 0.038248 0.0090212"/>
+      <site name="mu_SC_RO^org^thorax_right" class="muscle" pos="0.0215 -0.015867 -0.022493"/>
+      <site name="mu_SC_RO^org^thorax_left" class="muscle" pos="0.0215 0.015867 -0.022493"/>
+      <site name="mu_SC_RE^org^thorax_right" class="muscle" pos="0.023981 -0.018245 -0.017914"/>
+      <site name="mu_SC_RE^org^thorax_left" class="muscle" pos="0.023981 0.018245 -0.017914"/>
+      <site name="mu_OH3^org^thorax_right" class="muscle" pos="0.037616 -0.00047961 -0.0047021"/>
+      <site name="mu_OH3^org^thorax_left" class="muscle" pos="0.037616 0.00047961 -0.0047021"/>
+      <site name="mu_OH2^org^thorax_right" class="muscle" pos="0.036137 -0.0007167 -0.0048322"/>
+      <site name="mu_OH2^org^thorax_left" class="muscle" pos="0.036137 0.0007167 -0.0048322"/>
+      <site name="mu_OH1^org^thorax_right" class="muscle" pos="0.037809 -0.00060087 -0.0043572"/>
+      <site name="mu_OH1^org^thorax_left" class="muscle" pos="0.037809 0.00060087 -0.0043572"/>
+      <site name="mu_LEV^org^thorax_right" class="muscle" pos="0.044658 -0.014129 -0.0051079"/>
+      <site name="mu_LEV^org^thorax_left" class="muscle" pos="0.044658 0.014129 -0.0051079"/>
+      <site name="mu_DE2^org^thorax_right" class="muscle" pos="0.029152 -0.022139 -0.02306"/>
+      <site name="mu_DE2^org^thorax_left" class="muscle" pos="0.029152 0.022139 -0.02306"/>
+      <site name="mu_DE1^org^thorax_right" class="muscle" pos="0.028416 -0.020998 -0.024332"/>
+      <site name="mu_DE1^org^thorax_left" class="muscle" pos="0.028416 0.020998 -0.024332"/>
+      <site name="mu_AD^org^thorax_right" class="muscle" pos="0.044196 -0.010152 -0.0043843"/>
+      <site name="mu_AD^org^thorax_left" class="muscle" pos="0.044196 0.010152 -0.0043843"/>
+      <site name="mu_ABD^org^thorax_right" class="muscle" pos="0.044508 -0.030385 0.00084584"/>
+      <site name="mu_ABD^org^thorax_left" class="muscle" pos="0.044508 0.030385 0.00084584"/>
+      <site name="mu_T2_ste_D^org^thorax_right" class="muscle" pos="-0.00039396 -0.0088504 -0.023835"/>
+      <site name="mu_T2_ste_D^org^thorax_left" class="muscle" pos="-0.00039396 0.0088504 -0.023835"/>
+      <site name="mu_T2_ste_C^org^thorax_right" class="muscle" pos="-0.0058931 -0.009802 -0.026261"/>
+      <site name="mu_T2_ste_C^org^thorax_left" class="muscle" pos="-0.0058931 0.009802 -0.026261"/>
+      <site name="mu_T2_ste_B^org^thorax_right" class="muscle" pos="-0.009067 -0.011256 -0.027114"/>
+      <site name="mu_T2_ste_B^org^thorax_left" class="muscle" pos="-0.009067 0.011256 -0.027114"/>
       <geom name="cervical_sclerite_arm_right_body" class="neck" pos="-0.013811 -2.5324e-07 -0.13385" quat="0.70711 2.0718e-07 -7.2657e-07 -0.70711" mesh="cervical_sclerite_arm_right_body"/>
       <geom name="cervical_sclerite_right_body" class="neck" pos="-0.013811 -3.3547e-07 -0.13385" quat="0.70711 1.5489e-06 -2.6616e-06 -0.70711" mesh="cervical_sclerite_right_body"/>
       <geom name="cervical_sclerite_arm_left_body" class="neck" pos="-0.013811 5.5207e-07 -0.13385" quat="-0.70711 -9.5765e-07 3.4628e-07 0.70711" mesh="cervical_sclerite_arm_left_body"/>
       <geom name="cervical_sclerite_left_body" class="neck" pos="-0.013811 0 -0.13385" quat="-0.70711 -1.4443e-06 1.4191e-06 0.70711" mesh="cervical_sclerite_left_body"/>
+      <site name="mu_DE2^ins^cervical_sclerite_arm_right" class="muscle" pos="0.036329 -0.0082876 -0.02246"/>
+      <site name="mu_DE2^ins^cervical_sclerite_arm_left" class="muscle" pos="0.036329 0.0082876 -0.02246"/>
+      <site name="mu_DE1^ins^cervical_sclerite_arm_right" class="muscle" pos="0.036716 -0.0084519 -0.023017"/>
+      <site name="mu_DE1^ins^cervical_sclerite_arm_left" class="muscle" pos="0.036716 0.0084519 -0.023017"/>
+      <site name="mu_SC_RE^ins^cervical_sclerite_arm_right" class="muscle" pos="0.035422 -0.0087336 -0.021803"/>
+      <site name="mu_SC_RE^ins^cervical_sclerite_arm_left" class="muscle" pos="0.035422 0.0087336 -0.021803"/>
+      <site name="mu_VL2^p0^cervical_sclerite_right" class="muscle" pos="0.040845 -0.004035 -0.018239"/>
+      <site name="mu_VL2^p0^cervical_sclerite_left" class="muscle" pos="0.040845 0.004035 -0.018239"/>
+      <site name="mu_VL1^p0^cervical_sclerite_right" class="muscle" pos="0.042249 -0.0042096 -0.017336"/>
+      <site name="mu_VL1^p0^cervical_sclerite_left" class="muscle" pos="0.042249 0.0042096 -0.017336"/>
+      <site name="mu_TH1,mu_TH2,mu_OH1^p1^cervical_sclerite_right" class="muscle" pos="0.043416 -0.0074264 -0.0078083"/>
+      <site name="mu_TH1,mu_TH2,mu_OH1^p1^cervical_sclerite_left" class="muscle" pos="0.043416 0.0074264 -0.0078083"/>
+      <site name="mu_TH1,mu_TH2,mu_OH1^p0^cervical_sclerite_right" class="muscle" pos="0.039925 -0.01183 -0.0062935"/>
+      <site name="mu_TH1,mu_TH2,mu_OH1^p0^cervical_sclerite_left" class="muscle" pos="0.039925 0.01183 -0.0062935"/>
+      <site name="mu_SC_RO^ins^cervical_sclerite_right" class="muscle" pos="0.039148 -0.0051497 -0.020739"/>
+      <site name="mu_SC_RO^ins^cervical_sclerite_left" class="muscle" pos="0.039148 0.0051497 -0.020739"/>
+      <site name="mu_SC_CO_DV3^p0^cervical_sclerite_right" class="muscle" pos="0.044746 -0.0072978 -0.013591"/>
+      <site name="mu_SC_CO_DV3^p0^cervical_sclerite_left" class="muscle" pos="0.044746 0.0072978 -0.013591"/>
+      <site name="mu_SC_CO_DV3^org^cervical_sclerite_right" class="muscle" pos="0.036213 -0.014571 -0.019754"/>
+      <site name="mu_SC_CO_DV3^org^cervical_sclerite_left" class="muscle" pos="0.036213 0.014571 -0.019754"/>
+      <site name="mu_SC_CO_DV2^org^cervical_sclerite_right" class="muscle" pos="0.036214 -0.013264 -0.020104"/>
+      <site name="mu_SC_CO_DV2^org^cervical_sclerite_left" class="muscle" pos="0.036214 0.013264 -0.020104"/>
+      <site name="mu_SC_CO_DV1^org^cervical_sclerite_right" class="muscle" pos="0.03887 -0.0099187 -0.022047"/>
+      <site name="mu_SC_CO_DV1^org^cervical_sclerite_left" class="muscle" pos="0.03887 0.0099187 -0.022047"/>
+      <site name="mu_OH3^p0^cervical_sclerite_right" class="muscle" pos="0.045487 -0.0067901 -0.0085447"/>
+      <site name="mu_OH3^p0^cervical_sclerite_left" class="muscle" pos="0.045487 0.0067901 -0.0085447"/>
+      <site name="mu_OH2^p0^cervical_sclerite_right" class="muscle" pos="0.04406 -0.0072597 -0.0079708"/>
+      <site name="mu_OH2^p0^cervical_sclerite_left" class="muscle" pos="0.04406 0.0072597 -0.0079708"/>
+      <site name="mu_LEV^ins^cervical_sclerite_right" class="muscle" pos="0.037812 -0.013281 -0.014092"/>
+      <site name="mu_LEV^ins^cervical_sclerite_left" class="muscle" pos="0.037812 0.013281 -0.014092"/>
+      <site name="mu_AD^ins^cervical_sclerite_right" class="muscle" pos="0.034598 -0.015396 -0.013497"/>
+      <site name="mu_AD^ins^cervical_sclerite_left" class="muscle" pos="0.034598 0.015396 -0.013497"/>
+      <site name="mu_ABD^p1^cervical_sclerite_right" class="muscle" pos="0.04301 -0.0060871 -0.012593"/>
+      <site name="mu_ABD^p1^cervical_sclerite_left" class="muscle" pos="0.04301 0.0060871 -0.012593"/>
+      <site name="mu_ABD^p0^cervical_sclerite_right" class="muscle" pos="0.039129 -0.011999 -0.0096636"/>
+      <site name="mu_ABD^p0^cervical_sclerite_left" class="muscle" pos="0.039129 0.011999 -0.0096636"/>
+      <site name="mu_ABD^ins^cervical_sclerite_right" class="muscle" pos="0.045918 -0.0040522 -0.01449"/>
+      <site name="mu_ABD^ins^cervical_sclerite_left" class="muscle" pos="0.045918 0.0040522 -0.01449"/>
       <geom name="BRIDGE_body" class="neck" pos="-0.013811 0 -0.13385" quat="-0.70711 -1.2741e-07 1.5491e-07 0.70711" mesh="BRIDGE_body"/>
       <geom name="lateral_strut_right_body" class="neck" pos="-0.013811 0 -0.13385" quat="0.70711 -1.153e-07 2.7262e-07 -0.70711" mesh="lateral_strut_right_body"/>
       <geom name="lateral_strut_left_body" class="neck" pos="-0.013811 0 -0.13385" quat="-0.70711 1.2665e-07 -2.9699e-07 0.70711" mesh="lateral_strut_left_body"/>
@@ -612,6 +769,13 @@
             <geom name="arista_left_body" pos="-0.05981 -0.0079905 -0.14873" quat="0.8004 0.22477 2.3178e-06 -0.55573" mesh="arista_left_body"/>
             <geom name="arista_left_body_collision" class="collision" size="0.0022423" fromto="0 -0.002 0 0 0.027456 0"/>
           </body>
+          <site name="mu_ant_4b^ins^antenna_left" class="muscle" pos="-0.00018708 -0.0026178 -0.00084559"/>
+          <site name="mu_ant_4a^ins^antenna_left" class="muscle" pos="-0.00012608 -0.0025562 -0.00077752"/>
+          <site name="mu_ant_3c^ins^antenna_left" class="muscle" pos="0.00025174 0.00044302 -0.0032177"/>
+          <site name="mu_ant_3b^ins^antenna_left" class="muscle" pos="0.0002237 0.00077281 -0.0029632"/>
+          <site name="mu_ant_3a^ins^antenna_left" class="muscle" pos="0.00026065 0.0011613 -0.002637"/>
+          <site name="mu_ant_2^ins^antenna_left" class="muscle" pos="2.6325e-05 0.0022058 -0.00066357"/>
+          <site name="mu_ant_1^ins^antenna_left" class="muscle" pos="-0.00018601 -0.0025917 -0.00061416"/>
         </body>
         <body name="antenna_right" pos="0.0060081 0.037927 0.010958" quat="0.57108 0.55021 0.22551 0.56594">
           <include file="include/antenna_right.xml"/>
@@ -626,6 +790,13 @@
             <geom name="arista_right_body" pos="-0.05981 -0.0079909 0.14873" quat="2.5237e-06 0.55573 0.8004 -0.22477" mesh="arista_right_body"/>
             <geom name="arista_right_body_collision" class="collision" size="0.0022423" fromto="0 -0.002 0 0 0.027456 0"/>
           </body>
+          <site name="mu_ant_4b^ins^antenna_right" class="muscle" pos="0.00018708 0.0026178 0.00084559"/>
+          <site name="mu_ant_4a^ins^antenna_right" class="muscle" pos="0.00012609 0.0025562 0.00077751"/>
+          <site name="mu_ant_3c^ins^antenna_right" class="muscle" pos="-0.00025174 -0.00044301 0.0032177"/>
+          <site name="mu_ant_3b^ins^antenna_right" class="muscle" pos="-0.00022371 -0.00077281 0.0029632"/>
+          <site name="mu_ant_3a^ins^antenna_right" class="muscle" pos="-0.00026065 -0.0011613 0.002637"/>
+          <site name="mu_ant_2^ins^antenna_right" class="muscle" pos="-2.633e-05 -0.0022058 0.00066357"/>
+          <site name="mu_ant_1^ins^antenna_right" class="muscle" pos="0.00018602 0.0025917 0.00061416"/>
         </body>
         <body name="rostrum" pos="3.1104e-05 0.041967 -0.017373" quat="9.0329e-05 -0.00091045 -0.14914 0.98882">
           <include file="include/rostrum.xml"/>
@@ -635,25 +806,98 @@
           <geom name="rostrum_collision_left" class="collision" size="0.0028" fromto="-0.006125 0.03381 0 -0.01138 0.02515 -0.020412"/>
           <geom name="rostrum_collision" class="collision" type="ellipsoid" size="0.011812 0.019688 0.0105" pos="0 0.01925 0.00105" euler="0.1 0 0"/>
           <body name="haustellum" pos="0 0.035642 0" quat="0 0 -0.347 0.938">
-            <include file="include/haustellum.xml"/>
             <joint name="haustellum_abduct" range="-0.087266 0.087266"/>
             <joint name="haustellum" axis="1 0 0" range="-1.5935 0.7" springref="0.1"/>
             <geom name="haustellum_lower" material="lower" pos="-5.5412e-05 -0.00068831 -0.11444" quat="0.95103 0.3095 0.00029586 0.00012412" mesh="haustellum_lower"/>
             <geom name="haustellum_lower_collision" class="collision" type="capsule" size="0.007481 0.006615" pos="-4.8568e-06 0.013051 0.0016382" quat="0.42138 0.5682 -0.56776 0.42128"/>
+            <site name="mu_prob_7_right^org^haustellum" class="muscle" pos="0.0010241 0.0024359 -0.004205"/>
+            <site name="mu_prob_7_left^org^haustellum" class="muscle" pos="-0.0010301 0.002435 -0.004204"/>
+            <site name="mu_prob_6_right^org^haustellum" class="muscle" pos="0.0064209 0.00073825 -0.00095443"/>
+            <site name="mu_prob_6_left^org^haustellum" class="muscle" pos="-0.0064225 0.00073285 -0.00094831"/>
+            <site name="mu_prob_4_right^p3^haustellum" class="muscle" pos="0.01117 -0.0036278 0.0033997"/>
+            <site name="mu_prob_4_left^p3^haustellum" class="muscle" pos="-0.011164 -0.0036372 0.0034103"/>
+            <site name="mu_prob_4_right^p2^haustellum" class="muscle" pos="0.0096223 -0.0041037 0.0044979"/>
+            <site name="mu_prob_4_left^p2^haustellum" class="muscle" pos="-0.0096146 -0.0041117 0.004507"/>
+            <site name="mu_prob_4_right^p1^haustellum" class="muscle" pos="0.0087871 -0.0031794 0.0052064"/>
+            <site name="mu_prob_4_left^p1^haustellum" class="muscle" pos="-0.0087795 -0.0031868 0.0052148"/>
+            <site name="mu_prob_4_right^ins^haustellum" class="muscle" pos="0.011154 -0.0020673 0.0036128"/>
+            <site name="mu_prob_4_left^ins^haustellum" class="muscle" pos="-0.011149 -0.0020766 0.0036234"/>
+            <site name="mu_prob_3M_right^ins^haustellum" class="muscle" pos="0.0051497 0.0052057 0.0057326"/>
+            <site name="mu_prob_3M_left^ins^haustellum" class="muscle" pos="-0.0051486 0.0052014 0.0057375"/>
+            <site name="mu_prob_3L_right^ins^haustellum" class="muscle" pos="0.0066162 0.0041606 0.0078671"/>
+            <site name="mu_prob_3L_left^ins^haustellum" class="muscle" pos="-0.0066122 0.0041551 0.0078734"/>
+            <site name="mu_prob_2V_right^p0^haustellum" class="muscle" pos="0.0088046 -0.0010256 0.0025494"/>
+            <site name="mu_prob_2V_left^p0^haustellum" class="muscle" pos="-0.0088013 -0.001033 0.0025578"/>
+            <site name="mu_prob_2V_right^ins^haustellum" class="muscle" pos="0.0062135 0.0049941 0.004601"/>
+            <site name="mu_prob_2V_left^ins^haustellum" class="muscle" pos="-0.0062133 0.0049889 0.0046069"/>
+            <site name="mu_prob_2D_right^ins^haustellum" class="muscle" pos="0.01258 -0.0036207 0.0035433"/>
+            <site name="mu_prob_2D_left^ins^haustellum" class="muscle" pos="-0.012574 -0.0036313 0.0035553"/>
+            <site name="mu_prob_1_right^ins^haustellum" class="muscle" pos="0.00534 0.00012297 -0.0015372"/>
+            <site name="mu_prob_1_left^ins^haustellum" class="muscle" pos="-0.0053415 0.00011848 -0.0015321"/>
             <body name="labrum_left" childclass="labrum" pos="-0.0093395 0.021765 -0.0022877" quat="0.1648 0.69632 0.15328 0.68199">
               <include file="include/labrum_left.xml"/>
               <joint name="labrum_left"/>
               <geom name="labrum_left_lower" material="lower" pos="-0.11063 -0.029135 0.010895" quat="0.3726 -0.61142 -0.35694 -0.60172" mesh="labrum_left_lower"/>
               <geom name="labrum_left_lower_collision" class="adhesion-collision" type="ellipsoid" size="0.0035 0.0074375 0.0105" pos="0.004389 -0.0060641 0.0045892" quat="0.73725 -0.049264 -0.66866 0.095269"/>
+              <site name="mu_prob_7_left^ins^labrum_left" class="muscle" pos="0.003216 -0.0031148 0.00088355"/>
+              <site name="mu_prob_6_left^ins^labrum_left" class="muscle" pos="0.013838 0.00092383 0.0053543"/>
             </body>
             <body name="labrum_right" childclass="labrum" pos="0.0093168 0.02177 -0.0022934" quat="-0.68199 0.15328 -0.69632 0.1648">
               <include file="include/labrum_right.xml"/>
               <joint name="labrum_right"/>
               <geom name="labrum_right_lower" material="lower" pos="0.11104 0.028961 -0.0061711" quat="-0.60172 -0.35694 0.61142 -0.3726" mesh="labrum_right_lower"/>
               <geom name="labrum_right_lower_collision" class="adhesion-collision" type="ellipsoid" size="0.0035 0.0074375 0.0105" pos="-0.0041677 0.0059336 -0.0049317" quat="-0.060228 -0.72094 -0.10206 -0.68436"/>
+              <site name="mu_prob_7_right^ins^labrum_right" class="muscle" pos="-0.0031663 0.003087 -0.0011067"/>
+              <site name="mu_prob_6_right^ins^labrum_right" class="muscle" pos="-0.013579 -0.0010634 -0.0059956"/>
             </body>
           </body>
+          <site name="mu_prob_4_right^p0^rostrum" class="muscle" pos="-0.0067432 0.031374 -0.0017323"/>
+          <site name="mu_prob_4_left^p0^rostrum" class="muscle" pos="0.0067432 0.031374 -0.0017323"/>
+          <site name="mu_prob_4_right^org^rostrum" class="muscle" pos="-0.0045048 0.033847 -0.0032953"/>
+          <site name="mu_prob_4_left^org^rostrum" class="muscle" pos="0.0045048 0.033847 -0.0032953"/>
+          <site name="mu_prob_3M_right^org^rostrum" class="muscle" pos="-0.0018604 0.0015002 -0.0054841"/>
+          <site name="mu_prob_3M_left^org^rostrum" class="muscle" pos="0.0018604 0.0015002 -0.0054841"/>
+          <site name="mu_prob_3L_right^org^rostrum" class="muscle" pos="-0.0080507 0.005374 -0.006046"/>
+          <site name="mu_prob_3L_left^org^rostrum" class="muscle" pos="0.0080507 0.005374 -0.006046"/>
+          <site name="mu_prob_9_right^ins^rostrum" class="muscle" pos="-0.0028604 0.0024978 0.013926"/>
+          <site name="mu_prob_9_left^ins^rostrum" class="muscle" pos="0.0028604 0.0024978 0.013926"/>
         </body>
+        <site name="mu_ant_4b^org^head_right" class="muscle" pos="0.010354 0.034588 0.014139"/>
+        <site name="mu_ant_4b^org^head_left" class="muscle" pos="-0.010354 0.034588 0.014139"/>
+        <site name="mu_ant_4a^org^head_right" class="muscle" pos="0.011446 0.033346 0.012134"/>
+        <site name="mu_ant_4a^org^head_left" class="muscle" pos="-0.011446 0.033346 0.012134"/>
+        <site name="mu_ant_3c^org^head_right" class="muscle" pos="0.0097527 0.03158 0.006095"/>
+        <site name="mu_ant_3c^org^head_left" class="muscle" pos="-0.0097527 0.03158 0.006095"/>
+        <site name="mu_ant_3b^org^head_right" class="muscle" pos="0.0072188 0.033659 0.0049392"/>
+        <site name="mu_ant_3b^org^head_left" class="muscle" pos="-0.0072188 0.033659 0.0049392"/>
+        <site name="mu_ant_3a^org^head_right" class="muscle" pos="0.0048664 0.036068 0.005403"/>
+        <site name="mu_ant_3a^org^head_left" class="muscle" pos="-0.0048664 0.036068 0.005403"/>
+        <site name="mu_ant_2^org^head_right" class="muscle" pos="0.0036417 0.036854 0.0075029"/>
+        <site name="mu_ant_2^org^head_left" class="muscle" pos="-0.0036417 0.036854 0.0075029"/>
+        <site name="mu_ant_1^org^head_right" class="muscle" pos="0.0031961 0.03825 0.0092152"/>
+        <site name="mu_ant_1^org^head_left" class="muscle" pos="-0.0031961 0.03825 0.0092152"/>
+        <site name="mu_prob_2V_right^org^head" class="muscle" pos="0.014408 -0.00050012 -0.0061355"/>
+        <site name="mu_prob_2V_left^org^head" class="muscle" pos="-0.014408 -0.00050012 -0.0061355"/>
+        <site name="mu_prob_2D_right^org^head" class="muscle" pos="0.012885 -0.0006178 -0.0046276"/>
+        <site name="mu_prob_2D_left^org^head" class="muscle" pos="-0.012885 -0.0006178 -0.0046276"/>
+        <site name="mu_prob_1_right^p0^head" class="muscle" pos="0.0074052 0.0033351 -0.0070557"/>
+        <site name="mu_prob_1_left^p0^head" class="muscle" pos="-0.0074052 0.0033351 -0.0070557"/>
+        <site name="mu_prob_1_right^org^head" class="muscle" pos="0.018388 0.0043175 0.027853"/>
+        <site name="mu_prob_1_left^org^head" class="muscle" pos="-0.018388 0.0043175 0.027853"/>
+        <site name="mu_prob_9_right^org^head" class="muscle" pos="0.019983 0.031418 -0.024596"/>
+        <site name="mu_prob_9_left^org^head" class="muscle" pos="-0.019983 0.031418 -0.024596"/>
+        <site name="mu_VL2^ins^head_right" class="muscle" pos="0.001803 0.00094103 -0.00815"/>
+        <site name="mu_VL2^ins^head_left" class="muscle" pos="-0.001803 0.00094103 -0.00815"/>
+        <site name="mu_VL1^ins^head_right" class="muscle" pos="0.0035414 0.0030595 -0.0073248"/>
+        <site name="mu_VL1^ins^head_left" class="muscle" pos="-0.0035414 0.0030595 -0.0073248"/>
+        <site name="mu_TH1,mu_TH2,mu_OH1,mu_OH2,mu_OH3^ins^head_right" class="muscle" pos="0.0078558 -0.00043889 0.001708"/>
+        <site name="mu_TH1,mu_TH2,mu_OH1,mu_OH2,mu_OH3^ins^head_left" class="muscle" pos="-0.0078558 -0.00043889 0.001708"/>
+        <site name="mu_SC_CO_DV3^ins^head_right" class="muscle" pos="0.0072202 -0.0004572 0.00060409"/>
+        <site name="mu_SC_CO_DV3^ins^head_left" class="muscle" pos="-0.0072202 -0.0004572 0.00060409"/>
+        <site name="mu_SC_CO_DV2^ins^head_right" class="muscle" pos="0.0042443 -0.0028057 0.005736"/>
+        <site name="mu_SC_CO_DV2^ins^head_left" class="muscle" pos="-0.0042443 -0.0028057 0.005736"/>
+        <site name="mu_SC_CO_DV1^ins^head_right" class="muscle" pos="0.004222 -0.0027312 0.0054621"/>
+        <site name="mu_SC_CO_DV1^ins^head_left" class="muscle" pos="-0.004222 -0.0027312 0.0054621"/>
       </body>
       <body name="wing_left" childclass="wing" pos="-0.009486 0.0453 0.015537" quat="0 -0.40275 0 -0.91531">
         <joint name="wing_yaw_left" class="yaw"/>
@@ -789,6 +1033,32 @@
         <geom name="hp_T1_CxHP8f_coxa_left^coxa_T1_left" class="hairplate" size="0.00014051 0.00071949" material="CHP8" pos="0.0034238 0.0020443 0.0015748" quat="0.41624 0.26884 -0.7253 -0.47792"/>
         <geom name="hp_T1_CxHP8g_coxa_left^coxa_T1_left" class="hairplate" size="0.00014051 0.00071949" material="CHP8" pos="0.0033165 0.0024849 0.0019486" quat="0.46631 0.33195 -0.73234 -0.36884"/>
         <geom name="hp_T1_CxHP8h_coxa_left^coxa_T1_left" class="hairplate" size="0.00014051 0.00071949" material="CHP8" pos="0.0029915 0.0027757 0.0024837" quat="0.32889 0.46806 -0.76243 -0.30241"/>
+        <site name="mu_T1_tpp_A^ins^coxa_T1_left" class="muscle" pos="0.0019463 0.0016346 0.0012091"/>
+        <site name="mu_T1_tpp_B,mu_T1_tpp_C,mu_T1_tpp_D,mu_T1_tpp_E^ins^coxa_T1_left" class="muscle" pos="0.001289 -0.00063633 -0.00032797"/>
+        <site name="mu_T1_pra^ins^coxa_T1_left" class="muscle" pos="-0.0038277 0.004282 0.00023105"/>
+        <site name="mu_T1_sar_A,mu_T1_sar_B^ins^coxa_T1_left" class="muscle" pos="0.0020175 0.003731 0.0011999"/>
+        <site name="mu_T1_sar_C^ins^coxa_T1_left" class="muscle" pos="0.0057568 0.0095535 -0.00082719"/>
+        <site name="mu_T1_spr_A^ins^coxa_T1_left" class="muscle" pos="-0.0035644 0.0071141 -0.00070222"/>
+        <site name="mu_T1_spr_B^ins^coxa_T1_left" class="muscle" pos="-0.0034789 0.0066137 -0.00057534"/>
+        <site name="mu_T1_spr_C^ins^coxa_T1_left" class="muscle" pos="-0.0033975 0.0050313 -2.5221e-05"/>
+        <site name="mu_T1_spr_D^ins^coxa_T1_left" class="muscle" pos="-0.0032914 0.0037996 9.0271e-06"/>
+        <site name="mu_T1_sa^ins^coxa_T1_left" class="muscle" pos="0.0058725 0.011948 -0.0011964"/>
+        <site name="mu_T1_tf^org^coxa_T1_left" class="muscle" pos="0.0017093 0.0045437 0.0013218"/>
+        <site name="mu_T1_atf^org^coxa_T1_left" class="muscle" pos="-0.0030179 0.017 -0.0030212"/>
+        <site name="mu_T1_te_G^p0^coxa_T1_left" class="muscle" pos="0.0018266 0.039693 -0.00087573"/>
+        <site name="mu_T1_te_G^org^coxa_T1_left" class="muscle" pos="-0.0011377 0.031445 -0.0045465"/>
+        <site name="mu_T1_te_F^p0^coxa_T1_left" class="muscle" pos="0.0024487 0.03996 -0.0013294"/>
+        <site name="mu_T1_te_F^org^coxa_T1_left" class="muscle" pos="0.0088337 0.032125 -0.0034958"/>
+        <site name="mu_T1_te_E^p0^coxa_T1_left" class="muscle" pos="0.0017264 0.038726 -0.00087352"/>
+        <site name="mu_T1_te_E^org^coxa_T1_left" class="muscle" pos="-0.00074075 0.018893 -0.0056548"/>
+        <site name="mu_T1_te_D^p0^coxa_T1_left" class="muscle" pos="0.0022465 0.039079 -0.0015104"/>
+        <site name="mu_T1_te_D^org^coxa_T1_left" class="muscle" pos="0.0043126 0.02194 -0.006952"/>
+        <site name="mu_T1_te_C^p0^coxa_T1_left" class="muscle" pos="0.0017687 0.038332 -0.00055028"/>
+        <site name="mu_T1_te_C^org^coxa_T1_left" class="muscle" pos="0.0093861 0.025455 -0.0027458"/>
+        <site name="mu_T1_te_B^p0^coxa_T1_left" class="muscle" pos="0.0017941 0.03442 -0.00053835"/>
+        <site name="mu_T1_te_B^org^coxa_T1_left" class="muscle" pos="0.0084809 0.019292 -4.1556e-05"/>
+        <site name="mu_T1_te_A^p0^coxa_T1_left" class="muscle" pos="0.0013011 0.0312 5.8591e-06"/>
+        <site name="mu_T1_te_A^org^coxa_T1_left" class="muscle" pos="0.0054663 0.010564 0.0018661"/>
         <body name="trochanter_T1_left" pos="0 0.043066 0" quat="0.52401 0.84383 0.057594 -0.10018">
           <include file="include/trochanter_T1_left.xml"/>
           <joint name="trochanter_T1_left" class="extend_trochanter_T1"/>
@@ -816,12 +1086,24 @@
           <geom name="hp_T1_TrHP7e_trochanter_left^trochanter_T1_left" class="hairplate" size="0.00012747 0.00043474" material="TrHP7" pos="0.0046362 0.0013023 -0.00090592" quat="0.61706 0.61994 -0.48331 -0.03637"/>
           <geom name="hp_T1_TrHP7f_trochanter_left^trochanter_T1_left" class="hairplate" size="0.00013144 0.00043067" material="TrHP7" pos="0.004139 0.0012375 -0.0014276" quat="0.59078 0.27641 -0.68256 0.32968"/>
           <geom name="hp_T1_TrHP7g_trochanter_left^trochanter_T1_left" class="hairplate" size="0.00013066 0.0004681" material="TrHP7" pos="0.0040986 0.0011176 -0.0020084" quat="0.19672 -0.31845 -0.56221 0.73743"/>
+          <site name="mu_T1_tf^ins^trochanter_T1_left" class="muscle" pos="0.0019257 0.0018813 -0.00036703"/>
+          <site name="mu_T1_atf^ins^trochanter_T1_left" class="muscle" pos="-3.0991e-06 0.0032332 0.00066651"/>
+          <site name="mu_T1_te_D,mu_T1_te_E,mu_T1_te_F^ins^trochanter_T1_left" class="muscle" pos="0.0033797 -0.0025381 -0.0016473"/>
+          <site name="mu_T1_te_A,mu_T1_te_B,mu_T1_te_C^ins^trochanter_T1_left" class="muscle" pos="0.0033797 -0.0025381 -0.0016473"/>
+          <site name="mu_T1_tte,mu_T1_se,mu_T1_te_G^ins^trochanter_T1_left" class="muscle" pos="0.00323 -0.0025165 -0.0015599"/>
+          <site name="mu_T1_frr^org^trochanter_T1_left" class="muscle" pos="0.0014322 -0.00050733 -0.0035147"/>
           <body name="femur_T1_left" pos="-0.0042484 0.0050618 0.002825" quat="0.65508 0.20905 0.51566 0.51114">
             <include file="include/femur_T1_left.xml"/>
             <joint name="femur_T1_left" class="extend_femur_T1"/>
             <geom name="femur_T1_left_body" pos="-0.023558 -0.077085 -0.022411" quat="0.61403 -0.24579 -0.44178 -0.60613" mesh="femur_T1_left_body"/>
             <geom name="femur_T1_left_body_collision" class="collision" size="0.0046828" fromto="0.0022 0.0035 -0.0025 0.021778 0.052042 -0.0055775"/>
             <geom name="femur_T1_left_black" class="weightless" material="black" pos="-0.023558 -0.077085 -0.022411" quat="0.61403 -0.24579 -0.44178 -0.60613" mesh="femur_T1_left_black"/>
+            <site name="mu_T1_atif_A^org^femur_T1_left" class="muscle" pos="0.012514 0.029097 -0.010549"/>
+            <site name="mu_T1_atif_B^org^femur_T1_left" class="muscle" pos="0.01399 0.024353 -0.00017344"/>
+            <site name="mu_T1_tie^org^femur_T1_left" class="muscle" pos="-0.00068274 0.007457 -0.00078084"/>
+            <site name="mu_T1_tif^org^femur_T1_left" class="muscle" pos="0.0050451 0.0028665 -0.0018444"/>
+            <site name="mu_T1_frr^ins^femur_T1_left" class="muscle" pos="0.0012097 -0.0015482 -0.0037298"/>
+            <site name="mu_T1_ltm_A^org^femur_T1_left" class="muscle" pos="0.00069184 0.0042301 -0.0043485"/>
             <body name="tibia_T1_left" pos="0.022924 0.054781 -0.0058711" quat="0.26292 -0.6607 -0.23027 -0.66432">
               <include file="include/tibia_T1_left.xml"/>
               <joint name="tibia_T1_left" class="extend_tibia"/>
@@ -833,6 +1115,13 @@
               <geom name="hp_T1_TbHPb_tibia_left^tibia_T1_left" class="hairplate" size="7.3531e-05 0.00022252" material="TbHP" pos="-6.977e-05 0.0037245 0.00084533" quat="0.043675 0.28675 0.91915 0.26653"/>
               <geom name="hp_T1_TbHPc_tibia_left^tibia_T1_left" class="hairplate" size="9.31e-05 0.00043978" material="TbHP" pos="0.0029504 0.0087503 0.00069326" quat="-0.45107 0.59573 -0.58063 -0.3233"/>
               <geom name="hp_T1_TbHPd_tibia_left^tibia_T1_left" class="hairplate" size="7.912e-05 0.00037148" material="TbHP" pos="0.0011534 0.007895 0.00059117" quat="0.28138 -0.23416 -0.8648 -0.34368"/>
+              <site name="mu_T1_tae^org^tibia_T1_left" class="muscle" pos="0.0026233 0.016393 0.0020891"/>
+              <site name="mu_T1_taf^org^tibia_T1_left" class="muscle" pos="0.0013601 0.032108 0.003989"/>
+              <site name="mu_T1_tie^ins^tibia_T1_left" class="muscle" pos="0.0026804 -0.00080517 0.0004324"/>
+              <site name="mu_T1_tif,mu_T1_atif_A,mu_T1_atif_B^ins^tibia_T1_left" class="muscle" pos="0.00085013 0.0022541 0.0003118"/>
+              <site name="mu_T1_ltm_A^p0^tibia_T1_left" class="muscle" pos="0.0022738 0.00067272 0.00095502"/>
+              <site name="mu_T1_ltm_A^p1^tibia_T1_left" class="muscle" pos="0.00079763 0.015533 0.0010498"/>
+              <site name="mu_T1_ltm_B^org^tibia_T1_left" class="muscle" pos="0.0011076 0.013537 0.0046177"/>
               <body name="tarsus1_T1_left" pos="0 0.049674 0" quat="0.98443 0.11783 0.054361 0.11856">
                 <include file="include/tarsus1_T1_left.xml"/>
                 <site name="tarsus1_T1_left"/>
@@ -840,30 +1129,38 @@
                 <geom name="tarsus1_T1_left_body" pos="0.0038861 -0.0081979 -0.12352" quat="0.88949 0.42007 0.1562 -0.089149" mesh="tarsus_T1_1_left_body"/>
                 <geom name="tarsus1_T1_left_body_collision" class="collision" size="0.001696 0.0093579 0" fromto="0 0 0 0.0013824 0.020805 0.0017831"/>
                 <geom name="tarsus1_T1_left_black" class="weightless" material="black" pos="0.0038861 -0.0081979 -0.12352" quat="0.88949 0.42007 0.1562 -0.089149" mesh="tarsus_T1_1_left_black"/>
+                <site name="mu_T1_tae^ins^tarsus_T1_1_left" class="muscle" pos="0.00038279 -0.00029553 -0.0016115"/>
+                <site name="mu_T1_taf^ins^tarsus_T1_1_left" class="muscle" pos="0.00012146 0.00053792 0.00049111"/>
+                <site name="mu_T1_ltm_A,mu_T1_ltm_B^p2^tarsus_T1_1_left" class="muscle" pos="0.00033559 -0.0019007 -0.00088665"/>
+                <site name="mu_T1_ltm_A,mu_T1_ltm_B^p3^tarsus_T1_1_left" class="muscle" pos="0.001619 0.021234 0.00013391"/>
                 <body name="tarsus2_T1_left" pos="0.0013824 0.020805 0.0017831" quat="0.98236 0.046475 -0.18112 0.0027418">
                   <include file="include/tarsus2_T1_left.xml"/>
                   <joint name="tarsus2_T1_left" class="extend_tarsal_segment"/>
                   <geom name="tarsus2_T1_left_body" pos="-0.04195 -0.04025 -0.11476" quat="0.86479 0.3556 0.30926 -0.17336" mesh="tarsus_T1_2_left_body"/>
                   <geom name="tarsus2_T1_left_body_collision" class="collision" size="0.00069782 0.0058565 0" fromto="0 0 0 0 0.014276 0"/>
                   <geom name="tarsus2_T1_left_black" class="weightless" material="black" pos="-0.04195 -0.04025 -0.11476" quat="0.86479 0.3556 0.30926 -0.17336" mesh="tarsus_T1_2_left_black"/>
+                  <site name="mu_T1_ltm_A,mu_T1_ltm_B^p4^tarsus_T1_2_left" class="muscle" pos="-0.00011973 0.014563 -0.00093099"/>
                   <body name="tarsus3_T1_left" pos="0 0.014276 0" quat="0.99873 -0.024355 0.034472 -0.027412">
                     <include file="include/tarsus3_T1_left.xml"/>
                     <joint name="tarsus3_T1_left" class="extend_tarsal_segment"/>
                     <geom name="tarsus3_T1_left_body" pos="-0.030962 -0.050806 -0.11984" quat="0.87044 0.37371 0.29302 -0.12964" mesh="tarsus_T1_3_left_body"/>
                     <geom name="tarsus3_T1_left_body_collision" class="collision" size="0.00076206 0.0036374 0" fromto="0 0 0 0 0.0092434 0"/>
                     <geom name="tarsus3_T1_left_black" class="weightless" material="black" pos="-0.030962 -0.050806 -0.11984" quat="0.87044 0.37371 0.29302 -0.12964" mesh="tarsus_T1_3_left_black"/>
+                    <site name="mu_T1_ltm_A,mu_T1_ltm_B^p5^tarsus_T1_3_left" class="muscle" pos="-0.00020197 0.0089237 -0.00093378"/>
                     <body name="tarsus4_T1_left" pos="0 0.0092434 0" quat="0.99449 -0.041591 0.091514 0.029728">
                       <include file="include/tarsus4_T1_left.xml"/>
                       <joint name="tarsus4_T1_left" class="extend_tarsal_segment"/>
                       <geom name="tarsus4_T1_left_body" pos="-0.011372 -0.048408 -0.12827" quat="0.87307 0.42843 0.20603 -0.10842" mesh="tarsus_T1_4_left_body"/>
                       <geom name="tarsus4_T1_left_body_collision" class="collision" size="0.00089392 0.002937 0" fromto="0 0 0 0 0.0081693 0"/>
                       <geom name="tarsus4_T1_left_black" class="weightless" material="black" pos="-0.011372 -0.048408 -0.12827" quat="0.87307 0.42843 0.20603 -0.10842" mesh="tarsus_T1_4_left_black"/>
+                      <site name="mu_T1_ltm_A,mu_T1_ltm_B^p6^tarsus_T1_4_left" class="muscle" pos="3.4176e-05 0.0075109 -0.00056003"/>
                       <body name="tarsal_claw_T1_left" pos="0 0.0081693 0" quat="0.99535 0.023972 -0.093269 -0.002146">
                         <include file="include/tarsal_claw_T1_left.xml"/>
                         <joint name="tarsal_claw_T1_left" class="extend_tarsal_claw"/>
                         <geom name="tarsal_claw_T1_left_body" pos="-0.034483 -0.062682 -0.1211" quat="0.86029 0.39495 0.28482 -0.15094" mesh="tarsal_claw_T1_5_left_body"/>
                         <geom name="tarsal_claw_T1_left_body_collision" class="adhesion-collision" type="capsule" size="0.0011391" fromto="0 0.002 0 0 0.0103 0.0006"/>
                         <geom name="tarsal_claw_T1_left_black" material="black" pos="-0.034483 -0.062682 -0.1211" quat="0.86029 0.39495 0.28482 -0.15094" mesh="tarsal_claw_T1_5_left_black"/>
+                        <site name="mu_T1_ltm_A,mu_T1_ltm_B^ins^tarsal_claw_T1_left" class="muscle" pos="-5.3588e-05 0.0066116 -0.00025921"/>
                         <site name="tarsal_claw_T1_left" class="adhesion-collision" size="0.001253" fromto="0 0.002 0 0 0.010414 0.0006"/>
                       </body>
                     </body>
@@ -903,6 +1200,32 @@
         <geom name="hpcol_TrHP5_T1_right" class="hpcol" size="0.0012992 0.00038883 0.00033396" pos="0.0029832 -0.04245 0.0006075" quat="-0.57804 -0.26005 -0.74551 -0.20606"/>
         <geom name="hpcol_TrHP6_T1_right" class="hpcol" size="0.00123 0.00036489 0.00036044" pos="-0.0042271 -0.04296 0.002457" quat="-0.64019 0.1688 0.13209 0.73771"/>
         <geom name="hpcol_TrHP7_T1_right" class="hpcol" size="0.0013553 0.00063588 0.00032259" pos="-0.0048866 -0.042329 -0.0011771" quat="-0.37939 0.6761 0.60713 0.17418"/>
+        <site name="mu_T1_tpp_A^ins^coxa_T1_right" class="muscle" pos="-0.0019463 -0.0016346 -0.0012091"/>
+        <site name="mu_T1_tpp_B,mu_T1_tpp_C,mu_T1_tpp_D,mu_T1_tpp_E^ins^coxa_T1_right" class="muscle" pos="-0.0012891 0.00063633 0.00032797"/>
+        <site name="mu_T1_pra^ins^coxa_T1_right" class="muscle" pos="0.0038277 -0.004282 -0.00023104"/>
+        <site name="mu_T1_sar_A,mu_T1_sar_B^ins^coxa_T1_right" class="muscle" pos="-0.0020175 -0.003731 -0.0011999"/>
+        <site name="mu_T1_sar_C^ins^coxa_T1_right" class="muscle" pos="-0.0057568 -0.0095535 0.00082719"/>
+        <site name="mu_T1_spr_A^ins^coxa_T1_right" class="muscle" pos="0.0035644 -0.0071141 0.00070222"/>
+        <site name="mu_T1_spr_B^ins^coxa_T1_right" class="muscle" pos="0.0034789 -0.0066137 0.00057534"/>
+        <site name="mu_T1_spr_C^ins^coxa_T1_right" class="muscle" pos="0.0033975 -0.0050313 2.5224e-05"/>
+        <site name="mu_T1_spr_D^ins^coxa_T1_right" class="muscle" pos="0.0032914 -0.0037996 -9.0246e-06"/>
+        <site name="mu_T1_sa^ins^coxa_T1_right" class="muscle" pos="-0.0058725 -0.011948 0.0011965"/>
+        <site name="mu_T1_tf^org^coxa_T1_right" class="muscle" pos="-0.0017093 -0.0045437 -0.0013218"/>
+        <site name="mu_T1_atf^org^coxa_T1_right" class="muscle" pos="0.003018 -0.017 0.0030212"/>
+        <site name="mu_T1_te_G^p0^coxa_T1_right" class="muscle" pos="-0.0018266 -0.039693 0.00087574"/>
+        <site name="mu_T1_te_G^org^coxa_T1_right" class="muscle" pos="0.0011377 -0.031445 0.0045465"/>
+        <site name="mu_T1_te_F^p0^coxa_T1_right" class="muscle" pos="-0.0024487 -0.03996 0.0013294"/>
+        <site name="mu_T1_te_F^org^coxa_T1_right" class="muscle" pos="-0.0088337 -0.032125 0.0034958"/>
+        <site name="mu_T1_te_E^p0^coxa_T1_right" class="muscle" pos="-0.0017263 -0.038726 0.00087353"/>
+        <site name="mu_T1_te_E^org^coxa_T1_right" class="muscle" pos="0.00074076 -0.018893 0.0056548"/>
+        <site name="mu_T1_te_D^p0^coxa_T1_right" class="muscle" pos="-0.0022465 -0.039079 0.0015105"/>
+        <site name="mu_T1_te_D^org^coxa_T1_right" class="muscle" pos="-0.0043126 -0.02194 0.0069521"/>
+        <site name="mu_T1_te_C^p0^coxa_T1_right" class="muscle" pos="-0.0017686 -0.038332 0.0005503"/>
+        <site name="mu_T1_te_C^org^coxa_T1_right" class="muscle" pos="-0.0093861 -0.025455 0.0027458"/>
+        <site name="mu_T1_te_B^p0^coxa_T1_right" class="muscle" pos="-0.0017941 -0.03442 0.00053836"/>
+        <site name="mu_T1_te_B^org^coxa_T1_right" class="muscle" pos="-0.0084809 -0.019292 4.1559e-05"/>
+        <site name="mu_T1_te_A^p0^coxa_T1_right" class="muscle" pos="-0.0013011 -0.0312 -5.8504e-06"/>
+        <site name="mu_T1_te_A^org^coxa_T1_right" class="muscle" pos="-0.0054663 -0.010564 -0.0018661"/>
         <body name="trochanter_T1_right" pos="0 -0.043066 0" quat="-0.52402 -0.84383 -0.057599 0.10018">
           <include file="include/trochanter_T1_right.xml"/>
           <joint name="trochanter_T1_right" class="extend_trochanter_T1"/>
@@ -930,12 +1253,24 @@
           <geom name="hp_T1_TrHP7e_trochanter_right^trochanter_T1_right" class="hairplate" size="0.00012747 0.00043474" material="TrHP7" pos="-0.0046362 -0.0013023 0.00090592" quat="-0.61994 0.61706 -0.03637 0.48331"/>
           <geom name="hp_T1_TrHP7f_trochanter_right^trochanter_T1_right" class="hairplate" size="0.00013144 0.00043067" material="TrHP7" pos="-0.004139 -0.0012375 0.0014276" quat="-0.27641 0.59078 0.32968 0.68256"/>
           <geom name="hp_T1_TrHP7g_trochanter_right^trochanter_T1_right" class="hairplate" size="0.00013066 0.0004681" material="TrHP7" pos="-0.0040986 -0.0011176 0.0020084" quat="0.31845 0.19672 0.73743 0.56221"/>
+          <site name="mu_T1_tf^ins^trochanter_T1_right" class="muscle" pos="-0.0019257 -0.0018813 0.00036703"/>
+          <site name="mu_T1_atf^ins^trochanter_T1_right" class="muscle" pos="3.0985e-06 -0.0032332 -0.0006665"/>
+          <site name="mu_T1_te_D,mu_T1_te_E,mu_T1_te_F^ins^trochanter_T1_right" class="muscle" pos="-0.0033797 0.0025381 0.0016473"/>
+          <site name="mu_T1_te_A,mu_T1_te_B,mu_T1_te_C^ins^trochanter_T1_right" class="muscle" pos="-0.0033797 0.0025381 0.0016472"/>
+          <site name="mu_T1_tte,mu_T1_se,mu_T1_te_G^ins^trochanter_T1_right" class="muscle" pos="-0.00323 0.0025165 0.0015599"/>
+          <site name="mu_T1_frr^org^trochanter_T1_right" class="muscle" pos="-0.0014323 0.00050734 0.0035147"/>
           <body name="femur_T1_right" pos="0.0042484 -0.0050617 -0.0028249" quat="-0.65508 -0.20905 -0.51566 -0.51115">
             <include file="include/femur_T1_right.xml"/>
             <joint name="femur_T1_right" class="extend_femur_T1"/>
             <geom name="femur_T1_right_body" pos="0.023559 0.077085 0.022411" quat="0.24579 0.61403 -0.60613 0.44178" mesh="femur_T1_right_body"/>
             <geom name="femur_T1_right_body_collision" class="collision" size="0.0046829" fromto="-0.0022 -0.0035 0.0025 -0.021778 -0.052042 0.0055774"/>
             <geom name="femur_T1_right_black" class="weightless" material="black" pos="0.023559 0.077085 0.022411" quat="0.24579 0.61403 -0.60613 0.44178" mesh="femur_T1_right_black"/>
+            <site name="mu_T1_atif_A^org^femur_T1_right" class="muscle" pos="-0.012514 -0.029097 0.010549"/>
+            <site name="mu_T1_atif_B^org^femur_T1_right" class="muscle" pos="-0.01399 -0.024353 0.00017344"/>
+            <site name="mu_T1_tie^org^femur_T1_right" class="muscle" pos="0.00068274 -0.007457 0.00078083"/>
+            <site name="mu_T1_tif^org^femur_T1_right" class="muscle" pos="-0.0050451 -0.0028665 0.0018444"/>
+            <site name="mu_T1_frr^ins^femur_T1_right" class="muscle" pos="-0.0012097 0.0015482 0.0037298"/>
+            <site name="mu_T1_ltm_A^org^femur_T1_right" class="muscle" pos="-0.00069184 -0.0042301 0.0043485"/>
             <body name="tibia_T1_right" pos="-0.022924 -0.054781 0.0058709" quat="-0.26292 0.6607 0.23027 0.66432">
               <include file="include/tibia_T1_right.xml"/>
               <joint name="tibia_T1_right" class="extend_tibia"/>
@@ -947,6 +1282,13 @@
               <geom name="hp_T1_TbHPb_tibia_right^tibia_T1_right" class="hairplate" size="7.3531e-05 0.00022252" material="TbHP" pos="6.9769e-05 -0.0037245 -0.00084533" quat="-0.28675 0.043675 0.26653 -0.91915"/>
               <geom name="hp_T1_TbHPc_tibia_right^tibia_T1_right" class="hairplate" size="9.31e-05 0.00043978" material="TbHP" pos="-0.0029504 -0.0087503 -0.00069326" quat="-0.59573 -0.45107 -0.3233 0.58063"/>
               <geom name="hp_T1_TbHPd_tibia_right^tibia_T1_right" class="hairplate" size="7.912e-05 0.00037148" material="TbHP" pos="-0.0011534 -0.0078949 -0.00059118" quat="0.23416 0.28138 -0.34367 0.8648"/>
+              <site name="mu_T1_tae^org^tibia_T1_right" class="muscle" pos="-0.0026233 -0.016393 -0.0020891"/>
+              <site name="mu_T1_taf^org^tibia_T1_right" class="muscle" pos="-0.0013601 -0.032108 -0.003989"/>
+              <site name="mu_T1_tie^ins^tibia_T1_right" class="muscle" pos="-0.0026804 0.00080517 -0.0004324"/>
+              <site name="mu_T1_tif,mu_T1_atif_A,mu_T1_atif_B^ins^tibia_T1_right" class="muscle" pos="-0.00085014 -0.0022541 -0.0003118"/>
+              <site name="mu_T1_ltm_A^p0^tibia_T1_right" class="muscle" pos="-0.0022738 -0.00067272 -0.00095502"/>
+              <site name="mu_T1_ltm_A^p1^tibia_T1_right" class="muscle" pos="-0.00079763 -0.015533 -0.0010498"/>
+              <site name="mu_T1_ltm_B^org^tibia_T1_right" class="muscle" pos="-0.0011076 -0.013537 -0.0046177"/>
               <body name="tarsus1_T1_right" pos="0 -0.049674 0" quat="-0.98443 -0.11783 -0.054361 -0.11855">
                 <include file="include/tarsus1_T1_right.xml"/>
                 <site name="tarsus1_T1_right"/>
@@ -954,30 +1296,38 @@
                 <geom name="tarsus1_T1_right_body" pos="-0.0038876 0.0081983 0.12352" quat="-0.42007 0.88949 -0.089142 -0.1562" mesh="tarsus1_T1_right_body"/>
                 <geom name="tarsus1_T1_right_body_collision" class="collision" size="0.001696 0.0093581 0" fromto="0 0 0 -0.0013824 -0.020805 -0.0017831"/>
                 <geom name="tarsus1_T1_right_black" class="weightless" material="black" pos="-0.0038876 0.0081983 0.12352" quat="-0.42007 0.88949 -0.089142 -0.1562" mesh="tarsus1_T1_right_black"/>
+                <site name="mu_T1_tae^ins^tarsus_T1_1_right" class="muscle" pos="-0.00038279 0.00029553 0.0016115"/>
+                <site name="mu_T1_taf^ins^tarsus_T1_1_right" class="muscle" pos="-0.00012146 -0.00053792 -0.00049111"/>
+                <site name="mu_T1_ltm_A,mu_T1_ltm_B^p2^tarsus_T1_1_right" class="muscle" pos="-0.00033559 0.0019007 0.00088665"/>
+                <site name="mu_T1_ltm_A,mu_T1_ltm_B^p3^tarsus_T1_1_right" class="muscle" pos="-0.001619 -0.021234 -0.00013391"/>
                 <body name="tarsus2_T1_right" pos="-0.0013824 -0.020805 -0.0017831" quat="-0.98236 -0.046475 0.18112 -0.0027414">
                   <include file="include/tarsus2_T1_right.xml"/>
                   <joint name="tarsus2_T1_right" class="extend_tarsal_segment"/>
                   <geom name="tarsus2_T1_right_body" pos="0.04195 0.04025 0.11476" quat="-0.3556 0.86479 -0.17335 -0.30926" mesh="tarsus_T1_2_right_body"/>
                   <geom name="tarsus2_T1_right_body_collision" class="collision" size="0.00069783 0.0058566 0" fromto="0 0 0 0 -0.014276 0"/>
                   <geom name="tarsus2_T1_right_black" class="weightless" material="black" pos="0.04195 0.04025 0.11476" quat="-0.3556 0.86479 -0.17335 -0.30926" mesh="tarsus_T1_2_right_black"/>
+                  <site name="mu_T1_ltm_A,mu_T1_ltm_B^p4^tarsus_T1_2_right" class="muscle" pos="0.00011973 -0.014563 0.00093099"/>
                   <body name="tarsus3_T1_right" pos="0 -0.014276 0" quat="-0.99873 0.024354 -0.034472 0.027411">
                     <include file="include/tarsus3_T1_right.xml"/>
                     <joint name="tarsus3_T1_right" class="extend_tarsal_segment"/>
                     <geom name="tarsus3_T1_right_body" pos="0.030962 0.050806 0.11984" quat="-0.37371 0.87044 -0.12964 -0.29302" mesh="tarsus_T1_3_right_body"/>
                     <geom name="tarsus3_T1_right_body_collision" class="collision" size="0.00076206 0.0036375 0" fromto="0 0 0 0 -0.0092434 0"/>
                     <geom name="tarsus3_T1_right_black" class="weightless" material="black" pos="0.030962 0.050806 0.11984" quat="-0.37371 0.87044 -0.12964 -0.29302" mesh="tarsus_T1_3_right_black"/>
+                    <site name="mu_T1_ltm_A,mu_T1_ltm_B^p5^tarsus_T1_3_right" class="muscle" pos="0.00020197 -0.0089237 0.00093378"/>
                     <body name="tarsus4_T1_right" pos="0 -0.0092434 0" quat="-0.99449 0.041591 -0.091514 -0.029728">
                       <include file="include/tarsus4_T1_right.xml"/>
                       <joint name="tarsus4_T1_right" class="extend_tarsal_segment"/>
                       <geom name="tarsus4_T1_right_body" pos="0.011372 0.048408 0.12827" quat="-0.42843 0.87307 -0.10842 -0.20603" mesh="tarsus_T1_4_right_body"/>
                       <geom name="tarsus4_T1_right_body_collision" class="collision" size="0.00089392 0.002937 0" fromto="0 0 0 0 -0.0081693 0"/>
                       <geom name="tarsus4_T1_right_black" class="weightless" material="black" pos="0.011372 0.048408 0.12827" quat="-0.42843 0.87307 -0.10842 -0.20603" mesh="tarsus_T1_4_right_black"/>
+                      <site name="mu_T1_ltm_A,mu_T1_ltm_B^p6^tarsus_T1_4_right" class="muscle" pos="-3.4176e-05 -0.0075109 0.00056003"/>
                       <body name="tarsal_claw_T1_right" pos="0 -0.0081693 0" quat="-0.99535 -0.023972 0.093269 0.0021461">
                         <include file="include/tarsal_claw_T1_right.xml"/>
                         <joint name="tarsal_claw_T1_right" class="extend_tarsal_claw"/>
                         <geom name="tarsal_claw_T1_right_body" pos="0.034483 0.062682 0.1211" quat="-0.39495 0.86029 -0.15094 -0.28483" mesh="tarsal_claw_T1_5_right_body"/>
                         <geom name="tarsal_claw_T1_right_body_collision" class="adhesion-collision" type="capsule" size="0.0011391" fromto="0 -0.002 0 0 -0.0103 -0.0006"/>
                         <geom name="tarsal_claw_T1_right_black" material="black" pos="0.034483 0.062682 0.1211" quat="-0.39495 0.86029 -0.15094 -0.28483" mesh="tarsal_claw_T1_5_right_black"/>
+                        <site name="mu_T1_ltm_A,mu_T1_ltm_B^ins^tarsal_claw_T1_right" class="muscle" pos="5.3588e-05 -0.0066116 0.00025921"/>
                         <site name="tarsal_claw_T1_right" class="adhesion-collision" size="0.001253" fromto="0 -0.002 0 0 -0.010186 -0.0006"/>
                       </body>
                     </body>
@@ -1013,6 +1363,27 @@
         <geom name="hp_T2_CxHP8g_coxa_left^coxa_T2_left" class="hairplate" size="0.00015505 0.00070587" material="CHP8" pos="0.00066433 -0.0026998 -0.0036917" quat="0.46488 -0.71907 0.38165 -0.3481"/>
         <geom name="hp_T2_CxHP8h_coxa_left^coxa_T2_left" class="hairplate" size="0.00014624 0.00071493" material="CHP8" pos="0.00048458 -0.0023346 -0.0039983" quat="0.49781 0.12118 0.77452 0.37096"/>
         <geom name="hp_T2_CxHP8i_coxa_left^coxa_T2_left" class="hairplate" size="0.00014721 0.00071413" material="CHP8" pos="0.00048783 -0.0018128 -0.0041387" quat="0.63702 -0.29253 0.71278 -0.024081"/>
+        <site name="mu_T2_tf_A^org^coxa_T2_left" class="muscle" pos="0.019294 -0.0014866 -0.0025652"/>
+        <site name="mu_T2_tf_B^org^coxa_T2_left" class="muscle" pos="0.021877 0.00077413 0.0023323"/>
+        <site name="mu_T2_tf_C^org^coxa_T2_left" class="muscle" pos="0.020227 0.00039244 0.0037934"/>
+        <site name="mu_T2_tf_D^org^coxa_T2_left" class="muscle" pos="0.018601 -0.0007375 0.0055224"/>
+        <site name="mu_T2_atf_B^org^coxa_T2_left" class="muscle" pos="0.00036551 0.006524 0.0082848"/>
+        <site name="mu_T2_atf_B^p0^coxa_T2_left" class="muscle" pos="0.0045448 0.0076035 0.0029624"/>
+        <site name="mu_T2_atf_A^org^coxa_T2_left" class="muscle" pos="-0.00050465 0.00052321 0.0041243"/>
+        <site name="mu_T2_atf_C^org^coxa_T2_left" class="muscle" pos="-0.00056384 0.0020983 0.0063288"/>
+        <site name="mu_T2_atf_D^org^coxa_T2_left" class="muscle" pos="0.0085865 0.0023923 0.0072911"/>
+        <site name="mu_T2_spr_A^ins^coxa_T2_left" class="muscle" pos="0.0049585 0.00050832 0.0065751"/>
+        <site name="mu_T2_spr_B^ins^coxa_T2_left" class="muscle" pos="0.0050109 0.00056936 0.0080688"/>
+        <site name="mu_T2_sar^ins^coxa_T2_left" class="muscle" pos="0.0044182 -0.004431 -0.0041192"/>
+        <site name="mu_T2_spr_C^ins^coxa_T2_left" class="muscle" pos="0.0029391 -0.00062663 0.0064246"/>
+        <site name="mu_T2_sa_A^ins^coxa_T2_left" class="muscle" pos="-0.00052959 0.00052441 -0.0054743"/>
+        <site name="mu_T2_sa_B^ins^coxa_T2_left" class="muscle" pos="8.3974e-05 -0.00055945 -0.005366"/>
+        <site name="mu_T2_te_D^org^coxa_T2_left" class="muscle" pos="0.0040207 -0.0029071 -0.004513"/>
+        <site name="mu_T2_te_C^org^coxa_T2_left" class="muscle" pos="0.0069593 -0.0023412 -0.0052008"/>
+        <site name="mu_T2_te_B^org^coxa_T2_left" class="muscle" pos="0.011727 -0.0032613 -0.0044106"/>
+        <site name="mu_T2_te_A^org^coxa_T2_left" class="muscle" pos="0.019427 -0.003139 -0.0014583"/>
+        <site name="mu_T2_te_A,mu_T2_te_B,mu_T2_te_C,mu_T2_te_D^p0^coxa_T2_left" class="muscle" pos="0.0014772 0.0055069 -0.0050133"/>
+        <site name="mu_T2_ste_B,mu_T2_ste_C,mu_T2_ste_D^p0^T2_coxa_left" class="muscle" pos="0.00040241 0.0055736 -0.0043085"/>
         <body name="trochanter_T2_left" pos="-0.00014003 0.010611 -0.00040876" quat="0.63618 0.21238 0.47131 -0.57274">
           <include file="include/trochanter_T2_left.xml"/>
           <joint name="trochanter_T2_left" class="extend_trochanter_T2"/>
@@ -1040,12 +1411,29 @@
           <geom name="hp_T2_TrHP7e_trochanter_left^trochanter_T2_left" class="hairplate" size="0.00012508 0.00043672" material="TrHP7" pos="0.0048409 0.0023918 -0.0017564" quat="0.62807 0.58856 -0.37961 0.33915"/>
           <geom name="hp_T2_TrHP7f_trochanter_left^trochanter_T2_left" class="hairplate" size="0.0001261 0.00043555" material="TrHP7" pos="0.0048536 0.0021881 -0.0021914" quat="0.65844 0.71554 -0.19124 0.13375"/>
           <geom name="hp_T2_TrHP7g_trochanter_left^trochanter_T2_left" class="hairplate" size="0.00012671 0.0004365" material="TrHP7" pos="0.0054035 0.002252 -0.0010886" quat="0.67874 0.66586 -0.25404 0.17721"/>
+          <site name="mu_T2_ptf,mu_T2_tf_A,mu_T2_tf_B,mu_T2_tf_C,mu_T2_tf_D^ins^trochanter_T2_left" class="muscle" pos="0.00087761 0.0029133 0.0011493"/>
+          <site name="mu_T2_tte,mu_T2_ste_A^ins^trochanter_T2_left" class="muscle" pos="0.0026293 0.00030375 -0.0060149"/>
+          <site name="mu_T2_tte^p1^trochanter_T2_left" class="muscle" pos="0.0047674 -0.0025718 -0.0012779"/>
+          <site name="mu_T2_ste_A^p0^trochanter_T2_left" class="muscle" pos="0.0047674 -0.0025718 -0.0012779"/>
+          <site name="mu_T2_atf_B^ins^trochanter_T2_left" class="muscle" pos="0.00014981 0.0040285 0.0012179"/>
+          <site name="mu_T2_atf_A,mu_T2_atf_C,mu_T2_atf_D^ins^trochanter_T2_left" class="muscle" pos="-0.001143 0.0020751 0.002048"/>
+          <site name="mu_T2_frr^org^trochanter_T2_left" class="muscle" pos="-0.0025891 -8.5492e-06 -0.0021907"/>
+          <site name="mu_T2_te_A,mu_T2_te_B,mu_T2_te_C,mu_T2_te_D^p1^trochanter_T2_left" class="muscle" pos="0.0047562 -0.0026089 -0.0012552"/>
+          <site name="mu_T2_te_A,mu_T2_te_B,mu_T2_te_C,mu_T2_te_D^ins^trochanter_T2_left" class="muscle" pos="0.0026389 0.00025498 -0.0060085"/>
+          <site name="mu_T2_ste_B,mu_T2_ste_C,mu_T2_ste_D^p1^T2_trochanter_left" class="muscle" pos="0.0047562 -0.0026089 -0.0012552"/>
+          <site name="mu_T2_ste_B,mu_T2_ste_C,mu_T2_ste_D^ins^T2_trochanter_left" class="muscle" pos="0.0026389 0.00025498 -0.0060085"/>
           <body name="femur_T2_left" pos="-0.0043027 0.010781 0.0045995" quat="0.79718 -0.097972 0.57038 0.17197">
             <include file="include/femur_T2_left.xml"/>
             <joint name="femur_T2_left" class="extend_femur_T2"/>
             <geom name="femur_T2_left_body" pos="0.062226 -0.031835 -0.038754" quat="0.57142 0.2915 -0.34315 -0.68611" mesh="femur_T2_left_body"/>
             <geom name="femur_T2_left_body_collision" class="collision" size="0.0045898 0.028704 0" fromto="0 0 0 -0.038376 0.051298 0.020504"/>
             <geom name="femur_T2_left_black" class="weightless" material="black" pos="0.062226 -0.031835 -0.038754" quat="0.57142 0.2915 -0.34315 -0.68611" mesh="femur_T2_left_black"/>
+            <site name="mu_T2_atif_A^org^femur_T2_left" class="muscle" pos="-0.028858 0.036512 0.012835"/>
+            <site name="mu_T2_atif_B^org^femur_T2_left" class="muscle" pos="-0.028549 0.040548 0.02114"/>
+            <site name="mu_T2_frr^ins^femur_T2_left" class="muscle" pos="0.0032417 0.0002182 -0.0020822"/>
+            <site name="mu_T2_ltm_A^org^femur_T2_left" class="muscle" pos="-0.00018964 0.0025822 -0.002321"/>
+            <site name="mu_T2_tie^org^femur_T2_left" class="muscle" pos="-0.0049292 0.0019314 0.0016953"/>
+            <site name="mu_T2_tif^org^femur_T2_left" class="muscle" pos="0.0023326 0.0040628 0.0032467"/>
             <body name="tibia_T2_left" pos="-0.039219 0.052426 0.020954" quat="0.55698 -0.49995 -0.3558 -0.55968">
               <include file="include/tibia_T2_left.xml"/>
               <joint name="tibia_T2_left" class="extend_tibia_T2"/>
@@ -1057,6 +1445,13 @@
               <geom name="hp_T2_TbHPb_tibia_left^tibia_T2_left" class="hairplate" size="5.0272e-05 0.00023752" material="TbHP" pos="-0.0032764 0.0033836 0.0011523" quat="-0.12948 0.69193 -0.71025 -0.004221"/>
               <geom name="hp_T2_TbHPc_tibia_left^tibia_T2_left" class="hairplate" size="4.9515e-05 0.00023905" material="TbHP" pos="-0.00088791 0.009554 0.00075241" quat="-0.43282 0.85223 -0.24962 -0.15513"/>
               <geom name="hp_T2_TbHPd_tibia_left^tibia_T2_left" class="hairplate" size="4.9181e-05 0.00023762" material="TbHP" pos="-0.0020538 0.0078291 0.0009312" quat="0.42151 -0.5757 -0.69575 -0.082697"/>
+              <site name="mu_T2_tae^org^tibia_T2_left" class="muscle" pos="0.0013643 0.035 0.0029606"/>
+              <site name="mu_T2_taf^org^tibia_T2_left" class="muscle" pos="-4.8177e-05 0.040187 0.0052957"/>
+              <site name="mu_T2_ltm_A^p0^tibia_T2_left" class="muscle" pos="-0.0014001 0.0011074 0.0011998"/>
+              <site name="mu_T2_tie^ins^tibia_T2_left" class="muscle" pos="-0.00023306 -0.0018329 -0.00041533"/>
+              <site name="mu_T2_tif,mu_T2_atif_A,mu_T2_atif_B^ins^tibia_T2_left" class="muscle" pos="-0.0028957 0.0024177 0.00090405"/>
+              <site name="mu_T2_ltm_B^p0^tibia_T2_left" class="muscle" pos="-0.00037697 0.04096 0.0026304"/>
+              <site name="mu_T2_ltm_B^org^tibia_T2_left" class="muscle" pos="0.00041659 0.016769 0.0013998"/>
               <body name="tarsus1_T2_left" pos="0 0.068326 0" quat="0.91633 0.3923 -0.00055461 0.080222">
                 <include file="include/tarsus1_T2_left.xml"/>
                 <site name="tarsus1_T2_left"/>
@@ -1064,30 +1459,38 @@
                 <geom name="tarsus1_T2_left_body" pos="-0.019563 -0.018522 -0.092599" quat="0.74982 0.13803 0.31115 -0.56737" mesh="tarsus_T2_1_left_body"/>
                 <geom name="tarsus1_T2_left_body_collision" class="collision" size="0.0016455 0.015341 0" fromto="0 0 0 0 0.031419 0"/>
                 <geom name="tarsus1_T2_left_black" class="weightless" material="black" pos="-0.019563 -0.018522 -0.092599" quat="0.74982 0.13803 0.31115 -0.56737" mesh="tarsus_T2_1_left_black"/>
+                <site name="mu_T2_tae^ins^tarsus_T2_1_left" class="muscle" pos="0.00061361 -0.0012746 -0.0014122"/>
+                <site name="mu_T2_taf^ins^tarsus_T2_1_left" class="muscle" pos="-0.0001249 0.00050495 0.00063027"/>
+                <site name="mu_T2_ltm_A,mu_T2_ltm_B^p1^tarsus_T2_1_left" class="muscle" pos="0.00023474 -0.00021936 -0.00037522"/>
+                <site name="mu_T2_ltm_A,mu_T2_ltm_B^p2^tarsus_T2_1_left" class="muscle" pos="0.00040239 0.031549 -0.001256"/>
                 <body name="tarsus2_T2_left" pos="0 0.031419 0" quat="0.99305 0.032903 -0.10564 0.040188">
                   <include file="include/tarsus2_T2_left.xml"/>
                   <joint name="tarsus2_T2_left" class="extend_tarsal_segment"/>
                   <geom name="tarsus2_T2_left_body" pos="-0.042375 -0.053239 -0.082591" quat="0.69348 0.064965 0.36398 -0.61838" mesh="tarsus_T2_2_left_body"/>
                   <geom name="tarsus2_T2_left_body_collision" class="collision" size="0.0014259 0.007987 0" fromto="0 0 0 0 0.018229 0"/>
                   <geom name="tarsus2_T2_left_black" class="weightless" material="black" pos="-0.042375 -0.053239 -0.082591" quat="0.69348 0.064965 0.36398 -0.61838" mesh="tarsus_T2_2_left_black"/>
+                  <site name="mu_T2_ltm_A,mu_T2_ltm_B^p3^tarsus_T2_2_left" class="muscle" pos="0.0003501 0.018009 -0.0013732"/>
                   <body name="tarsus3_T2_left" pos="0 0.018229 0" quat="0.99638 0.0048477 -0.084873 0.0018094">
                     <include file="include/tarsus3_T2_left.xml"/>
                     <joint name="tarsus3_T2_left" class="extend_tarsal_segment"/>
                     <geom name="tarsus3_T2_left_body" pos="-0.055933 -0.072048 -0.073519" quat="0.65927 0.0095441 0.4184 -0.62467" mesh="tarsus_T2_3_left_body"/>
                     <geom name="tarsus3_T2_left_body_collision" class="collision" size="0.00052157 0.0046408 0" fromto="0 0 0 0 0.011548 0"/>
                     <geom name="tarsus3_T2_left_black" class="weightless" material="black" pos="-0.055933 -0.072048 -0.073519" quat="0.65927 0.0095441 0.4184 -0.62467" mesh="tarsus_T2_3_left_black"/>
+                    <site name="mu_T2_ltm_A,mu_T2_ltm_B^p4^tarsus_T2_3_left" class="muscle" pos="4.7413e-05 0.011232 -0.00087704"/>
                     <body name="tarsus4_T2_left" pos="0 0.011548 0" quat="0.99911 0.0050418 -0.040165 0.012154">
                       <include file="include/tarsus4_T2_left.xml"/>
                       <joint name="tarsus4_T2_left" class="extend_tarsal_segment"/>
                       <geom name="tarsus4_T2_left_body" pos="-0.063642 -0.082855 -0.067872" quat="0.63433 -0.013792 0.44124 -0.63462" mesh="tarsus_T2_4_left_body"/>
                       <geom name="tarsus4_T2_left_body_collision" class="collision" size="0.00061205 0.0036847 0" fromto="0 0 0 0 0.0097462 0"/>
                       <geom name="tarsus4_T2_left_black" class="weightless" material="black" pos="-0.063642 -0.082855 -0.067872" quat="0.63433 -0.013792 0.44124 -0.63462" mesh="tarsus_T2_4_left_black"/>
+                      <site name="mu_T2_ltm_A,mu_T2_ltm_B^p5^tarsus_T2_4_left" class="muscle" pos="5.1022e-06 0.009227 -0.00052998"/>
                       <body name="tarsal_claw_T2_left" pos="0 0.0097462 0" quat="0.99654 0.063336 -0.016958 0.051078">
                         <include file="include/tarsal_claw_T2_left.xml"/>
                         <joint name="tarsal_claw_T2_left" class="extend_tarsal_claw"/>
                         <geom name="tarsal_claw_T2_left_body" pos="-0.075234 -0.09321 -0.0537" quat="0.59137 -0.042144 0.41098 -0.69253" mesh="tarsal_claw_T2_5_left_body"/>
                         <geom name="tarsal_claw_T2_left_body_collision" class="adhesion-collision" type="capsule" size="0.00081549" fromto="0 0.002 0 0 0.01 0.0006"/>
                         <geom name="tarsal_claw_T2_left_black" material="black" pos="-0.075234 -0.09321 -0.0537" quat="0.59137 -0.042144 0.41098 -0.69253" mesh="tarsal_claw_T2_5_left_black"/>
+                        <site name="mu_T2_ltm_A,mu_T2_ltm_B^ins^tarsal_claw_T2_left" class="muscle" pos="-0.00010574 0.0074933 -0.00068187"/>
                         <site name="tarsal_claw_T2_left" class="adhesion-collision" size="0.00089704" fromto="0 0.002 0 0 0.010082 0.0006"/>
                       </body>
                     </body>
@@ -1123,6 +1526,27 @@
         <geom name="hpcol_TrHP5_T2_right" class="hpcol" size="0.0022428 0.00060767 0.00057861" pos="0.0015326 -0.010498 -0.0025793" quat="-0.18514 -0.11216 -0.84653 -0.48635"/>
         <geom name="hpcol_TrHP6_T2_right" class="hpcol" size="0.0016955 0.00089756 0.00037423" pos="0.002422 -0.0079729 0.0041259" quat="-0.012021 -0.33397 -0.89785 0.28669"/>
         <geom name="hpcol_TrHP7_T2_right" class="hpcol" size="0.0019098 0.00071748 0.00035874" pos="-0.0021837 -0.0091773 0.0055735" quat="0.34241 -0.54012 -0.38649 0.66457"/>
+        <site name="mu_T2_tf_A^org^coxa_T2_right" class="muscle" pos="-0.019294 0.0014866 0.0025652"/>
+        <site name="mu_T2_tf_B^org^coxa_T2_right" class="muscle" pos="-0.021877 -0.00077412 -0.0023323"/>
+        <site name="mu_T2_tf_C^org^coxa_T2_right" class="muscle" pos="-0.020227 -0.00039243 -0.0037933"/>
+        <site name="mu_T2_tf_D^org^coxa_T2_right" class="muscle" pos="-0.018601 0.0007375 -0.0055224"/>
+        <site name="mu_T2_atf_B^org^coxa_T2_right" class="muscle" pos="-0.00036551 -0.006524 -0.0082848"/>
+        <site name="mu_T2_atf_B^p0^coxa_T2_right" class="muscle" pos="-0.0045448 -0.0076035 -0.0029624"/>
+        <site name="mu_T2_atf_A^org^coxa_T2_right" class="muscle" pos="0.00050465 -0.00052321 -0.0041243"/>
+        <site name="mu_T2_atf_C^org^coxa_T2_right" class="muscle" pos="0.00056384 -0.0020984 -0.0063288"/>
+        <site name="mu_T2_atf_D^org^coxa_T2_right" class="muscle" pos="-0.0085865 -0.0023923 -0.0072911"/>
+        <site name="mu_T2_spr_A^ins^coxa_T2_right" class="muscle" pos="-0.0049585 -0.00050832 -0.0065751"/>
+        <site name="mu_T2_spr_B^ins^coxa_T2_right" class="muscle" pos="-0.0050109 -0.00056936 -0.0080688"/>
+        <site name="mu_T2_sar^ins^coxa_T2_right" class="muscle" pos="-0.0044182 0.004431 0.0041192"/>
+        <site name="mu_T2_spr_C^ins^coxa_T2_right" class="muscle" pos="-0.0029391 0.00062662 -0.0064246"/>
+        <site name="mu_T2_sa_A^ins^coxa_T2_right" class="muscle" pos="0.00052959 -0.00052441 0.0054743"/>
+        <site name="mu_T2_sa_B^ins^coxa_T2_right" class="muscle" pos="-8.3977e-05 0.00055945 0.005366"/>
+        <site name="mu_T2_te_D^org^coxa_T2_right" class="muscle" pos="-0.0040207 0.0029071 0.004513"/>
+        <site name="mu_T2_te_C^org^coxa_T2_right" class="muscle" pos="-0.0069593 0.0023412 0.0052008"/>
+        <site name="mu_T2_te_B^org^coxa_T2_right" class="muscle" pos="-0.011727 0.0032613 0.0044106"/>
+        <site name="mu_T2_te_A^org^coxa_T2_right" class="muscle" pos="-0.019427 0.003139 0.0014583"/>
+        <site name="mu_T2_te_A,mu_T2_te_B,mu_T2_te_C,mu_T2_te_D^p0^coxa_T2_right" class="muscle" pos="-0.0014772 -0.0055069 0.0050133"/>
+        <site name="mu_T2_ste_B,mu_T2_ste_C,mu_T2_ste_D^p0^T2_coxa_right" class="muscle" pos="-0.00040241 -0.0055736 0.0043085"/>
         <body name="trochanter_T2_right" pos="0.00014004 -0.010611 0.00040876" quat="-0.63618 -0.21238 -0.47131 0.57274">
           <include file="include/trochanter_T2_right.xml"/>
           <joint name="trochanter_T2_right" class="extend_trochanter_T2"/>
@@ -1150,12 +1574,29 @@
           <geom name="hp_T2_TrHP7e_trochanter_right^trochanter_T2_right" class="hairplate" size="0.00012508 0.00043672" material="TrHP7" pos="-0.0048409 -0.0023918 0.0017564" quat="-0.58856 0.62807 0.33915 0.37961"/>
           <geom name="hp_T2_TrHP7f_trochanter_right^trochanter_T2_right" class="hairplate" size="0.0001261 0.00043555" material="TrHP7" pos="-0.0048536 -0.0021881 0.0021914" quat="-0.71554 0.65844 0.13375 0.19124"/>
           <geom name="hp_T2_TrHP7g_trochanter_right^trochanter_T2_right" class="hairplate" size="0.00012671 0.0004365" material="TrHP7" pos="-0.0054035 -0.002252 0.0010886" quat="-0.66586 0.67874 0.17721 0.25404"/>
+          <site name="mu_T2_ptf,mu_T2_tf_A,mu_T2_tf_B,mu_T2_tf_C,mu_T2_tf_D^ins^trochanter_T2_right" class="muscle" pos="-0.00087761 -0.0029133 -0.0011493"/>
+          <site name="mu_T2_tte,mu_T2_ste_A^ins^trochanter_T2_right" class="muscle" pos="-0.0026293 -0.00030375 0.0060149"/>
+          <site name="mu_T2_tte^p1^trochanter_T2_right" class="muscle" pos="-0.0047674 0.0025718 0.0012779"/>
+          <site name="mu_T2_ste_A^p0^trochanter_T2_right" class="muscle" pos="-0.0047674 0.0025718 0.0012779"/>
+          <site name="mu_T2_atf_B^ins^trochanter_T2_right" class="muscle" pos="-0.00014981 -0.0040285 -0.0012179"/>
+          <site name="mu_T2_atf_A,mu_T2_atf_C,mu_T2_atf_D^ins^trochanter_T2_right" class="muscle" pos="0.001143 -0.0020751 -0.002048"/>
+          <site name="mu_T2_frr^org^trochanter_T2_right" class="muscle" pos="0.0025891 8.5453e-06 0.0021907"/>
+          <site name="mu_T2_te_A,mu_T2_te_B,mu_T2_te_C,mu_T2_te_D^p1^trochanter_T2_right" class="muscle" pos="-0.0047562 0.0026089 0.0012552"/>
+          <site name="mu_T2_te_A,mu_T2_te_B,mu_T2_te_C,mu_T2_te_D^ins^trochanter_T2_right" class="muscle" pos="-0.0026389 -0.00025497 0.0060085"/>
+          <site name="mu_T2_ste_B,mu_T2_ste_C,mu_T2_ste_D^p1^T2_trochanter_right" class="muscle" pos="-0.0047562 0.0026089 0.0012552"/>
+          <site name="mu_T2_ste_B,mu_T2_ste_C,mu_T2_ste_D^ins^T2_trochanter_right" class="muscle" pos="-0.0026389 -0.00025497 0.0060085"/>
           <body name="femur_T2_right" pos="0.0043027 -0.010781 -0.0045995" quat="-0.79718 0.097972 -0.57038 -0.17198">
             <include file="include/femur_T2_right.xml"/>
             <joint name="femur_T2_right" class="extend_femur_T2"/>
             <geom name="femur_T2_right_body" pos="-0.062226 0.031835 0.038754" quat="-0.2915 0.57142 -0.68611 0.34316" mesh="femur_T2_right_body"/>
             <geom name="femur_T2_right_body_collision" class="collision" size="0.0045897 0.028698 0" fromto="0 0 0 0.038376 -0.051298 -0.020504"/>
             <geom name="femur_T2_right_black" class="weightless" material="black" pos="-0.062226 0.031835 0.038754" quat="-0.2915 0.57142 -0.68611 0.34316" mesh="femur_T2_right_black"/>
+            <site name="mu_T2_atif_A^org^femur_T2_right" class="muscle" pos="0.028858 -0.036512 -0.012835"/>
+            <site name="mu_T2_atif_B^org^femur_T2_right" class="muscle" pos="0.028549 -0.040548 -0.02114"/>
+            <site name="mu_T2_frr^ins^femur_T2_right" class="muscle" pos="-0.0032417 -0.0002182 0.0020822"/>
+            <site name="mu_T2_ltm_A^org^femur_T2_right" class="muscle" pos="0.00018964 -0.0025822 0.002321"/>
+            <site name="mu_T2_tie^org^femur_T2_right" class="muscle" pos="0.0049292 -0.0019314 -0.0016953"/>
+            <site name="mu_T2_tif^org^femur_T2_right" class="muscle" pos="-0.0023325 -0.0040628 -0.0032467"/>
             <body name="tibia_T2_right" pos="0.039219 -0.052425 -0.020954" quat="-0.55698 0.49995 0.3558 0.55968">
               <include file="include/tibia_T2_right.xml"/>
               <joint name="tibia_T2_right" class="extend_tibia_T2"/>
@@ -1167,6 +1608,13 @@
               <geom name="hp_T2_TbHPb_tibia_right^tibia_T2_right" class="hairplate" size="5.0272e-05 0.00023752" material="TbHP" pos="0.0032764 -0.0033836 -0.0011523" quat="-0.69193 -0.12948 -0.004221 0.71025"/>
               <geom name="hp_T2_TbHPc_tibia_right^tibia_T2_right" class="hairplate" size="4.9515e-05 0.00023905" material="TbHP" pos="0.00088791 -0.009554 -0.00075241" quat="-0.85223 -0.43282 -0.15513 0.24962"/>
               <geom name="hp_T2_TbHPd_tibia_right^tibia_T2_right" class="hairplate" size="4.9181e-05 0.00023762" material="TbHP" pos="0.0020538 -0.0078291 -0.0009312" quat="0.5757 0.42151 -0.082698 0.69575"/>
+              <site name="mu_T2_tae^org^tibia_T2_right" class="muscle" pos="-0.0013642 -0.035 -0.0029606"/>
+              <site name="mu_T2_taf^org^tibia_T2_right" class="muscle" pos="4.8181e-05 -0.040187 -0.0052957"/>
+              <site name="mu_T2_ltm_A^p0^tibia_T2_right" class="muscle" pos="0.0014001 -0.0011074 -0.0011998"/>
+              <site name="mu_T2_tie^ins^tibia_T2_right" class="muscle" pos="0.00023306 0.0018329 0.00041533"/>
+              <site name="mu_T2_tif,mu_T2_atif_A,mu_T2_atif_B^ins^tibia_T2_right" class="muscle" pos="0.0028957 -0.0024177 -0.00090405"/>
+              <site name="mu_T2_ltm_B^p0^tibia_T2_right" class="muscle" pos="0.00037698 -0.04096 -0.0026304"/>
+              <site name="mu_T2_ltm_B^org^tibia_T2_right" class="muscle" pos="-0.00041659 -0.016769 -0.0013998"/>
               <body name="tarsus1_T2_right" pos="0 -0.068326 0" quat="-0.91633 -0.3923 0.00055319 -0.080223">
                 <include file="include/tarsus1_T2_right.xml"/>
                 <site name="tarsus1_T2_right"/>
@@ -1174,30 +1622,38 @@
                 <geom name="tarsus1_T2_right_body" pos="0.019563 0.018522 0.092599" quat="-0.13803 0.74982 -0.56737 -0.31115" mesh="tarsus_T2_1_right_body"/>
                 <geom name="tarsus1_T2_right_body_collision" class="collision" size="0.0016455 0.015341 0" fromto="0 0 0 0 -0.031419 0"/>
                 <geom name="tarsus1_T2_right_black" class="weightless" material="black" pos="0.019563 0.018522 0.092599" quat="-0.13803 0.74982 -0.56737 -0.31115" mesh="tarsus_T2_1_right_black"/>
+                <site name="mu_T2_tae^ins^tarsus_T2_1_right" class="muscle" pos="-0.00061361 0.0012746 0.0014122"/>
+                <site name="mu_T2_taf^ins^tarsus_T2_1_right" class="muscle" pos="0.0001249 -0.00050495 -0.00063027"/>
+                <site name="mu_T2_ltm_A,mu_T2_ltm_B^p1^tarsus_T2_1_right" class="muscle" pos="-0.00023474 0.00021936 0.00037522"/>
+                <site name="mu_T2_ltm_A,mu_T2_ltm_B^p2^tarsus_T2_1_right" class="muscle" pos="-0.00040239 -0.031549 0.001256"/>
                 <body name="tarsus2_T2_right" pos="0 -0.031419 0" quat="-0.99305 -0.032903 0.10564 -0.040188">
                   <include file="include/tarsus2_T2_right.xml"/>
                   <joint name="tarsus2_T2_right" class="extend_tarsal_segment"/>
                   <geom name="tarsus2_T2_right_body" pos="0.042375 0.053238 0.082591" quat="-0.064965 0.69348 -0.61838 -0.36398" mesh="tarsus_T2_2_right_body"/>
                   <geom name="tarsus2_T2_right_body_collision" class="collision" size="0.0014259 0.0079869 0" fromto="0 0 0 0 -0.018229 0"/>
                   <geom name="tarsus2_T2_right_black" class="weightless" material="black" pos="0.042375 0.053238 0.082591" quat="-0.064965 0.69348 -0.61838 -0.36398" mesh="tarsus_T2_2_right_black"/>
+                  <site name="mu_T2_ltm_A,mu_T2_ltm_B^p3^tarsus_T2_2_right" class="muscle" pos="-0.0003501 -0.018009 0.0013732"/>
                   <body name="tarsus3_T2_right" pos="0 -0.018229 0" quat="-0.99638 -0.0048469 0.084873 -0.0018091">
                     <include file="include/tarsus3_T2_right.xml"/>
                     <joint name="tarsus3_T2_right" class="extend_tarsal_segment"/>
                     <geom name="tarsus3_T2_right_body" pos="0.055933 0.072048 0.073519" quat="-0.0095448 0.65927 -0.62467 -0.4184" mesh="tarsus_T2_3_right_body"/>
                     <geom name="tarsus3_T2_right_body_collision" class="collision" size="0.00052158 0.0046408 0" fromto="0 0 0 0 -0.011548 0"/>
                     <geom name="tarsus3_T2_right_black" class="weightless" material="black" pos="0.055933 0.072048 0.073519" quat="-0.0095448 0.65927 -0.62467 -0.4184" mesh="tarsus_T2_3_right_black"/>
+                    <site name="mu_T2_ltm_A,mu_T2_ltm_B^p4^tarsus_T2_3_right" class="muscle" pos="-4.7412e-05 -0.011232 0.00087704"/>
                     <body name="tarsus4_T2_right" pos="0 -0.011548 0" quat="-0.99911 -0.0050421 0.040165 -0.012154">
                       <include file="include/tarsus4_T2_right.xml"/>
                       <joint name="tarsus4_T2_right" class="extend_tarsal_segment"/>
                       <geom name="tarsus4_T2_right_body" pos="0.063642 0.082855 0.067873" quat="0.013791 0.63433 -0.63462 -0.44124" mesh="tarsus_T2_4_right_body"/>
                       <geom name="tarsus4_T2_right_body_collision" class="collision" size="0.00061205 0.0036848 0" fromto="0 0 0 0 -0.0097462 0"/>
                       <geom name="tarsus4_T2_right_black" class="weightless" material="black" pos="0.063642 0.082855 0.067873" quat="0.013791 0.63433 -0.63462 -0.44124" mesh="tarsus_T2_4_right_black"/>
+                      <site name="mu_T2_ltm_A,mu_T2_ltm_B^p5^tarsus_T2_4_right" class="muscle" pos="-5.1022e-06 -0.009227 0.00052998"/>
                       <body name="tarsal_claw_T2_right" pos="0 -0.0097462 0" quat="-0.99654 -0.063336 0.016958 -0.051078">
                         <include file="include/tarsal_claw_T2_right.xml"/>
                         <joint name="tarsal_claw_T2_right" class="extend_tarsal_claw"/>
                         <geom name="tarsal_claw_T2_right_body" pos="0.075234 0.093209 0.0537" quat="0.042143 0.59137 -0.69253 -0.41098" mesh="tarsal_claw_T2_5_right_body"/>
                         <geom name="tarsal_claw_T2_right_body_collision" class="adhesion-collision" type="capsule" size="0.0008155" fromto="0 -0.002 0 0 -0.01 -0.0006"/>
                         <geom name="tarsal_claw_T2_right_black" material="black" pos="0.075234 0.093209 0.0537" quat="0.042143 0.59137 -0.69253 -0.41098" mesh="tarsal_claw_T2_5_right_black"/>
+                        <site name="mu_T2_ltm_A,mu_T2_ltm_B^ins^tarsal_claw_T2_right" class="muscle" pos="0.00010575 -0.0074933 0.00068187"/>
                         <site name="tarsal_claw_T2_right" class="adhesion-collision" size="0.00089705" fromto="0 -0.002 0 0 -0.0099185 -0.0006"/>
                       </body>
                     </body>
@@ -1233,6 +1689,32 @@
         <geom name="hp_T3_CxHP8f_coxa_left^coxa_T3_left" class="hairplate" size="0.00014988 0.00070873" material="CHP8" pos="0.0032874 0.0065373 -0.00047591" quat="0.74672 0.62104 -0.013775 -0.23776"/>
         <geom name="hp_T3_CxHP8g_coxa_left^coxa_T3_left" class="hairplate" size="0.00015107 0.00070777" material="CHP8" pos="0.0034178 0.0064802 -3.5618e-05" quat="0.72391 0.66521 -0.10418 -0.15035"/>
         <geom name="hp_T3_CxHP8h_coxa_left^coxa_T3_left" class="hairplate" size="0.00014407 0.00071441" material="CHP8" pos="0.0036577 0.0061531 0.00046578" quat="0.6505 0.66599 -0.35698 -0.076634"/>
+        <site name="mu_T3_te^org^coxa_T3_left" class="muscle" pos="0.0067358 0.0018278 -0.0018346"/>
+        <site name="mu_T3_tte^p2^coxa_T3_left" class="muscle" pos="0.001779 0.0010559 -0.0055383"/>
+        <site name="mu_T3_tp_E^org^coxa_T3_left" class="muscle" pos="-0.0047181 0.0044047 0.0053673"/>
+        <site name="mu_T3_tp_D^org^coxa_T3_left" class="muscle" pos="-0.0059793 0.0024238 0.0097548"/>
+        <site name="mu_T3_tp_C^org^coxa_T3_left" class="muscle" pos="-0.0049747 0.0052838 0.0052088"/>
+        <site name="mu_T3_tp_B^org^coxa_T3_left" class="muscle" pos="-0.0079752 0.0053763 0.0029042"/>
+        <site name="mu_T3_tp_A^org^coxa_T3_left" class="muscle" pos="-0.0065562 0.0042198 0.0026285"/>
+        <site name="mu_T3_tf_H^org^coxa_T3_left" class="muscle" pos="-0.0073428 -0.0027841 0.0076605"/>
+        <site name="mu_T3_tf_G^org^coxa_T3_left" class="muscle" pos="0.0055433 0.0039306 -0.00047711"/>
+        <site name="mu_T3_tf_F^org^coxa_T3_left" class="muscle" pos="0.0068172 0.0021431 -8.998e-05"/>
+        <site name="mu_T3_tf_E^org^coxa_T3_left" class="muscle" pos="-0.0026148 0.006059 0.0025518"/>
+        <site name="mu_T3_tf_D^org^coxa_T3_left" class="muscle" pos="0.0013213 0.0057333 0.0018637"/>
+        <site name="mu_T3_tf_C^org^coxa_T3_left" class="muscle" pos="0.0057289 0.0040145 0.00089362"/>
+        <site name="mu_T3_tf_B^org^coxa_T3_left" class="muscle" pos="0.0079737 0.0017402 0.0011397"/>
+        <site name="mu_T3_tf_A^org^coxa_T3_left" class="muscle" pos="0.0066404 -0.0018462 0.0025544"/>
+        <site name="mu_T3_atf^org^coxa_T3_left" class="muscle" pos="-0.003564 -0.006461 0.0015544"/>
+        <site name="mu_T3_sa_B^ins^coxa_T3_left" class="muscle" pos="-0.008838 0.0035223 1.3103e-05"/>
+        <site name="mu_T3_sa_A^ins^coxa_T3_left" class="muscle" pos="-0.0087274 0.0035254 -0.00084377"/>
+        <site name="mu_T3_spr_B^ins^coxa_T3_left" class="muscle" pos="-0.0044869 -0.00672 0.00083496"/>
+        <site name="mu_T3_spr_A^ins^coxa_T3_left" class="muscle" pos="-0.0015773 -0.0066821 0.0023075"/>
+        <site name="mu_T3_sar_C^ins^coxa_T3_left" class="muscle" pos="-0.0069447 0.0057149 0.00032313"/>
+        <site name="mu_T3_sar_B^ins^coxa_T3_left" class="muscle" pos="-0.0025006 0.0065939 0.00034885"/>
+        <site name="mu_T3_sar_A^ins^coxa_T3_left" class="muscle" pos="0.0030817 0.0059386 -0.0016107"/>
+        <site name="mu_T3_pra^ins^coxa_T3_left" class="muscle" pos="0.0051253 0.0040813 -0.0031736"/>
+        <site name="mu_T3_ptf_B^p0^coxa_T3_left" class="muscle" pos="0.0047307 -0.0023727 0.00026142"/>
+        <site name="mu_T3_ptf_A^p0^coxa_T3_left" class="muscle" pos="0.0022554 -0.0044467 0.0018446"/>
         <body name="trochanter_T3_left" pos="-0.0099947 -0.0033345 0.0086099" quat="0.34627 0.69954 0.20821 0.5894">
           <include file="include/trochanter_T3_left.xml"/>
           <joint name="trochanter_T3_left" class="extend_trochanter_T3"/>
@@ -1260,12 +1742,30 @@
           <geom name="hp_T3_TrHP7e_trochanter_left^trochanter_T3_left" class="hairplate" size="0.00013487 0.00046746" material="TrHP7" pos="0.0069628 0.0019653 0.0010155" quat="0.47532 0.40481 -0.77693 -0.081072"/>
           <geom name="hp_T3_TrHP7f_trochanter_left^trochanter_T3_left" class="hairplate" size="0.00013532 0.00046652" material="TrHP7" pos="0.0069427 0.002382 0.00057517" quat="0.48088 0.56946 -0.66099 -0.08698"/>
           <geom name="hp_T3_TrHP7g_trochanter_left^trochanter_T3_left" class="hairplate" size="0.00013673 0.00046502" material="TrHP7" pos="0.0069673 0.0025423 0.000179" quat="0.055813 0.78059 0.34195 -0.52023"/>
+          <site name="mu_T3_ste,mu_T3_tte,mu_T3_te^ins^trochanter_T3_left" class="muscle" pos="0.0004599 -0.0029872 -0.0054361"/>
+          <site name="mu_T3_tp_E^ins^trochanter_T3_left" class="muscle" pos="0.0019478 -0.0022072 -0.0012427"/>
+          <site name="mu_T3_tp_D^ins^trochanter_T3_left" class="muscle" pos="0.004069 -0.0010532 -0.0014158"/>
+          <site name="mu_T3_tp_C^ins^trochanter_T3_left" class="muscle" pos="0.0041881 -0.0019151 -0.003205"/>
+          <site name="mu_T3_tp_A,mu_T3_tp_B^ins^trochanter_T3_left" class="muscle" pos="0.0031625 -0.0028465 -0.0039667"/>
+          <site name="mu_T3_tf_H^p1^trochanter_T3_left" class="muscle" pos="0.0031523 0.001251 -0.00067489"/>
+          <site name="mu_T3_tf_H^p0^trochanter_T3_left" class="muscle" pos="0.0021154 0.00142 -0.00015743"/>
+          <site name="mu_T3_tf_H^ins^trochanter_T3_left" class="muscle" pos="0.0033069 0.001065 0.00011992"/>
+          <site name="mu_T3_ptf_B,mu_T3_ptf_A,mu_T3_tf_A,mu_T3_tf_B^ins^trochanter_T3_left" class="muscle" pos="0.003345 0.002326 0.0016692"/>
+          <site name="mu_T3_tf_C,mu_T3_tf_D,mu_T3_tf_E,mu_T3_tf_F,mu_T3_tf_G^ins^trochanter_T3_left" class="muscle" pos="0.003345 0.002326 0.0016692"/>
+          <site name="mu_T3_atf^ins^trochanter_T3_left" class="muscle" pos="-0.00050342 0.0039434 0.0026206"/>
+          <site name="mu_T3_frr^org^trochanter_T3_left" class="muscle" pos="-0.0005445 -0.0012886 -0.0024309"/>
           <body name="femur_T3_left" pos="0.0053412 0.011204 0.00037429" quat="0.49776 0.60179 -0.15013 -0.60626">
             <include file="include/femur_T3_left.xml"/>
             <joint name="femur_T3_left" class="extend_femur_T3"/>
             <geom name="femur_T3_left_body" pos="0.073691 -0.026253 -0.035005" quat="0.81804 -0.16387 -0.36329 -0.4147" mesh="femur_T3_left_body"/>
             <geom name="femur_T3_left_body_collision" class="collision" size="0.004965" fromto="0.002 0.002 0.002 -0.059908 0.033447 -0.0033221"/>
             <geom name="femur_T3_left_black" class="weightless" material="black" pos="0.073691 -0.026253 -0.035005" quat="0.81804 -0.16387 -0.36329 -0.4147" mesh="femur_T3_left_black"/>
+            <site name="mu_T3_tif^org^femur_T3_left" class="muscle" pos="-0.0024068 0.0053629 -0.00058569"/>
+            <site name="mu_T3_tie^org^femur_T3_left" class="muscle" pos="-0.0062002 0.0072872 0.0047857"/>
+            <site name="mu_T3_atif_A^org^femur_T3_left" class="muscle" pos="-0.04271 0.02176 0.0012427"/>
+            <site name="mu_T3_atif_B^org^femur_T3_left" class="muscle" pos="-0.033497 0.023017 -0.0056403"/>
+            <site name="mu_T3_ltm_A^org^femur_T3_left" class="muscle" pos="-0.006544 0.003347 0.0029134"/>
+            <site name="mu_T3_frr^ins^femur_T3_left" class="muscle" pos="0.00022615 -0.003069 -0.00094034"/>
             <body name="tibia_T3_left" pos="-0.062575 0.033296 -0.0044643" quat="0.25022 -0.75479 -0.16919 0.58229">
               <include file="include/tibia_T3_left.xml"/>
               <joint name="tibia_T3_left" class="extend_tibia_T3"/>
@@ -1277,6 +1777,17 @@
               <geom name="hp_T3_TbHPb_tibia_left^tibia_T3_left" class="hairplate" size="6.8155e-05 0.00032392" material="TbHP" pos="-0.0043088 0.0043388 0.0013688" quat="0.8632 0.48516 -0.089282 0.10739"/>
               <geom name="hp_T3_TbHPc_tibia_left^tibia_T3_left" class="hairplate" size="7.8706e-05 0.00037635" material="TbHP" pos="-0.0028565 0.0086716 0.0019881" quat="0.53559 0.36186 -0.34821 0.67893"/>
               <geom name="hp_T3_TbHPd_tibia_left^tibia_T3_left" class="hairplate" size="7.7481e-05 0.00037683" material="TbHP" pos="-0.00089796 0.010142 0.002292" quat="0.76012 0.63641 0.056456 -0.1184"/>
+              <site name="mu_T3_tif^ins^tibia_T3_left" class="muscle" pos="-0.0025834 0.003891 0.00090054"/>
+              <site name="mu_T3_tie^ins^tibia_T3_left" class="muscle" pos="-0.0013138 -0.0019498 -0.001255"/>
+              <site name="mu_T3_atif_A^ins^tibia_T3_left" class="muscle" pos="-0.0029217 0.0038683 0.00099088"/>
+              <site name="mu_T3_atif_B^ins^tibia_T3_left" class="muscle" pos="-0.0019068 0.0039366 0.00071985"/>
+              <site name="mu_T3_ltm_A^p0^tibia_T3_left" class="muscle" pos="-0.0025484 -3.3931e-05 -0.00011064"/>
+              <site name="mu_T3_taf^org^tibia_T3_left" class="muscle" pos="-0.0013007 0.03668 0.0099308"/>
+              <site name="mu_T3_tae^org^tibia_T3_left" class="muscle" pos="0.00061122 0.019312 0.0040573"/>
+              <site name="mu_T3_ltm_A^p1^tibia_T3_left" class="muscle" pos="-0.00035793 0.024876 0.0050399"/>
+              <site name="mu_T3_ltm_B^p1^tibia_T3_left" class="muscle" pos="0.00067107 0.049048 0.003597"/>
+              <site name="mu_T3_ltm_B^p0^tibia_T3_left" class="muscle" pos="-0.00021103 0.03248 0.0050832"/>
+              <site name="mu_T3_ltm_B^org^tibia_T3_left" class="muscle" pos="-0.0020343 0.0065595 0.0049663"/>
               <body name="tarsus1_T3_left" pos="0 0.068553 0" quat="0.94029 0.33287 -0.050321 -0.050283">
                 <include file="include/tarsus1_T3_left.xml"/>
                 <site name="tarsus1_T3_left"/>
@@ -1284,30 +1795,38 @@
                 <geom name="tarsus1_T3_left_body" pos="0.020079 -0.089754 -0.1043" quat="0.25623 0.16324 0.17586 -0.93636" mesh="tarsus_T3_1_left_body"/>
                 <geom name="tarsus1_T3_left_body_collision" class="collision" size="0.0022093 0.014244 0" fromto="0 0 0 0 0.031785 0"/>
                 <geom name="tarsus1_T3_left_black" class="weightless" material="black" pos="0.020079 -0.089754 -0.1043" quat="0.25623 0.16324 0.17586 -0.93636" mesh="tarsus_T3_1_left_black"/>
+                <site name="mu_T3_ltm_A,mu_T3_ltm_B^p3^tarsus_T3_1_left" class="muscle" pos="0.0003934 0.031075 -0.00089232"/>
+                <site name="mu_T3_ltm_A,mu_T3_ltm_B^p2^tarsus_T3_1_left" class="muscle" pos="0.00014225 -0.00027624 -0.0010632"/>
+                <site name="mu_T3_taf^ins^tarsus_T3_1_left" class="muscle" pos="9.5034e-05 0.0019703 0.00090984"/>
+                <site name="mu_T3_tae^ins^tarsus_T3_1_left" class="muscle" pos="0.00015285 -9.1682e-05 -0.002404"/>
                 <body name="tarsus2_T3_left" pos="0 0.031785 0" quat="0.98955 0.0019576 -0.14187 -0.025512">
                   <include file="include/tarsus2_T3_left.xml"/>
                   <joint name="tarsus2_T3_left" class="extend_tarsal_segment"/>
                   <geom name="tarsus2_T3_left_body" pos="-0.0038263 -0.12154 -0.10615" quat="0.25281 0.023702 0.2127 -0.94355" mesh="tarsus_T3_2_left_body"/>
                   <geom name="tarsus2_T3_left_body_collision" class="collision" size="0.0015415 0.0080796 0" fromto="0 0 0 0 0.018472 0"/>
                   <geom name="tarsus2_T3_left_black" class="weightless" material="black" pos="-0.0038263 -0.12154 -0.10615" quat="0.25281 0.023702 0.2127 -0.94355" mesh="tarsus_T3_2_left_black"/>
+                  <site name="mu_T3_ltm_A,mu_T3_ltm_B^p4^tarsus_T3_2_left" class="muscle" pos="0.0001536 0.017653 -0.001108"/>
                   <body name="tarsus3_T3_left" pos="0 0.018472 0" quat="0.98868 -0.026316 -0.14675 0.016737">
                     <include file="include/tarsus3_T3_left.xml"/>
                     <joint name="tarsus3_T3_left" class="extend_tarsal_segment"/>
                     <geom name="tarsus3_T3_left_body" pos="-0.040083 -0.13359 -0.10692" quat="0.20232 -0.10482 0.27183 -0.93498" mesh="tarsus_T3_3_left_body"/>
                     <geom name="tarsus3_T3_left_body_collision" class="collision" size="0.00050558 0.0051821 0" fromto="0 0 0 0 0.012644 0"/>
                     <geom name="tarsus3_T3_left_black" class="weightless" material="black" pos="-0.040083 -0.13359 -0.10692" quat="0.20232 -0.10482 0.27183 -0.93498" mesh="tarsus_T3_3_left_black"/>
+                    <site name="mu_T3_ltm_A,mu_T3_ltm_B^p5^tarsus_T3_3_left" class="muscle" pos="-4.3607e-05 0.011947 -0.00064682"/>
                     <body name="tarsus4_T3_left" pos="0 0.012644 0" quat="0.9982 -0.050494 -0.027065 -0.017487">
                       <include file="include/tarsus4_T3_left.xml"/>
                       <joint name="tarsus4_T3_left" class="extend_tarsal_segment"/>
                       <geom name="tarsus4_T3_left_body" pos="-0.04126 -0.13623 -0.119" quat="0.21624 -0.12447 0.3222 -0.9132" mesh="tarsus_T3_4_left_body"/>
                       <geom name="tarsus4_T3_left_body_collision" class="collision" size="0.00058914 0.0038283 0" fromto="0 0 0 0 0.0098315 0"/>
                       <geom name="tarsus4_T3_left_black" class="weightless" material="black" pos="-0.04126 -0.13623 -0.119" quat="0.21624 -0.12447 0.3222 -0.9132" mesh="tarsus_T3_4_left_black"/>
+                      <site name="mu_T3_ltm_A,mu_T3_ltm_B^p6^tarsus_T3_4_left" class="muscle" pos="-9.9972e-06 0.0090187 -0.00042591"/>
                       <body name="tarsal_claw_T3_left" pos="0 0.0098315 0" quat="0.99916 -0.0049726 0.040676 0.0011688">
                         <include file="include/tarsal_claw_T3_left.xml"/>
                         <joint name="tarsal_claw_T3_left" class="extend_tarsal_claw"/>
                         <geom name="tarsal_claw_T3_left_body" pos="-0.031731 -0.14478 -0.12342" quat="0.22872 -0.085769 0.31782 -0.91615" mesh="tarsal_claw_T3_5_left_body"/>
                         <geom name="tarsal_claw_T3_left_body_collision" class="adhesion-collision" type="capsule" size="0.00079499" fromto="0 0.002 0 0 0.011 0.0008"/>
                         <geom name="tarsal_claw_T3_left_black" material="black" pos="-0.031731 -0.14478 -0.12342" quat="0.22872 -0.085769 0.31782 -0.91615" mesh="tarsal_claw_T3_5_left_black"/>
+                        <site name="mu_T3_ltm_A,mu_T3_ltm_B^ins^tarsal_claw_T3_left" class="muscle" pos="-9.0294e-05 0.0091068 -0.0001692"/>
                         <site name="tarsal_claw_T3_left" class="adhesion-collision" size="0.00087449" fromto="0 0.002 0 0 0.011079 0.0008"/>
                       </body>
                     </body>
@@ -1343,6 +1862,32 @@
         <geom name="hpcol_TrHP6_T3_right" class="hpcol" size="0.0012639 0.00044996 0.00029007" pos="0.009357 -0.0022593 -0.012095" quat="0.31163 0.01652 -0.53638 0.78416"/>
         <geom name="hpcol_TrHP7_T3_right" class="hpcol" size="0.0012961 0.0006446 0.0003223" pos="0.006847 0.00018456 -0.015234" quat="0.40763 0.098508 -0.90722 -0.032926"/>
         <geom name="hpcol_TrHP5_T3_right" class="hpcol" size="0.0013429 0.00041508 0.00032129" pos="0.011425 0.0052591 -0.0042588" quat="0.17555 -0.085758 0.49045 0.84929"/>
+        <site name="mu_T3_te^org^coxa_T3_right" class="muscle" pos="-0.0067357 -0.0018278 0.0018346"/>
+        <site name="mu_T3_tte^p2^coxa_T3_right" class="muscle" pos="-0.001779 -0.0010559 0.0055383"/>
+        <site name="mu_T3_tp_E^org^coxa_T3_right" class="muscle" pos="0.0047181 -0.0044046 -0.0053673"/>
+        <site name="mu_T3_tp_D^org^coxa_T3_right" class="muscle" pos="0.0059793 -0.0024238 -0.0097548"/>
+        <site name="mu_T3_tp_C^org^coxa_T3_right" class="muscle" pos="0.0049747 -0.0052837 -0.0052088"/>
+        <site name="mu_T3_tp_B^org^coxa_T3_right" class="muscle" pos="0.0079752 -0.0053763 -0.0029042"/>
+        <site name="mu_T3_tp_A^org^coxa_T3_right" class="muscle" pos="0.0065562 -0.0042198 -0.0026285"/>
+        <site name="mu_T3_tf_H^org^coxa_T3_right" class="muscle" pos="0.0073428 0.0027841 -0.0076605"/>
+        <site name="mu_T3_tf_G^org^coxa_T3_right" class="muscle" pos="-0.0055433 -0.0039306 0.00047711"/>
+        <site name="mu_T3_tf_F^org^coxa_T3_right" class="muscle" pos="-0.0068172 -0.002143 8.9981e-05"/>
+        <site name="mu_T3_tf_E^org^coxa_T3_right" class="muscle" pos="0.0026148 -0.006059 -0.0025518"/>
+        <site name="mu_T3_tf_D^org^coxa_T3_right" class="muscle" pos="-0.0013213 -0.0057333 -0.0018637"/>
+        <site name="mu_T3_tf_C^org^coxa_T3_right" class="muscle" pos="-0.0057289 -0.0040144 -0.00089362"/>
+        <site name="mu_T3_tf_B^org^coxa_T3_right" class="muscle" pos="-0.0079737 -0.0017402 -0.0011397"/>
+        <site name="mu_T3_tf_A^org^coxa_T3_right" class="muscle" pos="-0.0066404 0.0018462 -0.0025544"/>
+        <site name="mu_T3_atf^org^coxa_T3_right" class="muscle" pos="0.003564 0.006461 -0.0015544"/>
+        <site name="mu_T3_sa_B^ins^coxa_T3_right" class="muscle" pos="0.008838 -0.0035223 -1.3104e-05"/>
+        <site name="mu_T3_sa_A^ins^coxa_T3_right" class="muscle" pos="0.0087274 -0.0035253 0.00084376"/>
+        <site name="mu_T3_spr_B^ins^coxa_T3_right" class="muscle" pos="0.0044869 0.00672 -0.00083496"/>
+        <site name="mu_T3_spr_A^ins^coxa_T3_right" class="muscle" pos="0.0015773 0.0066821 -0.0023075"/>
+        <site name="mu_T3_sar_C^ins^coxa_T3_right" class="muscle" pos="0.0069447 -0.0057149 -0.00032313"/>
+        <site name="mu_T3_sar_B^ins^coxa_T3_right" class="muscle" pos="0.0025006 -0.0065939 -0.00034884"/>
+        <site name="mu_T3_sar_A^ins^coxa_T3_right" class="muscle" pos="-0.0030817 -0.0059386 0.0016107"/>
+        <site name="mu_T3_pra^ins^coxa_T3_right" class="muscle" pos="-0.0051253 -0.0040813 0.0031736"/>
+        <site name="mu_T3_ptf_B^p0^coxa_T3_right" class="muscle" pos="-0.0047307 0.0023727 -0.00026142"/>
+        <site name="mu_T3_ptf_A^p0^coxa_T3_right" class="muscle" pos="-0.0022555 0.0044467 -0.0018446"/>
         <body name="trochanter_T3_right" pos="0.0099949 0.0033345 -0.0086099" quat="-0.34628 -0.69954 -0.2082 -0.58939">
           <include file="include/trochanter_T3_right.xml"/>
           <joint name="trochanter_T3_right" class="extend_trochanter_T3"/>
@@ -1370,12 +1915,30 @@
           <geom name="hp_T3_TrHP7e_trochanter_right^trochanter_T3_right" class="hairplate" size="0.00013487 0.00046746" material="TrHP7" pos="-0.0069628 -0.0019653 -0.0010155" quat="-0.40481 0.47532 -0.081072 0.77693"/>
           <geom name="hp_T3_TrHP7f_trochanter_right^trochanter_T3_right" class="hairplate" size="0.00013532 0.00046652" material="TrHP7" pos="-0.0069427 -0.002382 -0.00057517" quat="-0.56945 0.48088 -0.08698 0.66099"/>
           <geom name="hp_T3_TrHP7g_trochanter_right^trochanter_T3_right" class="hairplate" size="0.00013673 0.00046502" material="TrHP7" pos="-0.0069673 -0.0025423 -0.000179" quat="-0.78059 0.055813 -0.52023 -0.34195"/>
+          <site name="mu_T3_ste,mu_T3_tte,mu_T3_te^ins^trochanter_T3_right" class="muscle" pos="-0.00045989 0.0029872 0.0054361"/>
+          <site name="mu_T3_tp_E^ins^trochanter_T3_right" class="muscle" pos="-0.0019478 0.0022072 0.0012427"/>
+          <site name="mu_T3_tp_D^ins^trochanter_T3_right" class="muscle" pos="-0.004069 0.0010532 0.0014158"/>
+          <site name="mu_T3_tp_C^ins^trochanter_T3_right" class="muscle" pos="-0.0041881 0.0019151 0.003205"/>
+          <site name="mu_T3_tp_A,mu_T3_tp_B^ins^trochanter_T3_right" class="muscle" pos="-0.0031625 0.0028465 0.0039667"/>
+          <site name="mu_T3_tf_H^p1^trochanter_T3_right" class="muscle" pos="-0.0031523 -0.001251 0.00067489"/>
+          <site name="mu_T3_tf_H^p0^trochanter_T3_right" class="muscle" pos="-0.0021154 -0.00142 0.00015743"/>
+          <site name="mu_T3_tf_H^ins^trochanter_T3_right" class="muscle" pos="-0.0033069 -0.001065 -0.00011992"/>
+          <site name="mu_T3_ptf_B,mu_T3_ptf_A,mu_T3_tf_A,mu_T3_tf_B^ins^trochanter_T3_right" class="muscle" pos="-0.003345 -0.002326 -0.0016692"/>
+          <site name="mu_T3_tf_C,mu_T3_tf_D,mu_T3_tf_E,mu_T3_tf_F,mu_T3_tf_G^ins^trochanter_T3_right" class="muscle" pos="-0.003345 -0.002326 -0.0016692"/>
+          <site name="mu_T3_atf^ins^trochanter_T3_right" class="muscle" pos="0.00050342 -0.0039434 -0.0026205"/>
+          <site name="mu_T3_frr^org^trochanter_T3_right" class="muscle" pos="0.0005445 0.0012886 0.0024309"/>
           <body name="femur_T3_right" pos="-0.0053412 -0.011204 -0.00037414" quat="-0.49775 -0.60179 0.15012 0.60626">
             <include file="include/femur_T3_right.xml"/>
             <joint name="femur_T3_right" class="extend_femur_T3"/>
             <geom name="femur_T3_right_body" pos="-0.073691 0.026253 0.035004" quat="0.16387 0.81804 -0.41469 0.36329" mesh="femur_T3_right_body"/>
             <geom name="femur_T3_right_body_collision" class="collision" size="0.0049657" fromto="-0.002 -0.002 -0.002 0.059908 -0.033447 0.003322"/>
             <geom name="femur_T3_right_black" class="weightless" material="black" pos="-0.073691 0.026253 0.035004" quat="0.16387 0.81804 -0.41469 0.36329" mesh="femur_T3_right_black"/>
+            <site name="mu_T3_tif^org^femur_T3_right" class="muscle" pos="0.0024068 -0.0053629 0.00058568"/>
+            <site name="mu_T3_tie^org^femur_T3_right" class="muscle" pos="0.0062002 -0.0072872 -0.0047857"/>
+            <site name="mu_T3_atif_A^org^femur_T3_right" class="muscle" pos="0.04271 -0.02176 -0.0012427"/>
+            <site name="mu_T3_atif_B^org^femur_T3_right" class="muscle" pos="0.033497 -0.023017 0.0056403"/>
+            <site name="mu_T3_ltm_A^org^femur_T3_right" class="muscle" pos="0.006544 -0.003347 -0.0029134"/>
+            <site name="mu_T3_frr^ins^femur_T3_right" class="muscle" pos="-0.00022614 0.003069 0.00094034"/>
             <body name="tibia_T3_right" pos="0.062575 -0.033296 0.0044642" quat="-0.25021 0.75479 0.16919 -0.58229">
               <include file="include/tibia_T3_right.xml"/>
               <joint name="tibia_T3_right" class="extend_tibia_T3"/>
@@ -1387,6 +1950,17 @@
               <geom name="hp_T3_TbHPb_tibia_right^tibia_T3_right" class="hairplate" size="6.8155e-05 0.00032392" material="TbHP" pos="0.0043088 -0.0043388 -0.0013688" quat="-0.48516 0.8632 0.10739 0.089282"/>
               <geom name="hp_T3_TbHPc_tibia_right^tibia_T3_right" class="hairplate" size="7.8706e-05 0.00037635" material="TbHP" pos="0.0028565 -0.0086716 -0.0019881" quat="-0.36186 0.53559 0.67893 0.34821"/>
               <geom name="hp_T3_TbHPd_tibia_right^tibia_T3_right" class="hairplate" size="7.7481e-05 0.00037683" material="TbHP" pos="0.00089796 -0.010142 -0.002292" quat="-0.63641 0.76012 -0.1184 -0.056456"/>
+              <site name="mu_T3_tif^ins^tibia_T3_right" class="muscle" pos="0.0025834 -0.003891 -0.00090054"/>
+              <site name="mu_T3_tie^ins^tibia_T3_right" class="muscle" pos="0.0013138 0.0019498 0.001255"/>
+              <site name="mu_T3_atif_A^ins^tibia_T3_right" class="muscle" pos="0.0029216 -0.0038682 -0.00099088"/>
+              <site name="mu_T3_atif_B^ins^tibia_T3_right" class="muscle" pos="0.0019068 -0.0039366 -0.00071985"/>
+              <site name="mu_T3_ltm_A^p0^tibia_T3_right" class="muscle" pos="0.0025484 3.393e-05 0.00011063"/>
+              <site name="mu_T3_taf^org^tibia_T3_right" class="muscle" pos="0.0013007 -0.03668 -0.0099309"/>
+              <site name="mu_T3_tae^org^tibia_T3_right" class="muscle" pos="-0.00061122 -0.019312 -0.0040573"/>
+              <site name="mu_T3_ltm_A^p1^tibia_T3_right" class="muscle" pos="0.00035793 -0.024876 -0.0050399"/>
+              <site name="mu_T3_ltm_B^p1^tibia_T3_right" class="muscle" pos="-0.00067109 -0.049048 -0.003597"/>
+              <site name="mu_T3_ltm_B^p0^tibia_T3_right" class="muscle" pos="0.00021102 -0.03248 -0.0050833"/>
+              <site name="mu_T3_ltm_B^org^tibia_T3_right" class="muscle" pos="0.0020343 -0.0065595 -0.0049663"/>
               <body name="tarsus1_T3_right" pos="0 -0.068553 0" quat="-0.94029 -0.33287 0.050323 0.050281">
                 <include file="include/tarsus1_T3_right.xml"/>
                 <site name="tarsus1_T3_right"/>
@@ -1394,30 +1968,38 @@
                 <geom name="tarsus1_T3_right_body" pos="-0.020079 0.089754 0.1043" quat="-0.16324 0.25623 -0.93636 -0.17586" mesh="tarsus_T3_1_right_body"/>
                 <geom name="tarsus1_T3_right_body_collision" class="collision" size="0.0022097 0.014231 0" fromto="0 0 0 0 -0.031786 0"/>
                 <geom name="tarsus1_T3_right_black" class="weightless" material="black" pos="-0.020079 0.089754 0.1043" quat="-0.16324 0.25623 -0.93636 -0.17586" mesh="tarsus_T3_1_right_black"/>
+                <site name="mu_T3_ltm_A,mu_T3_ltm_B^p3^tarsus_T3_1_right" class="muscle" pos="-0.0003934 -0.031076 0.00089229"/>
+                <site name="mu_T3_ltm_A,mu_T3_ltm_B^p2^tarsus_T3_1_right" class="muscle" pos="-0.00014225 0.00027624 0.0010632"/>
+                <site name="mu_T3_taf^ins^tarsus_T3_1_right" class="muscle" pos="-9.5034e-05 -0.0019703 -0.00090984"/>
+                <site name="mu_T3_tae^ins^tarsus_T3_1_right" class="muscle" pos="-0.00015285 9.168e-05 0.002404"/>
                 <body name="tarsus2_T3_right" pos="0 -0.031786 0" quat="-0.98955 -0.0019572 0.14187 0.025511">
                   <include file="include/tarsus2_T3_right.xml"/>
                   <joint name="tarsus2_T3_right" class="extend_tarsal_segment"/>
                   <geom name="tarsus2_T3_right_body" pos="0.0038266 0.12154 0.10615" quat="-0.023704 0.25281 -0.94355 -0.2127" mesh="tarsus_T3_2_right_body"/>
                   <geom name="tarsus2_T3_right_body_collision" class="collision" size="0.0015421 0.008075 0" fromto="0 0 0 0 -0.018472 0"/>
                   <geom name="tarsus2_T3_right_black" class="weightless" material="black" pos="0.0038266 0.12154 0.10615" quat="-0.023704 0.25281 -0.94355 -0.2127" mesh="tarsus_T3_2_right_black"/>
+                  <site name="mu_T3_ltm_A,mu_T3_ltm_B^p4^tarsus_T3_2_right" class="muscle" pos="-0.0001536 -0.017653 0.001108"/>
                   <body name="tarsus3_T3_right" pos="0 -0.018472 0" quat="-0.98868 0.026316 0.14675 -0.016736">
                     <include file="include/tarsus3_T3_right.xml"/>
                     <joint name="tarsus3_T3_right" class="extend_tarsal_segment"/>
                     <geom name="tarsus3_T3_right_body" pos="0.040083 0.13359 0.10692" quat="0.10482 0.20232 -0.93498 -0.27183" mesh="tarsus_T3_3_right_body"/>
                     <geom name="tarsus3_T3_right_body_collision" class="collision" size="0.00050555 0.0051824 0" fromto="0 0 0 0 -0.012644 0"/>
                     <geom name="tarsus3_T3_right_black" class="weightless" material="black" pos="0.040083 0.13359 0.10692" quat="0.10482 0.20232 -0.93498 -0.27183" mesh="tarsus_T3_3_right_black"/>
+                    <site name="mu_T3_ltm_A,mu_T3_ltm_B^p5^tarsus_T3_3_right" class="muscle" pos="4.3608e-05 -0.011947 0.00064683"/>
                     <body name="tarsus4_T3_right" pos="0 -0.012644 0" quat="-0.9982 0.050494 0.027064 0.017486">
                       <include file="include/tarsus4_T3_right.xml"/>
                       <joint name="tarsus4_T3_right" class="extend_tarsal_segment"/>
                       <geom name="tarsus4_T3_right_body" pos="0.04126 0.13623 0.119" quat="0.12447 0.21624 -0.9132 -0.3222" mesh="tarsus_T3_4_right_body"/>
                       <geom name="tarsus4_T3_right_body_collision" class="collision" size="0.00058912 0.0038284 0" fromto="0 0 0 0 -0.0098315 0"/>
                       <geom name="tarsus4_T3_right_black" class="weightless" material="black" pos="0.04126 0.13623 0.119" quat="0.12447 0.21624 -0.9132 -0.3222" mesh="tarsus_T3_4_right_black"/>
+                      <site name="mu_T3_ltm_A,mu_T3_ltm_B^p6^tarsus_T3_4_right" class="muscle" pos="9.9971e-06 -0.0090187 0.00042591"/>
                       <body name="tarsal_claw_T3_right" pos="0 -0.0098315 0" quat="-0.99916 0.004972 -0.040678 -0.0011703">
                         <include file="include/tarsal_claw_T3_right.xml"/>
                         <joint name="tarsal_claw_T3_right" class="extend_tarsal_claw"/>
                         <geom name="tarsal_claw_T3_right_body" pos="0.031732 0.14477 0.12342" quat="0.085767 0.22872 -0.91615 -0.31782" mesh="tarsal_claw_T3_5_right_body"/>
                         <geom name="tarsal_claw_T3_right_body_collision" class="adhesion-collision" type="capsule" size="0.00079498" fromto="0 -0.002 0 0 -0.011 -0.0008"/>
                         <geom name="tarsal_claw_T3_right_black" material="black" pos="0.031732 0.14477 0.12342" quat="0.085767 0.22872 -0.91615 -0.31782" mesh="tarsal_claw_T3_5_right_black"/>
+                        <site name="mu_T3_ltm_A,mu_T3_ltm_B^ins^tarsal_claw_T3_right" class="muscle" pos="9.0294e-05 -0.0091068 0.0001692"/>
                         <site name="tarsal_claw_T3_right" class="adhesion-collision" size="0.00087448" fromto="0 -0.002 0 0 -0.010921 -0.0008"/>
                       </body>
                     </body>
@@ -3215,6 +3797,7 @@
     <touch name="touch_tarsal_claw_T2_right" site="tarsal_claw_T2_right"/>
     <touch name="touch_tarsal_claw_T3_left" site="tarsal_claw_T3_left"/>
     <touch name="touch_tarsal_claw_T3_right" site="tarsal_claw_T3_right"/>
+    <include file="include/bristle_sensors.xml"/>
     <include file="include/feco_sensors.xml"/>
   </sensor>
 

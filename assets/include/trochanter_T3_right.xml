@@ -15,18 +15,6 @@
   <site name="cs_T3_TrFA^trochanter_T3_right%.015" class="camp_sens" pos="-0.0042649 -0.0072333 -0.003567" quat="0.48073 -0.60171 -0.62756 0.11405" size="0.00025604 0.00018824 0.00018812"/>
   <site name="cs_T3_TrFA^trochanter_T3_right%.016" class="camp_sens" pos="-0.0047026 -0.0073224 -0.0035261" quat="0.51083 -0.55562 -0.63368 0.16965" size="0.00025256 0.00018976 0.00018945"/>
   <site name="cs_T3_TrFA^trochanter_T3_right%.001" class="camp_sens" pos="-0.0036541 -0.0075643 -0.0039428" quat="0.56554 -0.57943 -0.57723 0.106" size="0.00019745 0.0001681 0.0001681"/>
-  <site name="mu_T3_ste,mu_T3_tte,mu_T3_te^ins^trochanter_T3_right" class="muscle" pos="-0.00045989 0.0029872 0.0054361"/>
-  <site name="mu_T3_tp_E^ins^trochanter_T3_right" class="muscle" pos="-0.0019478 0.0022072 0.0012427"/>
-  <site name="mu_T3_tp_D^ins^trochanter_T3_right" class="muscle" pos="-0.004069 0.0010532 0.0014158"/>
-  <site name="mu_T3_tp_C^ins^trochanter_T3_right" class="muscle" pos="-0.0041881 0.0019151 0.003205"/>
-  <site name="mu_T3_tp_A,mu_T3_tp_B^ins^trochanter_T3_right" class="muscle" pos="-0.0031625 0.0028465 0.0039667"/>
-  <site name="mu_T3_tf_H^p1^trochanter_T3_right" class="muscle" pos="-0.0031523 -0.001251 0.00067489"/>
-  <site name="mu_T3_tf_H^p0^trochanter_T3_right" class="muscle" pos="-0.0021154 -0.00142 0.00015743"/>
-  <site name="mu_T3_tf_H^ins^trochanter_T3_right" class="muscle" pos="-0.0033069 -0.001065 -0.00011992"/>
-  <site name="mu_T3_ptf_B,mu_T3_ptf_A,mu_T3_tf_A,mu_T3_tf_B^ins^trochanter_T3_right" class="muscle" pos="-0.003345 -0.002326 -0.0016692"/>
-  <site name="mu_T3_tf_C,mu_T3_tf_D,mu_T3_tf_E,mu_T3_tf_F,mu_T3_tf_G^ins^trochanter_T3_right" class="muscle" pos="-0.003345 -0.002326 -0.0016692"/>
-  <site name="mu_T3_atf^ins^trochanter_T3_right" class="muscle" pos="0.00050342 -0.0039434 -0.0026205"/>
-  <site name="mu_T3_frr^org^trochanter_T3_right" class="muscle" pos="0.0005445 0.0012886 0.0024309"/>
   <site name="br_T3_trochanter_right_2248^trochanter_T3_right" class="bristle" pos="-0.0022345 -0.011758 0.0042142"/>
   <site name="br_T3_trochanter_right_2250^trochanter_T3_right" class="bristle" pos="-0.0024387 -0.0095791 0.0061745"/>
   <site name="br_T3_trochanter_right_2252^trochanter_T3_right" class="bristle" pos="-0.0039262 -0.0044034 0.0064036"/>
