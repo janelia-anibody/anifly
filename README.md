@@ -25,8 +25,9 @@ mechanosensation, proprioception, and musculature.
 `assets/female-simple.xml` is a simplified version of the full model, controlled
 via actuators that apply torque at individual joints rather than muscles.
 
-`assets/female-full-with-floor.xml` and `assets/female-simple-with-floor.xml`
-are convenience models that include both a fly and a floor for it to stand on.
+`assets/world-with-female-full.xml` and `assets/world-with-female-simple.xml`
+are convenience models that include a fly, a floor for it to stand on, and
+lights to illuminate it.
 
 ## Citation
 
