@@ -154,4 +154,5 @@
   <site name="hp_T2_TbHPb_tibia_left^tibia_T2_left" class="hairplate" pos="-0.0032764 0.0033836 0.0011523" quat="-0.12948 0.69193 -0.71025 -0.004221" size="5.0272e-05 0.00023752"/>
   <site name="hp_T2_TbHPc_tibia_left^tibia_T2_left" class="hairplate" pos="-0.00088791 0.009554 0.00075241" quat="-0.43282 0.85223 -0.24962 -0.15513" size="4.9515e-05 0.00023905"/>
   <site name="hp_T2_TbHPd_tibia_left^tibia_T2_left" class="hairplate" pos="-0.0020538 0.0078291 0.0009312" quat="0.42151 -0.5757 -0.69575 -0.082697" size="4.9181e-05 0.00023762"/>
+  <site name="cscapanchor_femur_T2_left" group="5"/>
 </mujoco>

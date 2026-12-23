@@ -97,4 +97,5 @@
   <site name="br_T1_tarsus_1_right_1066^tarsus_T1_1_right" class="bristle" pos="1.6003e-05 -0.020611 0.00011887"/>
   <site name="br_T1_tarsus_1_right_1068^tarsus_T1_1_right" class="bristle" pos="-0.0028942 -0.013606 -0.0012576"/>
   <site name="br_T1_tarsus_1_right_1070^tarsus_T1_1_right" class="bristle" pos="-0.0023772 -0.0064929 -0.00068835"/>
+  <site name="cscapanchor_tibia_T1_right" group="5"/>
 </mujoco>
