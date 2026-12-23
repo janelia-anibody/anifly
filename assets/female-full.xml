@@ -1,10 +1,6 @@
 <mujoco model="fruitfly">
   <compiler autolimits="true" angle="radian" meshdir="meshes"/>
 
-  <option timestep="0.0001" gravity="0 0 -980.66" density="0.0012754" viscosity="0.000185" cone="elliptic" noslip_iterations="3"/>
-
-  <size njmax="300" nconmax="100" nkey="1"/>
-
   <default>
     <mesh scale="0.1 0.1 0.1"/>
     <geom friction="0.5" solref="0.0002 1" solimp="0.95 0.99 0.01"/>
@@ -295,16 +291,6 @@
     </default>
   </default>
 
-  <statistic meansize="0.02"/>
-
-  <visual>
-    <global offwidth="3840" offheight="2160"/>
-    <quality shadowsize="8192" offsamples="24"/>
-    <headlight ambient="0.4 0.4 0.4" diffuse="0.8 0.8 0.8" specular="0.1 0.1 0.1"/>
-    <map stiffness="10000" stiffnessrot="50000" force="2e-05"/>
-    <scale jointlength="1" jointwidth="0.02" framelength="1" framewidth="0.03"/>
-  </visual>
-
   <asset>
     <material name="lower" shininess="0.6" rgba="1 0.93869 0.5972 1"/>
     <material name="HP_neck" specular="1" shininess="0.75493" rgba="0.40198 0.061246 0.4452 1"/>
@@ -535,7 +521,6 @@
     <body name="thorax" childclass="body">
       <include file="include/thorax.xml"/>
       <freejoint name="free"/>
-      <light name="right" pos="0 -1 1" dir="0 1 -1" diffuse="0.3 0.3 0.3" mode="trackcom"/>
       <camera name="track1" pos="0.6 0.6 0.22" quat="0.31246 0.22094 0.5334 0.75434" mode="trackcom"/>
       <camera name="track2" pos="-0.0225 -0.9 0.063" quat="0.725 0.688 0 0" mode="trackcom"/>
       <camera name="track3" pos="-0.9 -0.9 0.9" quat="0.82047 0.42471 -0.17592 -0.33985" mode="trackcom"/>
@@ -543,8 +528,6 @@
       <camera name="side" pos="-0.045 0.424 -0.035" xyaxes="-1 0 0 0 0 1" mode="track"/>
       <camera name="bottom" pos="0.01 0 -0.516" xyaxes="0 1 0 0.991 0 0.136" mode="track"/>
       <camera name="hero" pos="0.271 0.27 -0.044" xyaxes="-0.641 0.767 0 -0.045 -0.037 0.998" mode="track"/>
-      <light name="left" pos="0 1 1" dir="0 -1 -1" diffuse="0.3 0.3 0.3" mode="trackcom"/>
-      <light name="tracking" pos="0 0 1" mode="trackcom"/>
       <site name="thorax"/>
       <site name="hover_up_dir" pos="0.02625 0 0.02625" quat="0.91531 0 0.40275 0"/>
       <geom name="thorax_body" mass="0.00034" pos="-0.013811 -5.189e-07 -0.13386" quat="-0.70711 2.8965e-06 2.473e-06 0.70711" mesh="thorax_body"/>
@@ -3802,5 +3785,4 @@
     <include file="include/feco_sensors.xml"/>
     <include file="include/hair_plate_sensors.xml"/>
   </sensor>
-
 </mujoco>

@@ -23,6 +23,10 @@ XML_PATHS = [
 MUSCLE_XML_PATHS = [
     os.path.join(root_dir, "assets/female-full.xml"),
 ]
+WORLD_XML_PATHS = [
+    os.path.join(root_dir, "assets/world-with-female-simple.xml"),
+    os.path.join(root_dir, "assets/world-with-female-full.xml"),
+]
 INCLUDE_DIR = os.path.join(root_dir, "assets/include")
 
 
@@ -30,7 +34,7 @@ def is_rel_close(a, b, rel_tol):
     return bool(abs(a - b) <= rel_tol * max(abs(a), abs(b)))
 
 
-@pytest.mark.parametrize("xml_path", XML_PATHS, ids=os.path.basename)
+@pytest.mark.parametrize("xml_path", WORLD_XML_PATHS, ids=os.path.basename)
 def test_compiles_and_steps(xml_path):
     model = MjModel.from_xml_path(str(xml_path))
     data = MjData(model)

@@ -1,0 +1,28 @@
+<mujoco>
+  <option timestep="0.0001" gravity="0 0 -980.66" density="0.0012754" viscosity="0.000185" cone="elliptic" noslip_iterations="3"/>
+  <size njmax="300" nconmax="100" nkey="1"/>
+  <statistic meansize="0.02"/>
+
+  <visual>
+    <global offwidth="3840" offheight="2160"/>
+    <quality shadowsize="8192" offsamples="24"/>
+    <headlight ambient="0.4 0.4 0.4" diffuse="0.8 0.8 0.8" specular="0.1 0.1 0.1"/>
+    <map stiffness="10000" stiffnessrot="50000" force="2e-05"/>
+    <scale jointlength="1.2" jointwidth="0.07" framelength="1" framewidth="0.03"/>
+  </visual>
+
+  <asset>
+    <texture name="grid" type="2d" builtin="checker" rgb1=".1 .2 .3" rgb2=".2 .3 .4" width="300" height="300" mark="edge" markrgb=".2 .3 .4"/>
+    <material name="grid" texture="grid" texrepeat="1 1" texuniform="true" reflectance=".2"/>
+    <texture name="skybox" type="skybox" builtin="gradient" rgb1=".4 .6 .8" rgb2="0 0 0" width="100" height="100"/>
+    <model name="fly" file="female-simple.xml"/>
+  </asset>
+
+  <worldbody>
+    <light name="right" pos="0 -3.75 3.75" diffuse="0.3 0.3 0.3" mode="targetbodycom" target="fly/thorax" cutoff="15" exponent="128" range="20"/>
+    <light name="left" pos="0 3.75 3.75" diffuse="0.3 0.3 0.3" mode="targetbodycom" target="fly/thorax" cutoff="15" exponent="128" range="20"/>
+    <light name="tracking" pos="0 0 5" mode="targetbodycom" target="fly/thorax" cutoff="15" exponent="128" range="20"/>
+    <geom name="floor" type="plane" size="5 5 .1" material="grid" pos="0 0 -0.116" friction="0.5" solref="0.0002 1" solimp="0.95 0.99 0.01"/>
+    <attach model="fly" body="thorax" prefix="fly/"/>
+  </worldbody>
+</mujoco>
