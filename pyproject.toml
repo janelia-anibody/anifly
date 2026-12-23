@@ -21,4 +21,4 @@ typeCheckingMode = "standard"
 
 [tool.ruff]
 preview = true
-lint.ignore = ["NPY002"]
+lint.ignore = ["FURB142", "NPY002"]
