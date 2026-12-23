@@ -55,4 +55,5 @@
   <site name="br_T3_tarsus_2_right_3288^tarsus_T3_2_right" class="bristle" pos="0.0010967 -0.017694 0.0017009"/>
   <site name="br_T3_tarsus_2_right_3290^tarsus_T3_2_right" class="bristle" pos="0.0013262 -0.018233 0.0014109"/>
   <site name="br_T3_tarsus_2_right_3292^tarsus_T3_2_right" class="bristle" pos="0.0015804 -0.018544 0.00099734"/>
+  <site name="cscapanchor_tarsus1_T3_right" group="5"/>
 </mujoco>

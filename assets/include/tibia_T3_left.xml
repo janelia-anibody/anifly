@@ -192,4 +192,5 @@
   <site name="hp_T3_TbHPb_tibia_left^tibia_T3_left" class="hairplate" pos="-0.0043088 0.0043388 0.0013688" quat="0.8632 0.48516 -0.089282 0.10739" size="6.8155e-05 0.00032392"/>
   <site name="hp_T3_TbHPc_tibia_left^tibia_T3_left" class="hairplate" pos="-0.0028565 0.0086716 0.0019881" quat="0.53559 0.36186 -0.34821 0.67893" size="7.8706e-05 0.00037635"/>
   <site name="hp_T3_TbHPd_tibia_left^tibia_T3_left" class="hairplate" pos="-0.00089796 0.010142 0.002292" quat="0.76012 0.63641 0.056456 -0.1184" size="7.7481e-05 0.00037683"/>
+  <site name="cscapanchor_femur_T3_left" group="5"/>
 </mujoco>

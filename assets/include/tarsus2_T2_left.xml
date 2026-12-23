@@ -37,4 +37,5 @@
   <site name="br_T2_tarsus_2_left_2102^tarsus_T2_2_left" class="bristle" pos="-0.00026969 0.01051 -0.0023628"/>
   <site name="br_T2_tarsus_2_left_2104^tarsus_T2_2_left" class="bristle" pos="-0.00063464 0.012657 -0.0023104"/>
   <site name="br_T2_tarsus_2_left_2106^tarsus_T2_2_left" class="bristle" pos="-0.0010928 0.0094898 -0.0019381"/>
+  <site name="cscapanchor_tarsus1_T2_left" group="5"/>
 </mujoco>

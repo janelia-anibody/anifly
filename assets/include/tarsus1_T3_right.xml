@@ -153,4 +153,5 @@
   <site name="br_T3_tarsus_1_right_3176^tarsus_T3_1_right" class="bristle" pos="-0.001708 -0.029378 -0.00071305"/>
   <site name="br_T3_tarsus_1_right_3178^tarsus_T3_1_right" class="bristle" pos="-0.00060486 -0.02454 -0.0014189"/>
   <site name="br_T3_tarsus_1_right_3180^tarsus_T3_1_right" class="bristle" pos="-0.00074317 -0.030149 -0.0012533"/>
+  <site name="cscapanchor_tibia_T3_right" group="5"/>
 </mujoco>

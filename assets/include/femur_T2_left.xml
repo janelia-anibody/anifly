@@ -129,4 +129,5 @@
   <site name="br_T2_femur_left_1580^femur_T2_left" class="bristle" pos="-0.028533 0.031441 0.018174"/>
   <site name="br_T2_femur_left_1582^femur_T2_left" class="bristle" pos="-0.031464 0.034819 0.018974"/>
   <site name="br_T2_femur_left_1584^femur_T2_left" class="bristle" pos="-0.03428 0.038326 0.020053"/>
+  <site name="cscapanchor_trochanter_T2_left" group="5"/>
 </mujoco>

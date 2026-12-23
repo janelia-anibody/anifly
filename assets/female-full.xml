@@ -1104,7 +1104,6 @@
             <site name="mu_T1_tif^org^femur_T1_left" class="muscle" pos="0.0050451 0.0028665 -0.0018444"/>
             <site name="mu_T1_frr^ins^femur_T1_left" class="muscle" pos="0.0012097 -0.0015482 -0.0037298"/>
             <site name="mu_T1_ltm_A^org^femur_T1_left" class="muscle" pos="0.00069184 0.0042301 -0.0043485"/>
-            <site name="cscapanchor_trochanter_T1_left" group="5"/>
             <body name="tibia_T1_left" pos="0.022924 0.054781 -0.0058711" quat="0.26292 -0.6607 -0.23027 -0.66432">
               <include file="include/tibia_T1_left.xml"/>
               <joint name="tibia_T1_left" class="extend_tibia"/>
@@ -1123,7 +1122,6 @@
               <site name="mu_T1_ltm_A^p0^tibia_T1_left" class="muscle" pos="0.0022738 0.00067272 0.00095502"/>
               <site name="mu_T1_ltm_A^p1^tibia_T1_left" class="muscle" pos="0.00079763 0.015533 0.0010498"/>
               <site name="mu_T1_ltm_B^org^tibia_T1_left" class="muscle" pos="0.0011076 0.013537 0.0046177"/>
-              <site name="cscapanchor_femur_T1_left" group="5"/>
               <body name="tarsus1_T1_left" pos="0 0.049674 0" quat="0.98443 0.11783 0.054361 0.11856">
                 <include file="include/tarsus1_T1_left.xml"/>
                 <site name="tarsus1_T1_left"/>
@@ -1135,7 +1133,6 @@
                 <site name="mu_T1_taf^ins^tarsus_T1_1_left" class="muscle" pos="0.00012146 0.00053792 0.00049111"/>
                 <site name="mu_T1_ltm_A,mu_T1_ltm_B^p2^tarsus_T1_1_left" class="muscle" pos="0.00033559 -0.0019007 -0.00088665"/>
                 <site name="mu_T1_ltm_A,mu_T1_ltm_B^p3^tarsus_T1_1_left" class="muscle" pos="0.001619 0.021234 0.00013391"/>
-                <site name="cscapanchor_tibia_T1_left" group="5"/>
                 <body name="tarsus2_T1_left" pos="0.0013824 0.020805 0.0017831" quat="0.98236 0.046475 -0.18112 0.0027418">
                   <include file="include/tarsus2_T1_left.xml"/>
                   <joint name="tarsus2_T1_left" class="extend_tarsal_segment"/>
@@ -1143,7 +1140,6 @@
                   <geom name="tarsus2_T1_left_body_collision" class="collision" size="0.00069782 0.0058565 0" fromto="0 0 0 0 0.014276 0"/>
                   <geom name="tarsus2_T1_left_black" class="weightless" material="black" pos="-0.04195 -0.04025 -0.11476" quat="0.86479 0.3556 0.30926 -0.17336" mesh="tarsus_T1_2_left_black"/>
                   <site name="mu_T1_ltm_A,mu_T1_ltm_B^p4^tarsus_T1_2_left" class="muscle" pos="-0.00011973 0.014563 -0.00093099"/>
-                  <site name="cscapanchor_tarsus1_T1_left" group="5"/>
                   <body name="tarsus3_T1_left" pos="0 0.014276 0" quat="0.99873 -0.024355 0.034472 -0.027412">
                     <include file="include/tarsus3_T1_left.xml"/>
                     <joint name="tarsus3_T1_left" class="extend_tarsal_segment"/>
@@ -1158,7 +1154,6 @@
                       <geom name="tarsus4_T1_left_body_collision" class="collision" size="0.00089392 0.002937 0" fromto="0 0 0 0 0.0081693 0"/>
                       <geom name="tarsus4_T1_left_black" class="weightless" material="black" pos="-0.011372 -0.048408 -0.12827" quat="0.87307 0.42843 0.20603 -0.10842" mesh="tarsus_T1_4_left_black"/>
                       <site name="mu_T1_ltm_A,mu_T1_ltm_B^p6^tarsus_T1_4_left" class="muscle" pos="3.4176e-05 0.0075109 -0.00056003"/>
-                      <site name="cscapanchor_tarsus3_T1_left" group="5"/>
                       <body name="tarsal_claw_T1_left" pos="0 0.0081693 0" quat="0.99535 0.023972 -0.093269 -0.002146">
                         <include file="include/tarsal_claw_T1_left.xml"/>
                         <joint name="tarsal_claw_T1_left" class="extend_tarsal_claw"/>
@@ -1276,7 +1271,6 @@
             <site name="mu_T1_tif^org^femur_T1_right" class="muscle" pos="-0.0050451 -0.0028665 0.0018444"/>
             <site name="mu_T1_frr^ins^femur_T1_right" class="muscle" pos="-0.0012097 0.0015482 0.0037298"/>
             <site name="mu_T1_ltm_A^org^femur_T1_right" class="muscle" pos="-0.00069184 -0.0042301 0.0043485"/>
-            <site name="cscapanchor_trochanter_T1_right" group="5"/>
             <body name="tibia_T1_right" pos="-0.022924 -0.054781 0.0058709" quat="-0.26292 0.6607 0.23027 0.66432">
               <include file="include/tibia_T1_right.xml"/>
               <joint name="tibia_T1_right" class="extend_tibia"/>
@@ -1295,7 +1289,6 @@
               <site name="mu_T1_ltm_A^p0^tibia_T1_right" class="muscle" pos="-0.0022738 -0.00067272 -0.00095502"/>
               <site name="mu_T1_ltm_A^p1^tibia_T1_right" class="muscle" pos="-0.00079763 -0.015533 -0.0010498"/>
               <site name="mu_T1_ltm_B^org^tibia_T1_right" class="muscle" pos="-0.0011076 -0.013537 -0.0046177"/>
-              <site name="cscapanchor_femur_T1_right" group="5"/>
               <body name="tarsus1_T1_right" pos="0 -0.049674 0" quat="-0.98443 -0.11783 -0.054361 -0.11855">
                 <include file="include/tarsus1_T1_right.xml"/>
                 <site name="tarsus1_T1_right"/>
@@ -1307,7 +1300,6 @@
                 <site name="mu_T1_taf^ins^tarsus_T1_1_right" class="muscle" pos="-0.00012146 -0.00053792 -0.00049111"/>
                 <site name="mu_T1_ltm_A,mu_T1_ltm_B^p2^tarsus_T1_1_right" class="muscle" pos="-0.00033559 0.0019007 0.00088665"/>
                 <site name="mu_T1_ltm_A,mu_T1_ltm_B^p3^tarsus_T1_1_right" class="muscle" pos="-0.001619 -0.021234 -0.00013391"/>
-                <site name="cscapanchor_tibia_T1_right" group="5"/>
                 <body name="tarsus2_T1_right" pos="-0.0013824 -0.020805 -0.0017831" quat="-0.98236 -0.046475 0.18112 -0.0027414">
                   <include file="include/tarsus2_T1_right.xml"/>
                   <joint name="tarsus2_T1_right" class="extend_tarsal_segment"/>
@@ -1315,7 +1307,6 @@
                   <geom name="tarsus2_T1_right_body_collision" class="collision" size="0.00069783 0.0058566 0" fromto="0 0 0 0 -0.014276 0"/>
                   <geom name="tarsus2_T1_right_black" class="weightless" material="black" pos="0.04195 0.04025 0.11476" quat="-0.3556 0.86479 -0.17335 -0.30926" mesh="tarsus_T1_2_right_black"/>
                   <site name="mu_T1_ltm_A,mu_T1_ltm_B^p4^tarsus_T1_2_right" class="muscle" pos="0.00011973 -0.014563 0.00093099"/>
-                  <site name="cscapanchor_tarsus1_T1_right" group="5"/>
                   <body name="tarsus3_T1_right" pos="0 -0.014276 0" quat="-0.99873 0.024354 -0.034472 0.027411">
                     <include file="include/tarsus3_T1_right.xml"/>
                     <joint name="tarsus3_T1_right" class="extend_tarsal_segment"/>
@@ -1330,7 +1321,6 @@
                       <geom name="tarsus4_T1_right_body_collision" class="collision" size="0.00089392 0.002937 0" fromto="0 0 0 0 -0.0081693 0"/>
                       <geom name="tarsus4_T1_right_black" class="weightless" material="black" pos="0.011372 0.048408 0.12827" quat="-0.42843 0.87307 -0.10842 -0.20603" mesh="tarsus_T1_4_right_black"/>
                       <site name="mu_T1_ltm_A,mu_T1_ltm_B^p6^tarsus_T1_4_right" class="muscle" pos="-3.4176e-05 -0.0075109 0.00056003"/>
-                      <site name="cscapanchor_tarsus3_T1_right" group="5"/>
                       <body name="tarsal_claw_T1_right" pos="0 -0.0081693 0" quat="-0.99535 -0.023972 0.093269 0.0021461">
                         <include file="include/tarsal_claw_T1_right.xml"/>
                         <joint name="tarsal_claw_T1_right" class="extend_tarsal_claw"/>
@@ -1444,7 +1434,6 @@
             <site name="mu_T2_ltm_A^org^femur_T2_left" class="muscle" pos="-0.00018964 0.0025822 -0.002321"/>
             <site name="mu_T2_tie^org^femur_T2_left" class="muscle" pos="-0.0049292 0.0019314 0.0016953"/>
             <site name="mu_T2_tif^org^femur_T2_left" class="muscle" pos="0.0023326 0.0040628 0.0032467"/>
-            <site name="cscapanchor_trochanter_T2_left" group="5"/>
             <body name="tibia_T2_left" pos="-0.039219 0.052426 0.020954" quat="0.55698 -0.49995 -0.3558 -0.55968">
               <include file="include/tibia_T2_left.xml"/>
               <joint name="tibia_T2_left" class="extend_tibia_T2"/>
@@ -1463,7 +1452,6 @@
               <site name="mu_T2_tif,mu_T2_atif_A,mu_T2_atif_B^ins^tibia_T2_left" class="muscle" pos="-0.0028957 0.0024177 0.00090405"/>
               <site name="mu_T2_ltm_B^p0^tibia_T2_left" class="muscle" pos="-0.00037697 0.04096 0.0026304"/>
               <site name="mu_T2_ltm_B^org^tibia_T2_left" class="muscle" pos="0.00041659 0.016769 0.0013998"/>
-              <site name="cscapanchor_femur_T2_left" group="5"/>
               <body name="tarsus1_T2_left" pos="0 0.068326 0" quat="0.91633 0.3923 -0.00055461 0.080222">
                 <include file="include/tarsus1_T2_left.xml"/>
                 <site name="tarsus1_T2_left"/>
@@ -1475,7 +1463,6 @@
                 <site name="mu_T2_taf^ins^tarsus_T2_1_left" class="muscle" pos="-0.0001249 0.00050495 0.00063027"/>
                 <site name="mu_T2_ltm_A,mu_T2_ltm_B^p1^tarsus_T2_1_left" class="muscle" pos="0.00023474 -0.00021936 -0.00037522"/>
                 <site name="mu_T2_ltm_A,mu_T2_ltm_B^p2^tarsus_T2_1_left" class="muscle" pos="0.00040239 0.031549 -0.001256"/>
-                <site name="cscapanchor_tibia_T2_left" group="5"/>
                 <body name="tarsus2_T2_left" pos="0 0.031419 0" quat="0.99305 0.032903 -0.10564 0.040188">
                   <include file="include/tarsus2_T2_left.xml"/>
                   <joint name="tarsus2_T2_left" class="extend_tarsal_segment"/>
@@ -1483,7 +1470,6 @@
                   <geom name="tarsus2_T2_left_body_collision" class="collision" size="0.0014259 0.007987 0" fromto="0 0 0 0 0.018229 0"/>
                   <geom name="tarsus2_T2_left_black" class="weightless" material="black" pos="-0.042375 -0.053239 -0.082591" quat="0.69348 0.064965 0.36398 -0.61838" mesh="tarsus_T2_2_left_black"/>
                   <site name="mu_T2_ltm_A,mu_T2_ltm_B^p3^tarsus_T2_2_left" class="muscle" pos="0.0003501 0.018009 -0.0013732"/>
-                  <site name="cscapanchor_tarsus1_T2_left" group="5"/>
                   <body name="tarsus3_T2_left" pos="0 0.018229 0" quat="0.99638 0.0048477 -0.084873 0.0018094">
                     <include file="include/tarsus3_T2_left.xml"/>
                     <joint name="tarsus3_T2_left" class="extend_tarsal_segment"/>
@@ -1498,7 +1484,6 @@
                       <geom name="tarsus4_T2_left_body_collision" class="collision" size="0.00061205 0.0036847 0" fromto="0 0 0 0 0.0097462 0"/>
                       <geom name="tarsus4_T2_left_black" class="weightless" material="black" pos="-0.063642 -0.082855 -0.067872" quat="0.63433 -0.013792 0.44124 -0.63462" mesh="tarsus_T2_4_left_black"/>
                       <site name="mu_T2_ltm_A,mu_T2_ltm_B^p5^tarsus_T2_4_left" class="muscle" pos="5.1022e-06 0.009227 -0.00052998"/>
-                      <site name="cscapanchor_tarsus3_T2_left" group="5"/>
                       <body name="tarsal_claw_T2_left" pos="0 0.0097462 0" quat="0.99654 0.063336 -0.016958 0.051078">
                         <include file="include/tarsal_claw_T2_left.xml"/>
                         <joint name="tarsal_claw_T2_left" class="extend_tarsal_claw"/>
@@ -1612,7 +1597,6 @@
             <site name="mu_T2_ltm_A^org^femur_T2_right" class="muscle" pos="0.00018964 -0.0025822 0.002321"/>
             <site name="mu_T2_tie^org^femur_T2_right" class="muscle" pos="0.0049292 -0.0019314 -0.0016953"/>
             <site name="mu_T2_tif^org^femur_T2_right" class="muscle" pos="-0.0023325 -0.0040628 -0.0032467"/>
-            <site name="cscapanchor_trochanter_T2_right" group="5"/>
             <body name="tibia_T2_right" pos="0.039219 -0.052425 -0.020954" quat="-0.55698 0.49995 0.3558 0.55968">
               <include file="include/tibia_T2_right.xml"/>
               <joint name="tibia_T2_right" class="extend_tibia_T2"/>
@@ -1631,7 +1615,6 @@
               <site name="mu_T2_tif,mu_T2_atif_A,mu_T2_atif_B^ins^tibia_T2_right" class="muscle" pos="0.0028957 -0.0024177 -0.00090405"/>
               <site name="mu_T2_ltm_B^p0^tibia_T2_right" class="muscle" pos="0.00037698 -0.04096 -0.0026304"/>
               <site name="mu_T2_ltm_B^org^tibia_T2_right" class="muscle" pos="-0.00041659 -0.016769 -0.0013998"/>
-              <site name="cscapanchor_femur_T2_right" group="5"/>
               <body name="tarsus1_T2_right" pos="0 -0.068326 0" quat="-0.91633 -0.3923 0.00055319 -0.080223">
                 <include file="include/tarsus1_T2_right.xml"/>
                 <site name="tarsus1_T2_right"/>
@@ -1643,7 +1626,6 @@
                 <site name="mu_T2_taf^ins^tarsus_T2_1_right" class="muscle" pos="0.0001249 -0.00050495 -0.00063027"/>
                 <site name="mu_T2_ltm_A,mu_T2_ltm_B^p1^tarsus_T2_1_right" class="muscle" pos="-0.00023474 0.00021936 0.00037522"/>
                 <site name="mu_T2_ltm_A,mu_T2_ltm_B^p2^tarsus_T2_1_right" class="muscle" pos="-0.00040239 -0.031549 0.001256"/>
-                <site name="cscapanchor_tibia_T2_right" group="5"/>
                 <body name="tarsus2_T2_right" pos="0 -0.031419 0" quat="-0.99305 -0.032903 0.10564 -0.040188">
                   <include file="include/tarsus2_T2_right.xml"/>
                   <joint name="tarsus2_T2_right" class="extend_tarsal_segment"/>
@@ -1651,7 +1633,6 @@
                   <geom name="tarsus2_T2_right_body_collision" class="collision" size="0.0014259 0.0079869 0" fromto="0 0 0 0 -0.018229 0"/>
                   <geom name="tarsus2_T2_right_black" class="weightless" material="black" pos="0.042375 0.053238 0.082591" quat="-0.064965 0.69348 -0.61838 -0.36398" mesh="tarsus_T2_2_right_black"/>
                   <site name="mu_T2_ltm_A,mu_T2_ltm_B^p3^tarsus_T2_2_right" class="muscle" pos="-0.0003501 -0.018009 0.0013732"/>
-                  <site name="cscapanchor_tarsus1_T2_right" group="5"/>
                   <body name="tarsus3_T2_right" pos="0 -0.018229 0" quat="-0.99638 -0.0048469 0.084873 -0.0018091">
                     <include file="include/tarsus3_T2_right.xml"/>
                     <joint name="tarsus3_T2_right" class="extend_tarsal_segment"/>
@@ -1666,7 +1647,6 @@
                       <geom name="tarsus4_T2_right_body_collision" class="collision" size="0.00061205 0.0036848 0" fromto="0 0 0 0 -0.0097462 0"/>
                       <geom name="tarsus4_T2_right_black" class="weightless" material="black" pos="0.063642 0.082855 0.067873" quat="0.013791 0.63433 -0.63462 -0.44124" mesh="tarsus_T2_4_right_black"/>
                       <site name="mu_T2_ltm_A,mu_T2_ltm_B^p5^tarsus_T2_4_right" class="muscle" pos="-5.1022e-06 -0.009227 0.00052998"/>
-                      <site name="cscapanchor_tarsus3_T2_right" group="5"/>
                       <body name="tarsal_claw_T2_right" pos="0 -0.0097462 0" quat="-0.99654 -0.063336 0.016958 -0.051078">
                         <include file="include/tarsal_claw_T2_right.xml"/>
                         <joint name="tarsal_claw_T2_right" class="extend_tarsal_claw"/>
@@ -1786,7 +1766,6 @@
             <site name="mu_T3_atif_B^org^femur_T3_left" class="muscle" pos="-0.033497 0.023017 -0.0056403"/>
             <site name="mu_T3_ltm_A^org^femur_T3_left" class="muscle" pos="-0.006544 0.003347 0.0029134"/>
             <site name="mu_T3_frr^ins^femur_T3_left" class="muscle" pos="0.00022615 -0.003069 -0.00094034"/>
-            <site name="cscapanchor_trochanter_T3_left" group="5"/>
             <body name="tibia_T3_left" pos="-0.062575 0.033296 -0.0044643" quat="0.25022 -0.75479 -0.16919 0.58229">
               <include file="include/tibia_T3_left.xml"/>
               <joint name="tibia_T3_left" class="extend_tibia_T3"/>
@@ -1809,7 +1788,6 @@
               <site name="mu_T3_ltm_B^p1^tibia_T3_left" class="muscle" pos="0.00067107 0.049048 0.003597"/>
               <site name="mu_T3_ltm_B^p0^tibia_T3_left" class="muscle" pos="-0.00021103 0.03248 0.0050832"/>
               <site name="mu_T3_ltm_B^org^tibia_T3_left" class="muscle" pos="-0.0020343 0.0065595 0.0049663"/>
-              <site name="cscapanchor_femur_T3_left" group="5"/>
               <body name="tarsus1_T3_left" pos="0 0.068553 0" quat="0.94029 0.33287 -0.050321 -0.050283">
                 <include file="include/tarsus1_T3_left.xml"/>
                 <site name="tarsus1_T3_left"/>
@@ -1821,7 +1799,6 @@
                 <site name="mu_T3_ltm_A,mu_T3_ltm_B^p2^tarsus_T3_1_left" class="muscle" pos="0.00014225 -0.00027624 -0.0010632"/>
                 <site name="mu_T3_taf^ins^tarsus_T3_1_left" class="muscle" pos="9.5034e-05 0.0019703 0.00090984"/>
                 <site name="mu_T3_tae^ins^tarsus_T3_1_left" class="muscle" pos="0.00015285 -9.1682e-05 -0.002404"/>
-                <site name="cscapanchor_tibia_T3_left" group="5"/>
                 <body name="tarsus2_T3_left" pos="0 0.031785 0" quat="0.98955 0.0019576 -0.14187 -0.025512">
                   <include file="include/tarsus2_T3_left.xml"/>
                   <joint name="tarsus2_T3_left" class="extend_tarsal_segment"/>
@@ -1829,7 +1806,6 @@
                   <geom name="tarsus2_T3_left_body_collision" class="collision" size="0.0015415 0.0080796 0" fromto="0 0 0 0 0.018472 0"/>
                   <geom name="tarsus2_T3_left_black" class="weightless" material="black" pos="-0.0038263 -0.12154 -0.10615" quat="0.25281 0.023702 0.2127 -0.94355" mesh="tarsus_T3_2_left_black"/>
                   <site name="mu_T3_ltm_A,mu_T3_ltm_B^p4^tarsus_T3_2_left" class="muscle" pos="0.0001536 0.017653 -0.001108"/>
-                  <site name="cscapanchor_tarsus1_T3_left" group="5"/>
                   <body name="tarsus3_T3_left" pos="0 0.018472 0" quat="0.98868 -0.026316 -0.14675 0.016737">
                     <include file="include/tarsus3_T3_left.xml"/>
                     <joint name="tarsus3_T3_left" class="extend_tarsal_segment"/>
@@ -1844,7 +1820,6 @@
                       <geom name="tarsus4_T3_left_body_collision" class="collision" size="0.00058914 0.0038283 0" fromto="0 0 0 0 0.0098315 0"/>
                       <geom name="tarsus4_T3_left_black" class="weightless" material="black" pos="-0.04126 -0.13623 -0.119" quat="0.21624 -0.12447 0.3222 -0.9132" mesh="tarsus_T3_4_left_black"/>
                       <site name="mu_T3_ltm_A,mu_T3_ltm_B^p6^tarsus_T3_4_left" class="muscle" pos="-9.9972e-06 0.0090187 -0.00042591"/>
-                      <site name="cscapanchor_tarsus3_T3_left" group="5"/>
                       <body name="tarsal_claw_T3_left" pos="0 0.0098315 0" quat="0.99916 -0.0049726 0.040676 0.0011688">
                         <include file="include/tarsal_claw_T3_left.xml"/>
                         <joint name="tarsal_claw_T3_left" class="extend_tarsal_claw"/>
@@ -1964,7 +1939,6 @@
             <site name="mu_T3_atif_B^org^femur_T3_right" class="muscle" pos="0.033497 -0.023017 0.0056403"/>
             <site name="mu_T3_ltm_A^org^femur_T3_right" class="muscle" pos="0.006544 -0.003347 -0.0029134"/>
             <site name="mu_T3_frr^ins^femur_T3_right" class="muscle" pos="-0.00022614 0.003069 0.00094034"/>
-            <site name="cscapanchor_trochanter_T3_right" group="5"/>
             <body name="tibia_T3_right" pos="0.062575 -0.033296 0.0044642" quat="-0.25021 0.75479 0.16919 -0.58229">
               <include file="include/tibia_T3_right.xml"/>
               <joint name="tibia_T3_right" class="extend_tibia_T3"/>
@@ -1987,7 +1961,6 @@
               <site name="mu_T3_ltm_B^p1^tibia_T3_right" class="muscle" pos="-0.00067109 -0.049048 -0.003597"/>
               <site name="mu_T3_ltm_B^p0^tibia_T3_right" class="muscle" pos="0.00021102 -0.03248 -0.0050833"/>
               <site name="mu_T3_ltm_B^org^tibia_T3_right" class="muscle" pos="0.0020343 -0.0065595 -0.0049663"/>
-              <site name="cscapanchor_femur_T3_right" group="5"/>
               <body name="tarsus1_T3_right" pos="0 -0.068553 0" quat="-0.94029 -0.33287 0.050323 0.050281">
                 <include file="include/tarsus1_T3_right.xml"/>
                 <site name="tarsus1_T3_right"/>
@@ -1999,7 +1972,6 @@
                 <site name="mu_T3_ltm_A,mu_T3_ltm_B^p2^tarsus_T3_1_right" class="muscle" pos="-0.00014225 0.00027624 0.0010632"/>
                 <site name="mu_T3_taf^ins^tarsus_T3_1_right" class="muscle" pos="-9.5034e-05 -0.0019703 -0.00090984"/>
                 <site name="mu_T3_tae^ins^tarsus_T3_1_right" class="muscle" pos="-0.00015285 9.168e-05 0.002404"/>
-                <site name="cscapanchor_tibia_T3_right" group="5"/>
                 <body name="tarsus2_T3_right" pos="0 -0.031786 0" quat="-0.98955 -0.0019572 0.14187 0.025511">
                   <include file="include/tarsus2_T3_right.xml"/>
                   <joint name="tarsus2_T3_right" class="extend_tarsal_segment"/>
@@ -2007,7 +1979,6 @@
                   <geom name="tarsus2_T3_right_body_collision" class="collision" size="0.0015421 0.008075 0" fromto="0 0 0 0 -0.018472 0"/>
                   <geom name="tarsus2_T3_right_black" class="weightless" material="black" pos="0.0038266 0.12154 0.10615" quat="-0.023704 0.25281 -0.94355 -0.2127" mesh="tarsus_T3_2_right_black"/>
                   <site name="mu_T3_ltm_A,mu_T3_ltm_B^p4^tarsus_T3_2_right" class="muscle" pos="-0.0001536 -0.017653 0.001108"/>
-                  <site name="cscapanchor_tarsus1_T3_right" group="5"/>
                   <body name="tarsus3_T3_right" pos="0 -0.018472 0" quat="-0.98868 0.026316 0.14675 -0.016736">
                     <include file="include/tarsus3_T3_right.xml"/>
                     <joint name="tarsus3_T3_right" class="extend_tarsal_segment"/>
@@ -2022,7 +1993,6 @@
                       <geom name="tarsus4_T3_right_body_collision" class="collision" size="0.00058912 0.0038284 0" fromto="0 0 0 0 -0.0098315 0"/>
                       <geom name="tarsus4_T3_right_black" class="weightless" material="black" pos="0.04126 0.13623 0.119" quat="0.12447 0.21624 -0.9132 -0.3222" mesh="tarsus_T3_4_right_black"/>
                       <site name="mu_T3_ltm_A,mu_T3_ltm_B^p6^tarsus_T3_4_right" class="muscle" pos="9.9971e-06 -0.0090187 0.00042591"/>
-                      <site name="cscapanchor_tarsus3_T3_right" group="5"/>
                       <body name="tarsal_claw_T3_right" pos="0 -0.0098315 0" quat="-0.99916 0.004972 -0.040678 -0.0011703">
                         <include file="include/tarsal_claw_T3_right.xml"/>
                         <joint name="tarsal_claw_T3_right" class="extend_tarsal_claw"/>
