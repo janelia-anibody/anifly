@@ -545,7 +545,6 @@
       <camera name="hero" pos="0.271 0.27 -0.044" xyaxes="-0.641 0.767 0 -0.045 -0.037 0.998" mode="track"/>
       <light name="left" pos="0 1 1" dir="0 -1 -1" diffuse="0.3 0.3 0.3" mode="trackcom"/>
       <light name="tracking" pos="0 0 1" mode="trackcom"/>
-      <site name="thorax"/>
       <site name="hover_up_dir" pos="0.02625 0 0.02625" quat="0.91531 0 0.40275 0"/>
       <geom name="thorax_body" mass="0.00034" pos="-0.013811 -5.189e-07 -0.13386" quat="-0.70711 2.8965e-06 2.473e-06 0.70711" mesh="thorax_body"/>
       <geom name="thorax_collision" class="collision" type="ellipsoid" size="0.041563 0.04375 0.055125" pos="-0.000875 0 -0.0023625" quat="-0.83919 0 -0.54383 0"/>
@@ -1124,7 +1123,6 @@
               <site name="mu_T1_ltm_B^org^tibia_T1_left" class="muscle" pos="0.0011076 0.013537 0.0046177"/>
               <body name="tarsus1_T1_left" pos="0 0.049674 0" quat="0.98443 0.11783 0.054361 0.11856">
                 <include file="include/tarsus1_T1_left.xml"/>
-                <site name="tarsus1_T1_left"/>
                 <joint name="tarsus1_T1_left" class="extend_tarsus1_T1"/>
                 <geom name="tarsus1_T1_left_body" pos="0.0038861 -0.0081979 -0.12352" quat="0.88949 0.42007 0.1562 -0.089149" mesh="tarsus_T1_1_left_body"/>
                 <geom name="tarsus1_T1_left_body_collision" class="collision" size="0.001696 0.0093579 0" fromto="0 0 0 0.0013824 0.020805 0.0017831"/>
@@ -1161,7 +1159,6 @@
                         <geom name="tarsal_claw_T1_left_body_collision" class="adhesion-collision" type="capsule" size="0.0011391" fromto="0 0.002 0 0 0.0103 0.0006"/>
                         <geom name="tarsal_claw_T1_left_black" material="black" pos="-0.034483 -0.062682 -0.1211" quat="0.86029 0.39495 0.28482 -0.15094" mesh="tarsal_claw_T1_5_left_black"/>
                         <site name="mu_T1_ltm_A,mu_T1_ltm_B^ins^tarsal_claw_T1_left" class="muscle" pos="-5.3588e-05 0.0066116 -0.00025921"/>
-                        <site name="tarsal_claw_T1_left" class="adhesion-collision" size="0.001253" fromto="0 0.002 0 0 0.010414 0.0006"/>
                       </body>
                     </body>
                   </body>
@@ -1291,7 +1288,6 @@
               <site name="mu_T1_ltm_B^org^tibia_T1_right" class="muscle" pos="-0.0011076 -0.013537 -0.0046177"/>
               <body name="tarsus1_T1_right" pos="0 -0.049674 0" quat="-0.98443 -0.11783 -0.054361 -0.11855">
                 <include file="include/tarsus1_T1_right.xml"/>
-                <site name="tarsus1_T1_right"/>
                 <joint name="tarsus1_T1_right" class="extend_tarsus1_T1"/>
                 <geom name="tarsus1_T1_right_body" pos="-0.0038876 0.0081983 0.12352" quat="-0.42007 0.88949 -0.089142 -0.1562" mesh="tarsus1_T1_right_body"/>
                 <geom name="tarsus1_T1_right_body_collision" class="collision" size="0.001696 0.0093581 0" fromto="0 0 0 -0.0013824 -0.020805 -0.0017831"/>
@@ -1328,7 +1324,6 @@
                         <geom name="tarsal_claw_T1_right_body_collision" class="adhesion-collision" type="capsule" size="0.0011391" fromto="0 -0.002 0 0 -0.0103 -0.0006"/>
                         <geom name="tarsal_claw_T1_right_black" material="black" pos="0.034483 0.062682 0.1211" quat="-0.39495 0.86029 -0.15094 -0.28483" mesh="tarsal_claw_T1_5_right_black"/>
                         <site name="mu_T1_ltm_A,mu_T1_ltm_B^ins^tarsal_claw_T1_right" class="muscle" pos="5.3588e-05 -0.0066116 0.00025921"/>
-                        <site name="tarsal_claw_T1_right" class="adhesion-collision" size="0.001253" fromto="0 -0.002 0 0 -0.010186 -0.0006"/>
                       </body>
                     </body>
                   </body>
@@ -1454,7 +1449,6 @@
               <site name="mu_T2_ltm_B^org^tibia_T2_left" class="muscle" pos="0.00041659 0.016769 0.0013998"/>
               <body name="tarsus1_T2_left" pos="0 0.068326 0" quat="0.91633 0.3923 -0.00055461 0.080222">
                 <include file="include/tarsus1_T2_left.xml"/>
-                <site name="tarsus1_T2_left"/>
                 <joint name="tarsus1_T2_left" class="extend_tarsus1_T2"/>
                 <geom name="tarsus1_T2_left_body" pos="-0.019563 -0.018522 -0.092599" quat="0.74982 0.13803 0.31115 -0.56737" mesh="tarsus_T2_1_left_body"/>
                 <geom name="tarsus1_T2_left_body_collision" class="collision" size="0.0016455 0.015341 0" fromto="0 0 0 0 0.031419 0"/>
@@ -1491,7 +1485,6 @@
                         <geom name="tarsal_claw_T2_left_body_collision" class="adhesion-collision" type="capsule" size="0.00081549" fromto="0 0.002 0 0 0.01 0.0006"/>
                         <geom name="tarsal_claw_T2_left_black" material="black" pos="-0.075234 -0.09321 -0.0537" quat="0.59137 -0.042144 0.41098 -0.69253" mesh="tarsal_claw_T2_5_left_black"/>
                         <site name="mu_T2_ltm_A,mu_T2_ltm_B^ins^tarsal_claw_T2_left" class="muscle" pos="-0.00010574 0.0074933 -0.00068187"/>
-                        <site name="tarsal_claw_T2_left" class="adhesion-collision" size="0.00089704" fromto="0 0.002 0 0 0.010082 0.0006"/>
                       </body>
                     </body>
                   </body>
@@ -1617,7 +1610,6 @@
               <site name="mu_T2_ltm_B^org^tibia_T2_right" class="muscle" pos="-0.00041659 -0.016769 -0.0013998"/>
               <body name="tarsus1_T2_right" pos="0 -0.068326 0" quat="-0.91633 -0.3923 0.00055319 -0.080223">
                 <include file="include/tarsus1_T2_right.xml"/>
-                <site name="tarsus1_T2_right"/>
                 <joint name="tarsus1_T2_right" class="extend_tarsus1_T2"/>
                 <geom name="tarsus1_T2_right_body" pos="0.019563 0.018522 0.092599" quat="-0.13803 0.74982 -0.56737 -0.31115" mesh="tarsus_T2_1_right_body"/>
                 <geom name="tarsus1_T2_right_body_collision" class="collision" size="0.0016455 0.015341 0" fromto="0 0 0 0 -0.031419 0"/>
@@ -1654,7 +1646,6 @@
                         <geom name="tarsal_claw_T2_right_body_collision" class="adhesion-collision" type="capsule" size="0.0008155" fromto="0 -0.002 0 0 -0.01 -0.0006"/>
                         <geom name="tarsal_claw_T2_right_black" material="black" pos="0.075234 0.093209 0.0537" quat="0.042143 0.59137 -0.69253 -0.41098" mesh="tarsal_claw_T2_5_right_black"/>
                         <site name="mu_T2_ltm_A,mu_T2_ltm_B^ins^tarsal_claw_T2_right" class="muscle" pos="0.00010575 -0.0074933 0.00068187"/>
-                        <site name="tarsal_claw_T2_right" class="adhesion-collision" size="0.00089705" fromto="0 -0.002 0 0 -0.0099185 -0.0006"/>
                       </body>
                     </body>
                   </body>
@@ -1790,7 +1781,6 @@
               <site name="mu_T3_ltm_B^org^tibia_T3_left" class="muscle" pos="-0.0020343 0.0065595 0.0049663"/>
               <body name="tarsus1_T3_left" pos="0 0.068553 0" quat="0.94029 0.33287 -0.050321 -0.050283">
                 <include file="include/tarsus1_T3_left.xml"/>
-                <site name="tarsus1_T3_left"/>
                 <joint name="tarsus1_T3_left" class="extend_tarsus1_T3"/>
                 <geom name="tarsus1_T3_left_body" pos="0.020079 -0.089754 -0.1043" quat="0.25623 0.16324 0.17586 -0.93636" mesh="tarsus_T3_1_left_body"/>
                 <geom name="tarsus1_T3_left_body_collision" class="collision" size="0.0022093 0.014244 0" fromto="0 0 0 0 0.031785 0"/>
@@ -1827,7 +1817,6 @@
                         <geom name="tarsal_claw_T3_left_body_collision" class="adhesion-collision" type="capsule" size="0.00079499" fromto="0 0.002 0 0 0.011 0.0008"/>
                         <geom name="tarsal_claw_T3_left_black" material="black" pos="-0.031731 -0.14478 -0.12342" quat="0.22872 -0.085769 0.31782 -0.91615" mesh="tarsal_claw_T3_5_left_black"/>
                         <site name="mu_T3_ltm_A,mu_T3_ltm_B^ins^tarsal_claw_T3_left" class="muscle" pos="-9.0294e-05 0.0091068 -0.0001692"/>
-                        <site name="tarsal_claw_T3_left" class="adhesion-collision" size="0.00087449" fromto="0 0.002 0 0 0.011079 0.0008"/>
                       </body>
                     </body>
                   </body>
@@ -1963,7 +1952,6 @@
               <site name="mu_T3_ltm_B^org^tibia_T3_right" class="muscle" pos="0.0020343 -0.0065595 -0.0049663"/>
               <body name="tarsus1_T3_right" pos="0 -0.068553 0" quat="-0.94029 -0.33287 0.050323 0.050281">
                 <include file="include/tarsus1_T3_right.xml"/>
-                <site name="tarsus1_T3_right"/>
                 <joint name="tarsus1_T3_right" class="extend_tarsus1_T3"/>
                 <geom name="tarsus1_T3_right_body" pos="-0.020079 0.089754 0.1043" quat="-0.16324 0.25623 -0.93636 -0.17586" mesh="tarsus_T3_1_right_body"/>
                 <geom name="tarsus1_T3_right_body_collision" class="collision" size="0.0022097 0.014231 0" fromto="0 0 0 0 -0.031786 0"/>
@@ -2000,7 +1988,6 @@
                         <geom name="tarsal_claw_T3_right_body_collision" class="adhesion-collision" type="capsule" size="0.00079498" fromto="0 -0.002 0 0 -0.011 -0.0008"/>
                         <geom name="tarsal_claw_T3_right_black" material="black" pos="0.031732 0.14477 0.12342" quat="0.085767 0.22872 -0.91615 -0.31782" mesh="tarsal_claw_T3_5_right_black"/>
                         <site name="mu_T3_ltm_A,mu_T3_ltm_B^ins^tarsal_claw_T3_right" class="muscle" pos="9.0294e-05 -0.0091068 0.0001692"/>
-                        <site name="tarsal_claw_T3_right" class="adhesion-collision" size="0.00087448" fromto="0 -0.002 0 0 -0.010921 -0.0008"/>
                       </body>
                     </body>
                   </body>
@@ -3782,21 +3769,6 @@
   </actuator>
 
   <sensor>
-    <accelerometer name="accelerometer" site="thorax"/>
-    <gyro name="gyro" site="thorax"/>
-    <velocimeter name="velocimeter" site="thorax"/>
-    <force name="force_tarsus1_T1_left" site="tarsus1_T1_left"/>
-    <force name="force_tarsus1_T1_right" site="tarsus1_T1_right"/>
-    <force name="force_tarsus1_T2_left" site="tarsus1_T2_left"/>
-    <force name="force_tarsus1_T2_right" site="tarsus1_T2_right"/>
-    <force name="force_tarsus1_T3_left" site="tarsus1_T3_left"/>
-    <force name="force_tarsus1_T3_right" site="tarsus1_T3_right"/>
-    <touch name="touch_tarsal_claw_T1_left" site="tarsal_claw_T1_left"/>
-    <touch name="touch_tarsal_claw_T1_right" site="tarsal_claw_T1_right"/>
-    <touch name="touch_tarsal_claw_T2_left" site="tarsal_claw_T2_left"/>
-    <touch name="touch_tarsal_claw_T2_right" site="tarsal_claw_T2_right"/>
-    <touch name="touch_tarsal_claw_T3_left" site="tarsal_claw_T3_left"/>
-    <touch name="touch_tarsal_claw_T3_right" site="tarsal_claw_T3_right"/>
     <include file="include/bristle_sensors.xml"/>
     <include file="include/cs_sensors.xml"/>
     <include file="include/feco_sensors.xml"/>
